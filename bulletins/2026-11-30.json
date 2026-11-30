@@ -9,7 +9,7 @@
   "writer": "Claude"
  },
  "review": {
-  "status": "approved",
+  "status": "approved_with_changes",
   "reviewer": "Claude",
   "reviewedAt": "2026-11-30T08:25+03:00",
   "summary": "Resmî kaynakla teyit edilen: Menekşe'nin 7 Aralık 16.30 başlangıcı (Show TV dizi sayfası), Avrupa kupalarında 3-4 Aralık'ta Türk kulübü maçı olmadığı (TFF duyurusu, 28 Ağustos), Netflix Türkiye Top 10 (Tudum; en son liste 16-22 Kasım). İkinci okumayla teyit edilen ikincil kaynaklar: Televizyon Gazetesi, Sözcü, Milli Gazete, Habertürk, WHBL/Reuters ve dört PPC Land yazısı. Açılamayan (izin hatası, PROVENANCE_REQUIRED): 7 kanalın yayın akışı, Birsen Altuntaş ana sayfası, TBF, TVF, VolleyStation, S Sport Plus, beIN, TRT Spor, kulüp siteleri, UEFA, EuroLeague, Google Trends TR, MediaCat/Marketing Türkiye/Campaign TR ana sayfaları, RTÜK ve Ticaret Bakanlığı. Çıkarılanlar: Salesforce Cyber Week tahmini (tarih doğrulanamadı), Character.ai (yeni olgu yok), CEV Şampiyonlar Ligi eşleşmeleri (organizasyon ve saat dilimi teyitsiz), ABD Efsane Cuma verisini Türkiye verisi gibi sunan haberler, 2024 tarihli TFF ihale sonuç haberleri."
@@ -270,7 +270,7 @@
    "eventDate": "Nisan-Eylül 2026 (rapor dönemi); Kasım 2026 (yayım)",
    "summary": "Hindistan reklam öz denetim kurulu ASCI'nin altı aylık raporuna göre kural ihlali bulunan dijital reklamların %73,4'ü, yani 1.563'ü Meta platformlarındaydı.",
    "body": [
-    "Nisan-Eylül 2026'da 2.308 reklam incelendi, 2.173'ünde ihlal bulundu (ASCI, PPC Land aktarımı).",
+    "Nisan-Eylül 2026'da 2.308 reklam incelendi; ihlalli bulunan dijital mecra reklamı 2.173 (ASCI, exchange4media aktarımı).",
     "Dijital ihlallerin %73,4'ü, 1.563 reklam, Meta platformlarında.",
     "En büyük kategori 590 reklamla yasadışı ve offshore bahis."
    ],
@@ -284,7 +284,14 @@
      "published": "29 Kasım 2026 17:14 UTC",
      "country": "Hindistan",
      "language": "İngilizce"
-    }
+    },
+   {
+    "name": "exchange4media • Digital platforms account for 98% of ad violations, Meta leads with 73.4%: ASCI",
+    "url": "https://www.exchange4media.com/advertising-news/digital-platforms-account-for-98-of-ad-violations-meta-leads-with-734-asci-160672.html",
+    "published": "25 Kasım 2026",
+    "country": "Hindistan",
+    "language": "İngilizce"
+   }
    ],
    "image": {
     "url": "https://ppc.land/content/images/2026/11/asci-india-meta-1563-ads-broke-code-offshore-betting-590-blue-billboard-tower-dice-inspector-clipboard.jpg",
@@ -443,6 +450,7 @@
   "Görsel: 7 ana haberin tamamında kaynak sayfa görseli kullanıldı; görsellerin bulut ortamından açıldığı test edilemedi."
  ],
  "corrections": [
+  "Yayın sonrası düzeltme (10:50): ASCI kartında \"2.308 reklam incelendi, 2.173'ünde ihlal bulundu\" yazıyordu. Raporda 2.173, ihlalli bulunan reklamlardan dijital mecraya ait olanların sayısıdır (toplam ihlal sayısı değil; 1.563 Meta reklamı bunun %73,4'ü). Madde düzeltildi, exchange4media (25 Kasım 2026) kaynak olarak eklendi. Başka alan etkilenmedi.",
   "27 Kasım sayısında Menekşe'nin 30 Kasım pazartesi 16.30'da başlayacağı yazılmıştı (o sabahki Show TV sayfasına göre doğruydu). Show TV aynı sayfayı 27 Kasım 17.56'da güncelledi: yeni başlangıç 7 Aralık pazartesi, hafta içi 16.30. Bu sayıda kart ve TV dizi takvimi güncellendi."
  ]
 }
