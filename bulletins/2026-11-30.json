@@ -1,0 +1,448 @@
+{
+ "date": "2026-11-30",
+ "title": "Menekşe 7 Aralık'a kaydı, Süper Lig hakları bugün ihalede; Black Friday'de AI trafiği daha çok satıyor",
+ "summary": "Show TV, Menekşe'nin başlangıcını 7 Aralık'a erteledi; Kanal D'de salı ve perşembe akşamları değişiyor. TFF beş sezonluk yayın haklarını bugün 14.00'te ihaleye çıkarıyor. ABD'de Black Friday online harcaması 13,1 milyar dolar oldu.",
+ "edition": "selection",
+ "window": "27 Kasım 2026 08:05 – 30 Kasım 2026 08:15 TSİ (Claude araştırması 07:44-08:15; 5 alt ajan + 1 sayfa okuma turu)",
+ "status": "published",
+ "source": {
+  "writer": "Claude"
+ },
+ "review": {
+  "status": "approved",
+  "reviewer": "Claude",
+  "reviewedAt": "2026-11-30T08:25+03:00",
+  "summary": "Resmî kaynakla teyit edilen: Menekşe'nin 7 Aralık 16.30 başlangıcı (Show TV dizi sayfası), Avrupa kupalarında 3-4 Aralık'ta Türk kulübü maçı olmadığı (TFF duyurusu, 28 Ağustos), Netflix Türkiye Top 10 (Tudum; en son liste 16-22 Kasım). İkinci okumayla teyit edilen ikincil kaynaklar: Televizyon Gazetesi, Sözcü, Milli Gazete, Habertürk, WHBL/Reuters ve dört PPC Land yazısı. Açılamayan (izin hatası, PROVENANCE_REQUIRED): 7 kanalın yayın akışı, Birsen Altuntaş ana sayfası, TBF, TVF, VolleyStation, S Sport Plus, beIN, TRT Spor, kulüp siteleri, UEFA, EuroLeague, Google Trends TR, MediaCat/Marketing Türkiye/Campaign TR ana sayfaları, RTÜK ve Ticaret Bakanlığı. Çıkarılanlar: Salesforce Cyber Week tahmini (tarih doğrulanamadı), Character.ai (yeni olgu yok), CEV Şampiyonlar Ligi eşleşmeleri (organizasyon ve saat dilimi teyitsiz), ABD Efsane Cuma verisini Türkiye verisi gibi sunan haberler, 2024 tarihli TFF ihale sonuç haberleri."
+ },
+ "articles": [
+  {
+   "id": "menekse-7-aralik-susuz-yaz-haysiyet-persembe",
+   "title": "Menekşe 7 Aralık'a ertelendi; Kanal D'de Susuz Yaz yarın başlıyor, Haysiyet perşembeye geçiyor",
+   "region": "Türkiye",
+   "category": "TV & Entertainment",
+   "layer": "Medya tüketimi ve izleyici",
+   "market": "Türkiye",
+   "eventDate": "7 Aralık 2026 (Menekşe ilk bölüm); 1 Aralık 2026 (Susuz Yaz); 3 ve 10 Aralık 2026 (Haysiyet)",
+   "label": "Kanal teyitli",
+   "summary": "Show TV, günlük dizisi Menekşe'nin başlangıcını 30 Kasım'dan 7 Aralık pazartesiye, hafta içi 16.30'a aldı.",
+   "body": [
+    "Önceki bilgi: Menekşe 30 Kasım pazartesi 16.30'da başlayacaktı (27 Kasım sayısı, Show TV sayfası).",
+    "Güncel durum: 7 Aralık pazartesiden itibaren hafta içi her gün 16.30 (Show TV sayfası, 27 Kasım 17.56 güncellemesi).",
+    "Erteleme nedeni açıklanmadı (Televizyon Gazetesi, 29 Kasım).",
+    "Haber kaynaklı: Susuz Yaz 1 Aralık salı 20.00'de Kanal D'de başlıyor; yapım Ay Yapım (Televizyon Gazetesi, 29 Kasım).",
+    "Haber kaynaklı: Haysiyet 3 Aralık'tan perşembe akşamı; final 10 Aralık bekleniyor, saat yazılmadı (Sözcü, 29 Kasım)."
+   ],
+   "impact": "Veri böyle: gündüz kuşağına girecek yeni günlük dizi bir hafta kaydı; Kanal D'nin salı ve perşembe akşamları bu hafta değişiyor. Bizim okumamız: 16.30 kuşağı için planlanan ilk hafta boşa düşebilir, perşembe 20.00'de rekabet artıyor.",
+   "action": "Menekşe'ye bağlı gündüz kuşağı rezervasyonlarını 7 Aralık haftasına kaydırın, Kanal D'den salı ve perşembe 20.00 güncel akışını yazılı isteyin.",
+   "counterView": "Kanalların resmî akışları açılamadı; Susuz Yaz ve Haysiyet bilgisi haber kaynaklıdır, Haysiyet finali henüz kesin değildir.",
+   "sources": [
+    {
+     "name": "Show TV • Menekşe 7 Aralık Pazartesi Show TV'de başlıyor",
+     "url": "https://www.showtv.com.tr/dizi/fragman/menekse-7-aralik-pazartesi-show-tvde-basliyor/136419",
+     "published": "25 Kasım 2026 15:57, güncelleme 27 Kasım 2026 17:56",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Televizyon Gazetesi • Menekşe dizisi yayın tarihi değişti",
+     "url": "https://televizyongazetesi.com/menekse-dizisi-yayin-tarihi-degisti-7-aralik-pazartesi/265037",
+     "published": "29 Kasım 2026 20:30",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Televizyon Gazetesi • Susuz Yaz 1 Aralık başlıyor",
+     "url": "https://televizyongazetesi.com/susuz-yaz-1-aralik-basliyor-konusu-kadrosu/265035",
+     "published": "29 Kasım 2026 20:15",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Sözcü • Haysiyet'in yeni günü",
+     "url": "https://www.sozcu.com.tr/final-karari-alinan-dizinin-yayin-gunu-degisti-iste-haysiyet-in-yeni-gunu-p385306",
+     "published": "29 Kasım 2026 13:16",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ],
+   "image": {
+    "url": "https://mo.ciner.com.tr/video/2026/11/27/ver1795791383/C497DB56DFC1D4312583B796D9555E47_630x314.jpg",
+    "alt": "Menekşe dizisinin tanıtım karesi",
+    "credit": "Show TV",
+    "sourceUrl": "https://www.showtv.com.tr/dizi/fragman/menekse-7-aralik-pazartesi-show-tvde-basliyor/136419"
+   }
+  },
+  {
+   "id": "tff-yayin-ihalesi-30-kasim-riva",
+   "title": "Süper Lig'in 2027-2032 yayın hakları bugün 14.00'te Riva'da ihalede",
+   "region": "Türkiye",
+   "category": "Spor",
+   "layer": "Reklam pazarı ve para",
+   "market": "Türkiye",
+   "eventDate": "30 Kasım 2026, 14.00-14.10 (teklif verme)",
+   "label": "Haber kaynaklı",
+   "summary": "TFF, Süper Lig ve 1. Lig'in beş sezonluk yayın haklarını bugün 14.00'te Riva'da kapalı teklif ve açık artırmayla ihaleye çıkarıyor.",
+   "body": [
+    "Teklifler 14.00-14.10 arasında noter huzurunda; ardından kapalı teklif ve açık artırma (Milli Gazete, 29 Kasım).",
+    "Kapsam 2027-28'den 2031-32'ye beş sezon; A'dan E'ye beş paket, E tüm haklar.",
+    "Basına göre şartnameyi beIN Sports, TRT, Saran Holding, Amazon, Turkcell ve Türk Telekom aldı; teklif anlamına gelmiyor.",
+    "Şartname bedeli 750 bin TL; taban fiyat açıklanmadı (Milli Gazete, Onedio).",
+    "Mevcut sözleşme: beIN, 2024 ihalesinde sezonluk 182 milyon dolar artı KDV (CNN Türk, Mart 2024)."
+   ],
+   "impact": "Veri böyle: Türkiye'nin en büyük spor envanteri 2027-28'den itibaren yeniden dağıtılıyor. Bizim okumamız: kazanan şifreli, platform veya telekom modeli seçerse futbolun reklam erişimi, sponsorluk paketleri ve fiyatı değişir.",
+   "action": "İhale sonucunu bugün öğleden sonra takip edin; kazanana göre 2027-28 spor sponsorluk ve maç içi reklam varsayımlarını yeniden yazın.",
+   "counterView": "Katılımcı listesi basın bilgisidir; şartname alan her kurum teklif vermeyebilir ve TFF geçmişte teklifleri reddedip ihaleyi iptal etmiştir (2022).",
+   "sources": [
+    {
+     "name": "Milli Gazete • TFF yayın ihalesine kimler katılacak",
+     "url": "https://www.milligazete.com.tr/tff-yayin-ihalesine-kimler-katilacak-yayin-bedeli-ne-kadar-olacak-bes-paket-icin-teklif-yarisi",
+     "published": "29 Kasım 2026 22:17",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Onedio • Süper Lig'in beş sezonluk yayın hakları Riva'da ihaleye çıkıyor",
+     "url": "https://onedio.com/haber/tff-super-lig-in-bes-sezonluk-yayin-haklari-icin-riva-da-ihaleye-cikiyor-1398527",
+     "published": "29 Kasım 2026 18:37",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Medyascope • TFF yayın ihalesinde verilen teklifleri kabul etmedi",
+     "url": "https://medyascope.tv/2022/03/01/turkiye-futbol-federasyonu-yayin-ihalesinde-verilen-teklifleri-kabul-etmedi/",
+     "published": "1 Mart 2022 (arka plan; arama sonucu, sayfa açılmadı)",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ],
+   "image": {
+    "url": "https://milligazetecomtr.teimg.com/crop/1280x720/milligazete-com-tr/uploads/2026/11/tffden-futbol-yayin-ihalesi-oncesi-aciklama-5-yillik-donem-ve-yeni-teklif-alternatifl-3374178.webp",
+    "alt": "TFF yayın ihalesi haber görseli",
+    "credit": "Milli Gazete",
+    "sourceUrl": "https://www.milligazete.com.tr/tff-yayin-ihalesine-kimler-katilacak-yayin-bedeli-ne-kadar-olacak-bes-paket-icin-teklif-yarisi"
+   }
+  },
+  {
+   "id": "black-friday-abd-13-1-milyar-ai-donusum",
+   "title": "ABD'de Black Friday online harcaması 13,1 milyar dolar; AI trafiği %68 daha iyi dönüşüyor",
+   "region": "Global",
+   "category": "Dijital & AI",
+   "layer": "Tüketici ve ekonomi",
+   "market": "ABD",
+   "eventDate": "27 Kasım 2026 (Black Friday); 30 Kasım 2026 (Cyber Monday, tahmin)",
+   "summary": "Adobe verisine göre ABD'de Black Friday online harcaması yıllık %11 artışla 13,1 milyar dolara ulaştı; mağaza trafiği %2,2 düştü.",
+   "body": [
+    "Gerçekleşen: Black Friday online harcama 13,1 milyar dolar, yıllık +%11 (Adobe Analytics, Reuters).",
+    "Chatbot ve AI tarayıcılardan gelen trafik bir yıl öncesine göre %68 daha etkili satışa dönüşüyor (Adobe).",
+    "Tahmin: Cyber Monday (bugün) online harcaması %6,2 artışla 15,1 milyar dolar (Adobe).",
+    "Mağaza ziyaretleri yıllık %2,2 düştü, yaklaşık 930 milyon (PassBy verisi, Reuters)."
+   ],
+   "impact": "Veri böyle: kampanya günlerinde para ekrana kayıyor, AI asistanından gelen ziyaretçi daha çok satın alıyor. Bizim okumamız: Türkiye'deki Kasım indirimlerinde de arama ve retail media bütçeleri AI kaynaklı trafiği ayrı ölçecek biçimde kurulmalı.",
+   "action": "Efsane Cuma kampanyalarında AI asistanı ve tarayıcıdan gelen trafiği analitikte ayrı kanal olarak etiketleyip dönüşümünü ölçün.",
+   "counterView": "Rakamlar ABD'ye ve Adobe'nin ölçtüğü perakendecilere aittir, enflasyondan arındırılmamıştır; AI trafiğinin payı hâlâ küçüktür.",
+   "sources": [
+    {
+     "name": "WHBL / Reuters • Black Friday online shopping rises to $13.1 billion",
+     "url": "https://whbl.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/",
+     "published": "28 Kasım 2026",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-11/28/2026-11-28T140859Z_2_LYNXMPEMAR09W_RTROPTP_3_HOLIDAYSHOPPING-RETAIL-BLACK-FRIDAY.JPG",
+    "alt": "ABD'de Black Friday alışverişi",
+    "credit": "Reuters",
+    "sourceUrl": "https://whbl.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/"
+   }
+  },
+  {
+   "id": "fransa-senato-yuzde-3-haber-vergisi",
+   "title": "Fransa Senatosu haber kullanan arama, sosyal ve AI platformlarına %3 vergiyi kabul etti",
+   "region": "Global",
+   "category": "Dijital & AI",
+   "layer": "Düzenleme ve sektör",
+   "market": "Fransa",
+   "eventDate": "26 Kasım 2026 (Senato oylaması); 1 Ocak 2027 (önerilen başlangıç)",
+   "summary": "Fransa Senatosu, haber içeriğine erişim sağlayan büyük platformların Fransa'daki reklam gelirine %3 vergi getiren bütçe değişikliğini kabul etti.",
+   "body": [
+    "Senato 26 Kasım'da I-3054 değişikliğini oylamasız kabul etti; hükümet görüşü olumsuzdu.",
+    "Kapsam: arama motorları, sosyal ağlar, video ve mesajlaşma servisleri ile AI sistemleri.",
+    "Eşik: önceki yıl grup cirosu 25 milyon euroyu aşanlar; yayıncılara ödenen tutarlar düşülüyor.",
+    "Önerilen başlangıç 1 Ocak 2027; ancak henüz yasa değil, iki meclis uzlaşması gerekiyor (PPC Land)."
+   ],
+   "impact": "Veri böyle: Avrupa'da haber içeriği karşılığında platform reklam gelirinden pay isteyen yeni bir araç gündemde. Bizim okumamız: yasalaşırsa maliyet reklam fiyatlarına yansıyabilir; Türkiye'deki dijital hizmet vergisi tartışmasına da örnek olur.",
+   "action": "Fransa'da yayın yapan global müşteriler için 2027 dijital bütçe senaryosuna olası platform fiyat artışını not edin, bütçe yasasının son halini izleyin.",
+   "counterView": "Değişiklik hükümetin karşı çıktığı bir Senato önergesidir; Ulusal Meclis aşamasında düşebilir veya değişebilir.",
+   "sources": [
+    {
+     "name": "PPC Land • 3% tax on search, social and AI firms using news wins French Senate vote",
+     "url": "https://ppc.land/3-tax-on-search-social-and-ai-firms-using-news-wins-french-senate-vote/",
+     "published": "29 Kasım 2026 18:12 UTC",
+     "country": "Fransa",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://ppc.land/content/images/2026/11/france-senate-3-percent-news-tax-platforms-ai-kiosk-toll.jpg",
+    "alt": "Fransa Senatosu haber vergisi illüstrasyonu",
+    "credit": "PPC Land",
+    "sourceUrl": "https://ppc.land/3-tax-on-search-social-and-ai-firms-using-news-wins-french-senate-vote/"
+   }
+  },
+  {
+   "id": "asa-tonys-sainsburys-sponsorlu-arama-hfss",
+   "title": "İngiltere ASA, Tony's Chocolonely'nin Sainsbury's sponsorlu arama reklamlarını yasakladı",
+   "region": "Global",
+   "category": "Ajans & Marka",
+   "layer": "Marka ve kampanya",
+   "market": "Birleşik Krallık",
+   "eventDate": "25 Kasım 2026 (ASA kararı)",
+   "label": "Gecikmeli fakat önemli",
+   "summary": "ASA, Tony's Chocolonely'nin Sainsbury's sitesinde 'chocolate' aramasının ilk üç sırasına ücretle yerleştirdiği ürün listelerini az sağlıklı gıda reklam yasağına aykırı buldu.",
+   "body": [
+    "Karar 25 Kasım: üç adet 127 g çikolata, 12 Ağustos'ta aramanın ilk üç sırasında görüldü.",
+    "Kural: CAP Kodu 15.19, az sağlıklı gıdanın online reklam yasağı; 5 Ocak 2026'dan beri yürürlükte.",
+    "ASA'ya göre ücretle yükseltilen ürün listesi reklam sayılır; kullanıcının çikolata araması bunu değiştirmiyor.",
+    "Para cezası yok; karar Tony's'e yönelik, Sainsbury's'in sorumluluğu ayrıca ele alınmadı (PPC Land)."
+   ],
+   "impact": "Veri böyle: retail media sponsorlu listeleri artık reklam kuralları kapsamında yargılanıyor. Bizim okumamız: çikolata markaları için e-ticaret raf görünürlüğü de reklam denetimine girebilir; Türkiye'de benzer kural yok ama yön belli.",
+   "action": "Retail media sponsorlu ürün yerleşimlerini kategori reklam kurallarına göre ayrıca kontrol edecek bir onay adımı ekleyin.",
+   "counterView": "Karar İngiltere'ye özgü HFSS rejimine dayanıyor; Türkiye'de çikolata reklamına bu türden bir online kısıt bulunmuyor.",
+   "sources": [
+    {
+     "name": "PPC Land • UK watchdog bans 3 Tony's Chocolonely ads that topped Sainsbury's search",
+     "url": "https://ppc.land/uk-watchdog-bans-3-tonys-chocolonely-ads-that-topped-sainsburys-search/",
+     "published": "26 Kasım 2026 19:59 UTC",
+     "country": "Birleşik Krallık",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://ppc.land/content/images/2026/11/asa-tonys-chocolonely-sainsburys-sponsored-search-hfss-ban-three-bars-roped-pedestal.jpg",
+    "alt": "Sponsorlu aramada çikolata ürünleri illüstrasyonu",
+    "credit": "PPC Land",
+    "sourceUrl": "https://ppc.land/uk-watchdog-bans-3-tonys-chocolonely-ads-that-topped-sainsburys-search/"
+   }
+  },
+  {
+   "id": "chatgpt-reklam-erisim-siklik-metrikleri",
+   "title": "ChatGPT reklamlarına tekil erişim ve sıklık ölçümü geldi",
+   "region": "Global",
+   "category": "Dijital & AI",
+   "layer": "Platform ve ürün",
+   "market": "Global",
+   "eventDate": "25 Kasım 2026 (OpenAI reklamveren duyurusu)",
+   "label": "Gecikmeli fakat önemli",
+   "summary": "OpenAI, ChatGPT reklam yöneticisine ve API'sine tekil erişim, sıklık ve buna bağlı dokuz yeni kitle metriği ekledi.",
+   "body": [
+    "Ads Manager ve Ads API artık tekil erişim ve sıklık tahmin ediyor; dokuz yeni kitle metriği eklendi.",
+    "Yeni metrikler arasında Unique CTR, Unique CPC ve 1.000 kişiye ulaşma maliyeti var.",
+    "Business Agents ABD dışındaki desteklenen pazarlara açılıyor; pazarlar adlandırılmadı (OpenAI e-postası, PPC Land).",
+    "PPC Land'e göre reklamlar 21 Ekim itibarıyla 89 ülkede, 100.000'i aşkın reklamverenle yayında."
+   ],
+   "impact": "Veri böyle: ChatGPT reklamı ilk kez TV ve sosyal medyayla aynı dili, yani erişim ve sıklığı raporluyor. Bizim okumamız: AI reklamı denemeden kampanya planına girmeye hazırlanıyor; ama metrikler platformun kendi tahmini.",
+   "action": "ChatGPT reklam testlerinde erişim ve sıklık hedefini önceden yazın, sonuçları bağımsız marka etkisi ölçümüyle karşılaştırın.",
+   "counterView": "Erişim rakamları platformun kendi modelidir, bağımsız denetim yok; Türkiye'nin desteklenen pazarlar arasında olup olmadığı açıklanmadı.",
+   "sources": [
+    {
+     "name": "PPC Land • ChatGPT ad reports add 9 metrics built on how many people see the ads",
+     "url": "https://ppc.land/chatgpt-ad-reports-add-9-metrics-built-on-how-many-people-see-the-ads/",
+     "published": "25 Kasım 2026 23:15 UTC",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://ppc.land/content/images/size/w1200/2026/11/chatgpt-ads-reach-frequency-nine-audience-metrics-people-counter-crowd-speech-bubble.jpg",
+    "alt": "ChatGPT reklam erişim metrikleri illüstrasyonu",
+    "credit": "PPC Land",
+    "sourceUrl": "https://ppc.land/chatgpt-ad-reports-add-9-metrics-built-on-how-many-people-see-the-ads/"
+   }
+  },
+  {
+   "id": "asci-hindistan-meta-1563-ihlalli-reklam",
+   "title": "Hindistan'da reklam öz denetim kurulu: ihlalli dijital reklamların %73'ü Meta'da",
+   "region": "Global",
+   "category": "Ölçüm & Araştırma",
+   "layer": "Düzenleme ve sektör",
+   "market": "Hindistan",
+   "eventDate": "Nisan-Eylül 2026 (rapor dönemi); Kasım 2026 (yayım)",
+   "summary": "Hindistan reklam öz denetim kurulu ASCI'nin altı aylık raporuna göre kural ihlali bulunan dijital reklamların %73,4'ü, yani 1.563'ü Meta platformlarındaydı.",
+   "body": [
+    "Nisan-Eylül 2026'da 2.308 reklam incelendi, 2.173'ünde ihlal bulundu (ASCI, PPC Land aktarımı).",
+    "Dijital ihlallerin %73,4'ü, 1.563 reklam, Meta platformlarında.",
+    "En büyük kategori 590 reklamla yasadışı ve offshore bahis."
+   ],
+   "impact": "Veri böyle: büyük bir pazarda sorunlu reklamın çoğu tek platform grubunda toplanıyor. Bizim okumamız: marka güvenliği riski bahis gibi yasadışı reklamlarla aynı akışta görünmekten geliyor; Türkiye'de de bahis reklamı denetimi gündemde.",
+   "action": "Meta kampanyalarında marka güvenliği raporlarını isteyin, yasadışı bahis içeriğinin yanında görünmeye karşı hariç tutma listelerini güncelleyin.",
+   "counterView": "ASCI şikâyet ve izleme bazlı çalışır; Meta'nın payı, platformun reklam hacmi büyüklüğünü de yansıtır ve oran olarak yorumlanmamalıdır.",
+   "sources": [
+    {
+     "name": "PPC Land • Meta carried 1,563 ads that broke India's ad code, watchdog finds",
+     "url": "https://ppc.land/meta-carried-1-563-ads-that-broke-indias-ad-code-watchdog-finds/",
+     "published": "29 Kasım 2026 17:14 UTC",
+     "country": "Hindistan",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://ppc.land/content/images/2026/11/asci-india-meta-1563-ads-broke-code-offshore-betting-590-blue-billboard-tower-dice-inspector-clipboard.jpg",
+    "alt": "ASCI raporu illüstrasyonu",
+    "credit": "PPC Land",
+    "sourceUrl": "https://ppc.land/meta-carried-1-563-ads-that-broke-indias-ad-code-watchdog-finds/"
+   }
+  }
+ ],
+ "signals": [
+  {
+   "layer": "Tüketici ve ekonomi",
+   "region": "Türkiye",
+   "text": "TÜİK Kasım enflasyonunu 3 Aralık perşembe 10.00'da açıklayacak; Bloomberg HT anketinde beklenti aylık %1,10, yıllık %30,10. Ekim yıllık %29,77'ydi.",
+   "source": "Habertürk",
+   "url": "https://www.haberturk.com/bilgi/foto/kasim-ayi-enflasyon-beklentisi-belli-oldu-2026-kasim-enflasyonu-ne-zaman-aciklanacak-yuzde-kac-olacak-g-3930352",
+   "published": "2026-11-28"
+  },
+  {
+   "layer": "Düzenleme ve sektör",
+   "region": "Türkiye",
+   "text": "Efsane Cuma kampanyaları 27 Kasım'da başladı; Ticaret Bakanlığı'na göre sahte indirimde idari para cezası üst sınırı 39.916.524 TL.",
+   "source": "Manşet Haber (Bakanlık açıklamasına atıfla)",
+   "url": "https://mansethaber.com/haber/27-kasim-efsane-cuma-basladi-sahte-indirimlere-399-milyon-tl-ceza",
+   "published": "2026-11-27"
+  },
+  {
+   "layer": "Tüketici ve ekonomi",
+   "region": "Türkiye",
+   "text": "Marketing Türkiye'nin aktardığı Twentify 'E-Ticaret 2026' verisine göre online alışverişçilerin %31'i indirim dönemini bekleyip alışverişi erteliyor, %43'ü indirimleri yetersiz buluyor.",
+   "source": "Marketing Türkiye",
+   "url": "https://www.marketingturkiye.com.tr/haberler/black-friday-sepette-indirim-akilda-suphe/",
+   "published": "2026-11-28"
+  },
+  {
+   "layer": "Medya tüketimi ve izleyici",
+   "region": "Global",
+   "text": "Amplified'ın 'Beyond the Benchmark' serisinin 3. bölümünde Domino's reklamı web pre-roll dikkat kıyasını %2,8 aştı; fark açılıştan sonra, tutma bölümünde oluştu.",
+   "source": "Amplified",
+   "url": "https://www.amplified.co/insight/beyond-the-benchmark-dominos",
+   "published": "2026-11-27"
+  },
+  {
+   "layer": "Platform ve ürün",
+   "region": "Türkiye",
+   "text": "Netflix'in Türkiye'de yeni yaratıcılara açık 'Sıradaki Hikaye' proje sunum günü bugün; şirket 2026-2028 için yerli yapımlara 10 milyar TL ayırdığını açıklamıştı.",
+   "source": "Onedio",
+   "url": "https://onedio.com/haber/netflix-ten-yerli-dizi-ve-filmler-icin-dev-hamle-turkiye-ye-10-milyar-tl-yatirim-yapacak-1393545",
+   "published": "2026-11-05"
+  }
+ ],
+ "attitudeRadar": {
+  "note": "Günün haberlerinden okunan sinyaller; tek kaynaklı olanlar İşaret'tir, ölçüm değildir.",
+  "items": [
+   {
+    "tag": "AI ajanlı alışveriş",
+    "text": "ABD Black Friday'inde chatbot ve AI tarayıcı trafiği bir yıl öncesine göre %68 daha etkili satışa dönüştü; ChatGPT reklamı erişim ve sıklık raporlamaya başladı.",
+    "basis": "Veri",
+    "recurrence": "Tekrar ediyor",
+    "refs": [
+     "black-friday-abd-13-1-milyar-ai-donusum",
+     "chatgpt-reklam-erisim-siklik-metrikleri"
+    ]
+   },
+   {
+    "tag": "prime-time yeniden dağılım",
+    "text": "Kanal D salı ve perşembe akşamlarını yeniden kuruyor, Show TV'nin gündüz dizisi bir hafta kaydı; Aralık'ın ilk yarısında kuşaklar oturmuş değil.",
+    "basis": "İşaret",
+    "recurrence": "Tekrar ediyor",
+    "refs": [
+     "menekse-7-aralik-susuz-yaz-haysiyet-persembe"
+    ]
+   },
+   {
+    "tag": "retail media denetimi",
+    "text": "İngiltere'de sponsorlu ürün listesi reklam sayıldı ve az sağlıklı gıda kuralıyla yasaklandı; perakende sitelerinin raf görünürlüğü reklam denetimine giriyor.",
+    "basis": "İşaret",
+    "recurrence": "Yeni",
+    "refs": [
+     "asa-tonys-sainsburys-sponsorlu-arama-hfss"
+    ]
+   },
+   {
+    "tag": "platform vergisi ve sorumluluğu",
+    "text": "Fransa'da haber kullanan platformlara %3 vergi Senato'dan geçti, Hindistan'da ihlalli reklamların çoğu Meta'da çıktı; platformlardan bedel ve sorumluluk talebi artıyor.",
+    "basis": "İşaret",
+    "recurrence": "Yeni",
+    "refs": [
+     "fransa-senato-yuzde-3-haber-vergisi",
+     "asci-hindistan-meta-1563-ihlalli-reklam"
+    ]
+   }
+  ]
+ },
+ "matchesWindow": "30 Kasım – 6 Aralık 2026",
+ "matches": [
+  {
+   "date": "2026-11-30",
+   "time": "21:00",
+   "sport": "Futbol",
+   "competition": "Süper Lig, 13. hafta",
+   "home": "Beşiktaş",
+   "away": "Galatasaray",
+   "broadcaster": null,
+   "source": "https://www.fotomac.com.tr/haberler/2026/11/30/30-kasim-2026-mac-programi-bugun-kimin-maci-var-hangi-kanalda",
+   "note": "Saat Fotomaç, Sabah ve Spor Ekranı'nda aynı; ertelenmedi (Milli Gazete, 27 Kasım). Hak sahibi beIN Sports, maç bazında resmî teyit yok.",
+   "tags": [
+    "Derbi"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "time": null,
+   "sport": "Basketbol",
+   "competition": "EuroLeague, 15. hafta",
+   "home": "Fenerbahçe Beko",
+   "away": "Kızılyıldız",
+   "broadcaster": null,
+   "source": "https://www.kanalda.com.tr/takim/fenerbahce-beko",
+   "note": "Tek ikincil kaynak 20.45 ve S Sport Plus diyor; EuroLeague sayfası açılmadı. Hak sahibi S Sport Plus, maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-03",
+   "time": null,
+   "sport": "Basketbol",
+   "competition": "EuroLeague, 15. hafta",
+   "home": "Anadolu Efes",
+   "away": "Valencia Basket",
+   "broadcaster": null,
+   "source": "https://www.kanalda.com.tr/takim/anadolu-efes",
+   "note": "Tek ikincil kaynak 20.30 ve S Sport Plus diyor; EuroLeague sayfası açılmadı. Hak sahibi S Sport Plus, maç bazında teyitsiz."
+  }
+ ],
+ "highlights": [
+  "Show TV'nin günlük dizisi Menekşe 30 Kasım yerine 7 Aralık'ta, hafta içi 16.30'da başlıyor.",
+  "Süper Lig'in 2027-2032 yayın hakları bugün 14.00'te Riva'da ihalede.",
+  "ABD'de Black Friday online harcaması 13,1 milyar dolar (+%11); AI trafiği %68 daha etkili dönüşüyor."
+ ],
+ "watchlist": [
+  "30 Kasım öğleden sonra: TFF yayın ihalesi teklifleri, kazanan ve paket bedelleri.",
+  "30 Kasım 21.00 Beşiktaş–Galatasaray derbisi; bugün Netflix Türkiye proje sunum günü açıklamaları.",
+  "1 Aralık: Susuz Yaz'ın Kanal D salı 20.00 açılışı; 1 Aralık Netflix Türkiye 23-29 Kasım Top 10.",
+  "3 Aralık 10.00: TÜİK Kasım enflasyonu; Haysiyet'in perşembe 20.00 ilk bölümü ve 10 Aralık final teyidi.",
+  "Adobe Cyber Monday gerçekleşen verisi; Spotify Wrapped 2026 (Aralık başı bekleniyor).",
+  "Aralık başı ajans reklam harcama tahminleri (WPP Media, Magna, Dentsu): bu sabah yayımlandığına dair kanıt yok."
+ ],
+ "limitations": [
+  "Sürüm seçki: 7 kanalın resmî yayın akışı, Birsen Altuntaş ana sayfası ve spor resmî kaynakları (TBF, TVF, VolleyStation, S Sport Plus, beIN, TRT Spor, kulüpler, UEFA, EuroLeague) izin hatası verdi (PROVENANCE_REQUIRED). TV haftalık tablosu derleme sitelerinden (Televizyon Gazetesi, tugbam, 1001dizi) okundu; hiçbir 20.00 hücresi resmî akışla teyit edilmedi, yeni/tekrar ayrımı çoğu günde yapılamadı.",
+  "TV dizi takviminde yalnız Menekşe (7 Aralık, resmî), Kanal D salı Susuz Yaz ve perşembe Haysiyet (haber kaynaklı) işlendi; diğer kayıtlar † durumunda kaldı. MasterChef final tarihi bulunamadı. NOW pazartesi/salı Anne Yarısı ve NOW cuma kuşağı kaynaklar arasında çelişkili.",
+  "Spor: Beşiktaş'ın EuroLeague 15. hafta maçı bulunamadı; Fenerbahçe ve Efes maç saatleri tek ikincil kaynakta (20.45 / 20.30) olduğu için panelde teyitsiz. CEV Kadınlar Şampiyonlar Ligi 1-3 Aralık maçları (VakıfBank, Eczacıbaşı, Fenerbahçe, Galatasaray) organizasyon ve saat dilimi teyit edilemediği için panele alınmadı. Bu hafta Sultanlar Ligi'nde büyük takımlar arası derbi yok; Süper Lig 14. haftasında derbi yok; Türk kulüplerinin Avrupa maçı 3-4 Aralık'ta yok (TFF), sıradakiler 8-10 Aralık.",
+  "Türkiye sektör: MediaCat, Marketing Türkiye ve Campaign TR ana sayfaları açılmadı; yalnız kategori/makale sayfaları okundu (partial). Pencere içinde medya ajansı konkuru, RTÜK kararı, Reklamcılar Derneği verisi veya 2026 Efsane Cuma Türkiye hacim açıklaması bulunamadı; bu kaynaklar için kontrol tamamlanamadı.",
+  "Rakip marka araması (16 marka) yapıldı; pencere içinde Türkiye'de yeni kampanya veya lansman bulunamadı. Şirket basın sayfaları bu sabah kontrol edilmedi (haftalık kontrol çarşamba), bu nedenle 'rakip gelişmesi yok' denemez.",
+  "Global haberlerin dördü PPC Land'den; asıl kaynaklara (senat.fr önergesi, ASA kararı, OpenAI e-postası, ASCI raporu) inilemedi. Black Friday verisi Reuters aktarımı, Adobe'nin kendi sayfası açılmadı.",
+  "Yaratıcı Mecra Uygulamaları: doğrulanmış, daha önce kullanılmamış güçlü vaka bulunamadı (Hershey's 'Pinky Up' ve Milka 'Grandparents' mecra fikri içermediği için elendi); bölüm bugün yok.",
+  "Dijital gündem şeridi yok: yalnız Netflix Türkiye Top 10 açıldı ve en son liste 16-22 Kasım haftası; Google Trends TR izin hatası verdi, YouTube, TikTok ve Spotify listeleri bulunamadı. Media Guru'larından Notlar paneli yok: beş araştırmacı için pencere içinde yeni yayın bulunamadı (Amplified'ın Domino's analizi kişi atfı olmadığı için sinyale alındı).",
+  "Görsel: 7 ana haberin tamamında kaynak sayfa görseli kullanıldı; görsellerin bulut ortamından açıldığı test edilemedi."
+ ],
+ "corrections": [
+  "27 Kasım sayısında Menekşe'nin 30 Kasım pazartesi 16.30'da başlayacağı yazılmıştı (o sabahki Show TV sayfasına göre doğruydu). Show TV aynı sayfayı 27 Kasım 17.56'da güncelledi: yeni başlangıç 7 Aralık pazartesi, hafta içi 16.30. Bu sayıda kart ve TV dizi takvimi güncellendi."
+ ]
+}

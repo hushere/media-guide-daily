@@ -1,0 +1,149 @@
+{
+ "date": "2026-11-30",
+ "sources": {
+  "tv-atv": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; ATV kuşağı derleme sitelerinden"
+  },
+  "tv-now": {
+   "status": "partial",
+   "relevant": true,
+   "note": "arama sonucundaki URL ile yalnız 29 Kasım ve haftalık yeni bölüm tablosu okundu; ilk deneme izin hatası"
+  },
+  "tv-show": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "akış açılmadı; Show TV Menekşe dizi sayfası (resmî) okundu"
+  },
+  "tv-kanald": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "tv-star": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "tv-trt1": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "yedek yayinakislari.com yalnız 30 Kasım"
+  },
+  "tv-tv8": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "tv-birsen": {
+   "status": "partial",
+   "relevant": true,
+   "note": "ana sayfa izin hatası; Hamal makalesi (19 Kasım) okundu"
+  },
+  "tv-televizyongazetesi": {
+   "status": "opened",
+   "relevant": true,
+   "note": "bu akşam akışı, yeni diziler listesi, Menekşe ve Susuz Yaz yazıları okundu"
+  },
+  "spor-tff": {
+   "status": "partial",
+   "relevant": true,
+   "note": "ana sayfa izin hatası; Avrupa kupaları maç günleri duyurusu (28 Ağustos) arama sonucundan okundu"
+  },
+  "spor-tbf": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-tvf": {
+   "status": "partial",
+   "relevant": false,
+   "note": "arama sonucundaki sayfalar eski sezona ait, kullanılmadı"
+  },
+  "spor-volleystation": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "/tr/schedule site_error"
+  },
+  "spor-ssportplus": {
+   "status": "partial",
+   "relevant": false,
+   "note": "EuroLeague arşiv sayfası eski sezon"
+  },
+  "spor-bein": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-trtspor": {
+   "status": "search_only",
+   "note": "ana sayfa izin hatası; haber sayfası site hatası"
+  },
+  "spor-sporekrani": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Süper Lig programı ve maç sayfası okundu"
+  },
+  "spor-kulup-mac-merkezleri": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "bjk, galatasaray, fenerbahce, trabzonspor, anadoluefessk"
+  },
+  "sektor-mediacat": {
+   "status": "partial",
+   "relevant": true,
+   "note": "ana sayfa izin hatası; Ajanslar kategorisi, etiket sayfaları ve makaleler okundu"
+  },
+  "sektor-marketingturkiye": {
+   "status": "partial",
+   "relevant": true,
+   "note": "ana sayfa izin hatası; makaleler okundu (Black Friday 28 Kasım)"
+  },
+  "sektor-campaigntr": {
+   "status": "partial",
+   "relevant": false,
+   "note": "ana sayfa izin hatası; konkur etiket sayfası okundu, tarihler göreli"
+  },
+  "sektor-rtuk-reklamkurulu": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "rtuk.gov.tr izin ve robots; ticaret.gov.tr izin"
+  },
+  "rakip-marka-arama": {
+   "status": "opened",
+   "relevant": false,
+   "note": "16 marka için arama yapıldı; pencere içi Türkiye gelişmesi yok (şirket sayfası okunmadı)"
+  },
+  "dijital-trends-tr": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "dijital-netflix-tr": {
+   "status": "opened",
+   "relevant": true,
+   "note": "TV ve film listeleri; en son hafta 16-22 Kasım"
+  },
+  "global-ppcland": {
+   "status": "opened",
+   "relevant": true,
+   "note": "dört makale okundu"
+  },
+  "guru-byron-sharp": {
+   "status": "search_only",
+   "note": "yeni yayın bulunamadı"
+  },
+  "guru-steven-bellman": {
+   "status": "search_only",
+   "note": "yeni yayın bulunamadı"
+  },
+  "guru-virginia-beal": {
+   "status": "search_only",
+   "note": "sonuç yok"
+  },
+  "guru-erica-riebe": {
+   "status": "search_only",
+   "note": "sonuç yok"
+  },
+  "guru-karen-nelson-field": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Amplified makale sayfası okundu; Kasım'da kişi atıflı yeni yayın yok"
+  }
+ }
+}
