@@ -258,7 +258,8 @@ def load_sources():
 def due_today(src, d):
     wd = _date.fromisoformat(d).weekday()
     c = src.get("cadence", "daily")
-    return c == "daily" or (c == "wed" and wd == 2) or (c == "fri" and wd == 4)
+    dd = _date.fromisoformat(d).day
+    return c == "daily" or (c == "wed" and wd == 2) or (c == "fri" and wd == 4) or (c == "monthly" and wd == 2 and dd <= 7)
 
 
 def coverage_checks(path, data):

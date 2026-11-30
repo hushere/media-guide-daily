@@ -28,7 +28,7 @@ Türkiye'de çalışan bir media planner/buyer için Türkçe bir Daily Media In
 ## 4. Kaynak ve doğrulama kuralları
 
 - Kaynak sırası: (1) resmî şirket/marka/kanal/federasyon/organizasyon açıklamaları, (2) orijinal araştırma yayıncısı, (3) güvenilir sektör yayınları, (4) ajans/platform vaka sayfaları, (5) güvenilir haber kaynakları, (6) sosyal medya yalnız resmî açıklama veya ilk sinyal olarak. Blog ve forumlar keşif sinyalidir, doğrulanmış kanıt değildir.
-- Türkiye kaynak havuzu: Marketing Türkiye, MediaCat, Campaign Türkiye, IAB Türkiye, MMA Türkiye, TİAK, Box Office Türkiye, yayıncılar ve resmî spor organizasyonları. Birsen Altuntaş öncelikli TV kaynaklarındandır; önemli bilgileri kanal, platform, yapım şirketi veya başka güvenilir kaynakla çapraz kontrol et, doğrulanmamış bilgiyi "Kulis" olarak etiketle.
+- Türkiye kaynak havuzu: Marketing Türkiye, MediaCat, Campaign Türkiye, IAB Türkiye, MMA Türkiye, TİAK, Box Office Türkiye, yayıncılar ve resmî spor organizasyonları. Genişletilmiş liste ve okuma kuralları: 4.3, kayıt: `data/sources.json`. Birsen Altuntaş öncelikli TV kaynaklarındandır; önemli bilgileri kanal, platform, yapım şirketi veya başka güvenilir kaynakla çapraz kontrol et, doğrulanmamış bilgiyi "Kulis" olarak etiketle.
 - Global havuz: WARC, Campaign, Adweek, Ad Age, The Drum, Digiday, Marketing Week, Nielsen, Kantar, GWI, Thinkbox, System1 ve platformların resmî açıklamaları.
 - Konuları Türkçe ve İngilizce sorgularla ara, gerekirse ilgili ülkenin dilinde de ara. Sorguları konuya, tarihe ve ülkeye göre çeşitlendir. Örnek sorgular: medya ajansı müşteri kazandı; retail media network launch; CTV advertising research; attention measurement advertising; media agency account win; chocolate brand campaign Turkey; upcoming cinema releases Turkey; sports schedule Turkey official broadcaster.
 - Başlık/snippet ile yetinme. Sayfayı aç; yayın tarihini, olay tarihini, içeriği ve iddianın asıl kaynağını kontrol et. Erişilemeyen kaynağı taranmış sayma. Paywall varsa belirt.
@@ -76,6 +76,19 @@ Her çalışmada, yayından önce `coverage/<bugün>.json` yazılır (`data/sour
 - Aynı kritik kaynak art arda 2 iş günü `inaccessible` ise `state/handoff.md` içine "art arda N gün" yaz. Günlük bildirim gönderme (arıza kalıcı olabilir, her gün mesaj gürültü olur). Yalnız **Cuma** bülteninde, haftanın kritik kaynak açılma oranı %50'nin altındaysa tek kısa mesaj gönder: oran, en çok başarısız alan adları ve erişimin arama yoluyla yürütüldüğü (kalıcı çözüm henüz bilinmiyor).
 - Doğrulayıcı bir alan adının kaynak bağlantılarının yarısından fazlasını oluşturduğunu bildirirse (UYARI), haberlerin asıl yayıncısına inilip inilmediğini `limitations` içinde belirt.
 - `python3 scripts/quality_report.py` ölçüm tablosunu verir; yalnız bilgi içindir.
+
+### 4.3 Türkiye kaynak genişletmesi ve araştırma kuralları (30 Kasım 2026, kullanıcı onaylı)
+
+Türkiye tarafı güçlendirilir; kapsam ve bülten düzeni değişmez. Kaynak listesi ve sıklıkları `data/sources.json` içindedir (gruplar `haber-tr`, `arastirma-tr`); bu bölüm yalnız okuma kurallarını verir.
+
+- **Kaynak katmanları.** Günlük haber siteleri (Pazarlamasyon, Webrazzi, AA, Ekonomim, Dünya, CNBC-e, Perakende.org) keşif ve ikincil kaynaktır: kampanya, ajans, yatırım, reklam teknolojisi, perakende medyası ve ölçüm haberlerini bulur. Önemli bilgi mümkünse markanın veya kuruluşun kendi açıklamasından teyit edilir. Araştırma kuruluşları (Ipsos, Gemius, RİAK, Twentify, FutureBright, KONDA Hayat Tarzları, PwC Türkiye, TÜAD, ARVAK) haftalık, Çarşamba taranır. Resmî ve dernek kaynakları (IAB Türkiye, MMA Türkiye, Reklamcılar Derneği, TÜİK, BTK) haftalıktır; Ticaret Bakanlığı, ETBİS ve DataReportal Türkiye aylıktır (ayın ilk Çarşambası). Hiçbiri kritik değildir, yani erişilemezse doğrulayıcı hata vermez; durumu yine 4.2'ye göre günlüğe yazılır.
+- **Adres.** URL'si kayıtta `null` olan kuruluş için adres uydurulmaz; ilk Çarşamba WebSearch ile bulunur, sayfa açılır ve doğrulanan adres `data/sources.json` içine yazılır.
+- **Hacim.** Türkiye ağırlığı 5-8 ana haber sınırı artırılarak değil, kısa sinyaller ve haftalık özet yoluyla artırılır (5.8). Tek kaynağın duyurusu tek haber olur; aynı araştırmayı veren birden çok yayın birleştirilir.
+- **Konu evreni.** Ajans ve müşteri değişimleri, kampanyalar, OOH, radyo, basın ve sinema reklamcılığı, sponsorluk ve markalı içerik, reklam teknolojisi, perakende medyası ve ölçüm. Çikolata, bisküvi, atıştırmalık ve FMCG izleme evreni öncelikli. Genel ekonomi haberi yalnız somut bir medya, marka veya tüketici bağlantısı varsa girer.
+- **Araştırma okuma kuralları.** Duyuru tarihini (yayın) saha dönemiyle karıştırma; ikisini ayrı yaz. Global araştırmayı Türkiye verisi gibi sunma; örneklemde Türkiye yoksa "global" etiketle. Örneklemi, ülkeyi, yöntemi ve finansman sağlayan kuruluşu kontrol et; yalnız özet açıksa özete dayan, ücretli raporun içeriğini tahmin etme. Araştırma kuruluşu kendi ürününü tanıtıyorsa bunu belirt.
+- **Metrik ayrımı.** Erişim, kullanıcı sayısı, izlenme, satış ve etkililik farklı şeylerdir. Biri açıklanmışsa diğerinin yerine yazılmaz, açıklanmayan sayı üretilmez.
+- **Sınırlar.** RİAK ve RTÜK yalnız araştırma ve yayın düzenlemesi kaynağıdır; günlük reyting, spor sonucu veya TV takvimi için kaynak sayılmaz. DataReportal global yayıncının derlemesidir; orijinal kaynağı yazılır ve "derleme" etiketlenir. Bu bölüm spor, global kapsam ve sınırlar, sinema, TV takvimi, yaratıcı mecra, Media Guru, yayın saati, tasarım ve otomasyon kurallarını değiştirmez.
+- **Durum ayrımı.** "Kontrol edildi, haber yok" (`opened`, `relevant: false`), "erişilemedi" (`inaccessible`) ve "kontrol edilmedi" (`not_checked`) ayrı yazılır; üçü birbirinin yerine kullanılmaz (4.2).
 
 ### 5.1 TV & Entertainment Türkiye
 

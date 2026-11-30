@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-27",
- "note": "Kaynak kaydı. critical=true: o gün kapsam günlüğünde durumu zorunlu. cadence: daily (hafta içi), wed, fri. url null: doğrulanmış tam adres yok, uydurulmaz.",
+ "updated": "2026-11-30",
+ "note": "Kaynak kaydı. critical=true: o gün kapsam günlüğünde durumu zorunlu. cadence: daily (hafta içi), wed, fri. url null: doğrulanmış tam adres yok, uydurulmaz. cadence: daily, wed, fri, monthly (ayın ilk Çarşambası). tier: official, secondary, research (özgün araştırma yayıncısı), compilation (derleme), search.",
  "sources": [
   {
    "id": "tv-atv",
@@ -270,7 +270,8 @@
    "url": null,
    "tier": "official",
    "critical": false,
-   "cadence": "daily"
+   "cadence": "daily",
+   "note": "30 Kasım 2026: RTÜK araştırma amaçlı eklendi (Medyametre, gençlerin medya kullanımı, yayın alışkanlıkları); günlük reyting veya spor sonucu takibi anlamına gelmez. 30 Kasım'da rtuk.gov.tr izin ve robots engeli verdi."
   },
   {
    "id": "dijital-trends-tr",
@@ -515,6 +516,246 @@
    "tier": "official",
    "critical": false,
    "cadence": "daily"
+  },
+  {
+   "id": "haber-pazarlamasyon",
+   "name": "Pazarlamasyon",
+   "group": "haber-tr",
+   "url": "https://pazarlamasyon.com",
+   "tier": "secondary",
+   "critical": false,
+   "cadence": "daily",
+   "note": "Marka, kampanya, pazarlama, ajans. 26 Kasım'da makaleleri açıldı. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "haber-webrazzi",
+   "name": "Webrazzi",
+   "group": "haber-tr",
+   "url": "https://webrazzi.com",
+   "tier": "secondary",
+   "critical": false,
+   "cadence": "daily",
+   "note": "Dijital ekosistem, reklam teknolojisi, e-ticaret, platform. Daha önce kayıt yok. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "haber-aa",
+   "name": "Anadolu Ajansı",
+   "group": "haber-tr",
+   "url": "https://www.aa.com.tr",
+   "tier": "secondary",
+   "critical": false,
+   "cadence": "daily",
+   "note": "Şirket açıklamaları, sektör verileri, resmî kurum duyuruları. 27 Kasım'da açıldı. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "haber-ekonomim",
+   "name": "Ekonomim",
+   "group": "haber-tr",
+   "url": "https://www.ekonomim.com",
+   "tier": "secondary",
+   "critical": false,
+   "cadence": "daily",
+   "note": "Reklamveren sektörler, perakende, tüketici. 13 Kasım'da site hatası kaydı var. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "haber-dunya",
+   "name": "Dünya",
+   "group": "haber-tr",
+   "url": "https://www.dunya.com",
+   "tier": "secondary",
+   "critical": false,
+   "cadence": "daily",
+   "note": "Sektörel gelişmeler, marka yatırımları. 9-13 ve 26 Kasım'da site hatası kaydı var. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "haber-cnbce",
+   "name": "CNBC-e",
+   "group": "haber-tr",
+   "url": "https://www.cnbce.com",
+   "tier": "secondary",
+   "critical": false,
+   "cadence": "daily",
+   "note": "Şirket, tüketici ve reklam sektörünü etkileyen ekonomi. 12-16 Kasım'da açıldı. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "haber-perakendeorg",
+   "name": "Perakende.org",
+   "group": "haber-tr",
+   "url": "https://perakende.org",
+   "tier": "secondary",
+   "critical": false,
+   "cadence": "daily",
+   "note": "FMCG, perakende, alışveriş davranışı, kategori araştırmaları. Daha önce kayıt yok. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-ipsos",
+   "name": "Ipsos Türkiye",
+   "group": "arastirma-tr",
+   "url": "https://www.ipsos.com/tr-tr",
+   "tier": "research",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Medya ve marka iletişimi, tüketici davranışı, Panel Postası, Alışveriş Yıllığı, reklam araştırmaları. Ticari kuruluş: kendi araştırmasını tanıtır, bağımsız ölçüm sayma. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-gemius",
+   "name": "Gemius Türkiye",
+   "group": "arastirma-tr",
+   "url": "https://gemius.com/tr/",
+   "tier": "research",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Dijital izleyici, reklam rekabeti, erişim, çapraz medya ölçümü. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-riak",
+   "name": "RİAK",
+   "group": "arastirma-tr",
+   "url": "https://www.riak.com.tr/duyurular",
+   "tier": "research",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Radyo dinleme araştırmaları ve ölçüm sistemi. Yalnız araştırma amaçlı; günlük reyting takibi anlamına gelmez. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-twentify",
+   "name": "Twentify",
+   "group": "arastirma-tr",
+   "url": "https://www.twentify.com/tr/icgoru-raporlari",
+   "tier": "research",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Gençler, e-ticaret, satın alma yolculuğu, kanal tercihi. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-futurebright",
+   "name": "FutureBright",
+   "group": "arastirma-tr",
+   "url": "https://futurebright.com.tr/research/",
+   "tier": "research",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Yaşam tarzları, tüketim motivasyonları, gençler, toplumsal dönüşüm. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-konda-hayat",
+   "name": "KONDA Hayat Tarzları",
+   "group": "arastirma-tr",
+   "url": "https://hayattarzlari.com.tr/",
+   "tier": "research",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Hedef kitle segmentleri, marka tercihi, platform üyelikleri, medya kullanımı. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-pwc-tr",
+   "name": "PwC Türkiye",
+   "group": "arastirma-tr",
+   "url": "https://www.pwc.com.tr",
+   "tier": "research",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Türkiye örneklemi bulunan tüketici, perakende, alışveriş araştırmaları. 26 Kasım'da açıldı. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-tuad",
+   "name": "TÜAD",
+   "group": "arastirma-tr",
+   "url": "https://tuad.org.tr",
+   "tier": "research",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Araştırma sektörü yayınları, yöntemler, yeni araştırma kaynaklarının keşfi. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-arvak",
+   "name": "ARVAK",
+   "group": "arastirma-tr",
+   "url": "https://www.arvak.com.tr",
+   "tier": "research",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Açıkhava sektörünün gelişimi, ölçümleme, araştırma duyuruları. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-iab-tr",
+   "name": "IAB Türkiye",
+   "group": "arastirma-tr",
+   "url": null,
+   "tier": "official",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Dijital reklam araştırmaları ve duyuruları. Önceki talimatlarda ad olarak izleniyordu, kapsam kaydı yoktu. Tam adres uydurulmaz: ilk Çarşamba arama ile doğrulanıp bu kayda yazılır."
+  },
+  {
+   "id": "arastirma-mma-tr",
+   "name": "MMA Türkiye",
+   "group": "arastirma-tr",
+   "url": null,
+   "tier": "official",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Mobil ve pazarlama araştırmaları. Önceki talimatlarda ad olarak izleniyordu, kapsam kaydı yoktu. Tam adres uydurulmaz: ilk Çarşamba arama ile doğrulanıp bu kayda yazılır."
+  },
+  {
+   "id": "arastirma-reklamcilar-dernegi",
+   "name": "Reklamcılar Derneği",
+   "group": "arastirma-tr",
+   "url": null,
+   "tier": "official",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Reklam yatırımı verileri (ör. 9 aylık veri). Önceki talimatlarda ad olarak izleniyordu, kapsam kaydı yoktu. Tam adres uydurulmaz: ilk Çarşamba arama ile doğrulanıp bu kayda yazılır."
+  },
+  {
+   "id": "arastirma-tuik",
+   "name": "TÜİK",
+   "group": "arastirma-tr",
+   "url": null,
+   "tier": "official",
+   "critical": false,
+   "cadence": "wed",
+   "note": "Hane halkı bilişim ve tüketici verileri. Önceki talimatlarda ad olarak izleniyordu, kapsam kaydı yoktu. Tam adres uydurulmaz: ilk Çarşamba arama ile doğrulanıp bu kayda yazılır."
+  },
+  {
+   "id": "arastirma-btk",
+   "name": "BTK",
+   "group": "arastirma-tr",
+   "url": null,
+   "tier": "official",
+   "critical": false,
+   "cadence": "wed",
+   "note": "İnternet ve mobil abone göstergeleri. Önceki talimatlarda ad olarak izleniyordu, kapsam kaydı yoktu. Tam adres uydurulmaz: ilk Çarşamba arama ile doğrulanıp bu kayda yazılır."
+  },
+  {
+   "id": "arastirma-datareportal-tr",
+   "name": "DataReportal Türkiye",
+   "group": "arastirma-tr",
+   "url": "https://datareportal.com/digital-in-turkey",
+   "tier": "compilation",
+   "critical": false,
+   "cadence": "monthly",
+   "note": "Türkiye internet, sosyal medya, mobil kullanım göstergeleri. Global yayıncının derlemesi: ikincil derleme olarak etiketle, orijinal kaynağını yaz. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-ticaret",
+   "name": "Ticaret Bakanlığı",
+   "group": "arastirma-tr",
+   "url": "https://www.ticaret.gov.tr",
+   "tier": "official",
+   "critical": false,
+   "cadence": "monthly",
+   "note": "E-ticaret raporları, kategori ve alışveriş verileri. 26 Kasım'da haber sayfası açıldı. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "arastirma-etbis",
+   "name": "ETBİS",
+   "group": "arastirma-tr",
+   "url": "https://etbis.ticaret.gov.tr",
+   "tier": "official",
+   "critical": false,
+   "cadence": "monthly",
+   "note": "E-ticaret bilgi sistemi verileri. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
   }
  ]
 }
