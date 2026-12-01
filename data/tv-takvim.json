@@ -1,7 +1,7 @@
 {
  "title": "2026 TV Dizi Takvimi",
- "updated": "2026-11-30",
- "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (son kontrol 30 Kasım 2026; 7 kanalın resmî akışı açılamadı, yalnız Show TV Menekşe sayfası açıldı; Kanal D salı/perşembe değişikliği kanal fragmanı ve haber kaynaklarıyla işlendi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
+ "updated": "2026-12-01",
+ "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (son deneme 1 Aralık 2026; 7 kanalın resmî akışı açılamadı, checked tarihleri ilerletilmedi; yalnız teyitsiz notlar eklendi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
  "channels": [
   "ATV",
   "KANAL D",
@@ -95,7 +95,8 @@
    "status": "yayinda",
    "time": "20.00",
    "checked": "2026-11-25",
-   "source": "https://www.kanald.com.tr/yayin-akisi"
+   "source": "https://www.kanald.com.tr/yayin-akisi",
+   "note": "Final (13. bölüm) 10 Aralık perşembe 20.00 bildiriliyor; haber kaynaklı, resmî akışta teyitsiz (Televizyon Gazetesi, ede TV, 30 Kasım)"
   },
   {
    "channel": "KANAL D",
@@ -224,7 +225,8 @@
    "status": "yayinda",
    "time": "20.00",
    "checked": "2026-11-12",
-   "source": "https://www.nowtv.com.tr/yayin-akisi"
+   "source": "https://www.nowtv.com.tr/yayin-akisi",
+   "note": "Derlemelere göre 1 Aralık salı yeni bölüm, 30 Kasım pazartesi tekrar; resmî akışta teyitsiz"
   },
   {
    "channel": "NOW",

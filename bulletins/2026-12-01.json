@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-01",
+ "title": "Süper Lig hakları yine beIN'de: 342 milyon dolar; Susuz Yaz bu akşam başlıyor",
+ "summary": "TFF'nin beş sezonluk yayın ihalesini beIN Media Group 342 milyon dolarla kazandı. Kanal D'de Susuz Yaz bu akşam başlıyor, Haysiyet 10 Aralık'ta bitiyor. Black Friday'de AI ajanı trafiği insan trafiğinden hızlı arttı.",
+ "edition": "selection",
+ "window": "30 Kasım 2026 08:15 – 1 Aralık 2026 08:10 TSİ (Claude araştırması 07:45-08:10; 5 alt ajan + 3 sayfa okuma turu)",
+ "status": "published",
+ "source": {
+  "writer": "Claude"
+ },
+ "review": {
+  "status": "approved",
+  "reviewer": "Claude",
+  "reviewedAt": "2026-12-01T08:30+03:00",
+  "summary": "Resmî kaynakla teyit edilen: TFF ihale sonucu (tff.org duyurusu arama sonucundan açıldı; bedel AA ve Timeturk ile çapraz kontrol edildi), Galatasaray resmî sitesinde BJK–GS sonucu. İkincil kaynaklarla teyit edilen: Susuz Yaz 1 Aralık 20.00 (CNN Türk + iki derleme), Haysiyet 10 Aralık finali (iki kaynak), EuroLeague saatleri (Kanalda + Sportschau), PPC Land, MediaCat ve MediaPost yazıları. Açılamayan (izin hatası, PROVENANCE_REQUIRED): 7 kanalın yayın akışı, Birsen Altuntaş, TBF, TVF, VolleyStation, S Sport Plus, beIN, TRT Spor, MediaCat/Marketing Türkiye/Campaign TR ve günlük haber sitelerinin ana sayfaları, Google Trends TR, Netflix Tudum. Çıkarılanlar: CEV Kadınlar Şampiyonlar Ligi eşleşmeleri (teyitsiz), ChatGPT Ads Aleph/44 pazar haberi (12 Kasım, pencere dışı; ayrıca ele alınabilir), ETİ Deniz Baysal ve Ülker Clio haberleri (pencere dışı), Sinemalar Netflix listesi (2023 çıktı), Tadelle reklam filmi (Mart 2026)."
+ },
+ "attitudeRadar": {
+  "note": "Günün haberlerinden okunan sinyaller; tek kaynaklı olanlar İşaret'tir, ölçüm değildir.",
+  "items": [
+   {
+    "tag": "AI ajanlı alışveriş",
+    "text": "Black Friday'de perakende sitelerine AI ajanı trafiği insan trafiğinden hızlı arttı ve ödeme adımına yöneldi; ölçüm bot güvenliği satan tek şirketten.",
+    "basis": "İşaret",
+    "recurrence": "Tekrar ediyor",
+    "refs": [
+     "datadome-black-friday-ai-ajan-trafigi-47"
+    ]
+   },
+   {
+    "tag": "fiyat duyarlılığı",
+    "text": "Google'da iade politikası aramaları rekor kırdı, Gemini'de 'fırsat gerçek mi' istemleri arttı; indirim döneminde tüketici şüphesi aramaya yansıyor.",
+    "basis": "İşaret",
+    "recurrence": "Tekrar ediyor"
+   },
+   {
+    "tag": "prime-time yeniden dağılım",
+    "text": "Kanal D salıya yeni dizi koyuyor, perşembedeki Haysiyet 10 Aralık'ta bitiyor; Aralık'ın ilk yarısında kuşaklar hâlâ oturmadı.",
+    "basis": "İşaret",
+    "recurrence": "Tekrar ediyor",
+    "refs": [
+     "susuz-yaz-bu-aksam-haysiyet-final-10-aralik"
+    ]
+   },
+   {
+    "tag": "spor haklarında süreklilik",
+    "text": "Süper Lig 2032'ye kadar aynı şifreli platformda kalıyor, bedel artıyor; futbol envanterinin dağılımı değişmiyor, fiyatı yükselebilir.",
+    "basis": "İşaret",
+    "recurrence": "Yeni",
+    "refs": [
+     "tff-ihale-bein-342-milyon-dolar"
+    ]
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "tff-ihale-bein-342-milyon-dolar",
+   "title": "Süper Lig yayın ihalesini beIN Media Group 342 milyon dolarla kazandı",
+   "region": "Türkiye",
+   "category": "Spor",
+   "layer": "Reklam pazarı ve para",
+   "market": "Türkiye",
+   "eventDate": "30 Kasım 2026, öğleden sonra (Riva)",
+   "label": "Resmî açıklama + haber kaynaklı",
+   "summary": "TFF'nin 2027-28'den başlayan beş sezonluk Süper Lig ve 1. Lig yayın ihalesini beIN Media Group 342 milyon dolarlık teklifle kazandı.",
+   "body": [
+    "Kazanan beIN Media Group; kapsam 2027-28 sezonundan itibaren beş sezon, Süper Lig ve 1. Lig (TFF, 30 Kasım).",
+    "AA'ya göre açık artırma 330 milyon dolardan başladı; Turkcell (TV+) son teklifi 339 milyon dolardı.",
+    "Bedelin yarısı dolar, yarısı TL ödenecek (AA); Hürriyet ve Hacıosmanoğlu '340-342 milyon' diyor.",
+    "Kıyas tabanı önceki ihalenin sezonluk 182 milyon dolarıdır; açılan metinler yeni bedelin sezonluk mu toplam mı olduğunu açıkça yazmıyor.",
+    "Önceki kartın devamı: 30 Kasım sayısında ihale öncesi durum verilmişti; Saran-Amazon teklif verenler arasında anılmıyor."
+   ],
+   "impact": "Veri böyle: Süper Lig 2032'ye kadar aynı şifreli platformda kalıyor ve TFF'nin aldığı bedel belirgin artıyor. Bizim okumamız: futbol envanterinin yapısı değişmiyor; maç içi reklam ve sponsorluk fiyatlarında yukarı baskı olasılığını planlara yazmak gerekiyor.",
+   "action": "2027-28 spor sponsorluğu ve maç içi reklam bütçe varsayımlarını beIN modeline göre koruyun, fiyat artışı senaryosu ekleyin.",
+   "counterView": "Sözleşme imzası ve TFF yönetim onayı bekleniyor; sezonluk/toplam ayrımı ve KDV netleşmeden bedeli önceki ihaleyle birebir kıyaslamak yanıltıcı olabilir.",
+   "sources": [
+    {
+     "name": "TFF • Süper Lig ve 1. Lig Yayın İhalesi Gerçekleştirildi",
+     "url": "https://www.tff.org/default.aspx?pageID=285&ftxtID=52074",
+     "published": "30 Kasım 2026 (arama sonucundan açıldı)",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "AA • Süper Lig ve 1. Lig yayın ihalesini beIN Media Group kazandı",
+     "url": "https://www.aa.com.tr/tr/spor/super-lig-ve-1-lig-yayin-ihalesini-bein-media-group-kazandi/4142962",
+     "published": "30 Kasım 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Timeturk • Hacıosmanoğlu: 342 milyon dolar bedelle 5 yıllık anlaşma",
+     "url": "https://www.timeturk.com/ibrahim-haciosmanogludan-bein-media-group-ihalesi-detayi",
+     "published": "30 Kasım 2026 18:16",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Hürriyet • Canlı: ihale sonuçlandı, beIN Media kazanan taraf",
+     "url": "https://www.hurriyet.com.tr/sporarena/canli-super-lig-ve-tff-1-lig-yayin-haklari-ihalesi-sonuclandi-bein-media-kazanan-taraf-oldu-43395976",
+     "published": "30 Kasım 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ]
+  },
+  {
+   "id": "susuz-yaz-bu-aksam-haysiyet-final-10-aralik",
+   "title": "Susuz Yaz bu akşam 20.00'de Kanal D'de başlıyor; Haysiyet 10 Aralık'ta final yapacak",
+   "region": "Türkiye",
+   "category": "TV & Entertainment",
+   "layer": "Medya tüketimi ve izleyici",
+   "market": "Türkiye",
+   "eventDate": "1 Aralık 2026 salı 20.00 (ilk bölüm); 10 Aralık perşembe (final)",
+   "label": "Haber kaynaklı",
+   "summary": "Kanal D'nin yeni dizisi Susuz Yaz bu akşam salı 20.00'de başlıyor; perşembeye alınan Haysiyet'in 10 Aralık'ta 13. bölümle final yapacağı bildiriliyor.",
+   "body": [
+    "Güncel durum: Susuz Yaz ilk bölümü 1 Aralık salı 20.00'de Kanal D'de (CNN Türk, 30 Kasım).",
+    "Bu akşam 20.00 rakipleri: Mehmed, Tuzlu Kahve, Anne Yarısı yeni bölüm; ATV'de Var Mısın Yok Musun (derleme listeleri).",
+    "Haysiyet: 12. bölüm 3 Aralık perşembe, 13. ve final bölüm 10 Aralık perşembe 20.00 (Televizyon Gazetesi, ede TV).",
+    "Çelişki: Haberkenti 19 Kasım'da Birsen Altuntaş'a atıfla finali 8 Aralık yazmıştı; 30 Kasım tarihli iki kaynak 10 Aralık diyor.",
+    "Kaynak sınırı: Kanal D resmî akışı bugün de açılamadı; bilgiler haber ve derleme sitelerinden."
+   ],
+   "impact": "Veri böyle: salı 20.00'de yeni bir uyarlama dizi, kurulu üç diziyle aynı saatte yarışıyor; perşembe kuşağı 10 Aralık'tan sonra yeniden boşalıyor. Bizim okumamız: Aralık'ın ilk yarısında Kanal D'nin iki akşamı belirsizliğini koruyor.",
+   "action": "Salı ve perşembe Kanal D prime-time kuşak planlarını ilk iki haftanın izleyici verisini görmeden uzun dönemli bağlamayın.",
+   "counterView": "Yeni dizinin başlangıç haftası maç, film veya program değişikliğiyle son dakika kayabilir; final tarihi de yapım ve kanal stratejisine göre yeniden değişebilir.",
+   "sources": [
+    {
+     "name": "CNN Türk • Susuz Yaz'ın bir set günü… 1 Aralık'ta Kanal D'de başlıyor",
+     "url": "https://www.cnnturk.com/video/magazin/susuz-yazin-bir-set-gunu-1-aralikta-kanal-dde-basliyor-3499478",
+     "published": "30 Kasım 2026 11:01",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Haberkenti • 1 Aralık 2026 salı günü hangi diziler var?",
+     "url": "https://www.haberkenti.com/1-aralik-2026-sali-gunu-hangi-diziler-var-bu-aksam-televizyonda-hangi-diziler-yayinlanacak",
+     "published": "1 Aralık 2026 01:33",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Televizyon Gazetesi • Haysiyet 12. bölüm ve final tarihi",
+     "url": "https://televizyongazetesi.com/haysiyet-12-bolum-fragmani-final-tarihi/265071",
+     "published": "30 Kasım 2026 20:00",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "ede TV • Haysiyet final takvimi",
+     "url": "https://www.edetv.com.tr/haysiyet-dizisi-hangi-gun-yayinlanacak-final-tarihi-degisti-iste-12-bolum-ve-final-takvimi",
+     "published": "30 Kasım 2026 12:48",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ]
+  },
+  {
+   "id": "microdrama-gelir-20-milyar-dolar-mpa",
+   "title": "Dikey mikro diziler: küresel gelir 2026'da 20 milyar dolara çıkıyor (MPA)",
+   "region": "Global",
+   "category": "Dijital & AI",
+   "layer": "Platform ve ürün",
+   "market": "Global (Türkiye verisi yok)",
+   "eventDate": "26 Kasım 2026 (MPA raporu); MediaCat 30 Kasım 15.04",
+   "label": "Haber kaynaklı",
+   "summary": "MediaCat'in aktardığı Media Partners Asia raporuna göre telefonda dikey izlenen mikro dizilerin küresel geliri 2026'da %24 artışla 20 milyar dolara ulaşıyor (2026 yılı rakamı, rapor tahmini).",
+   "body": [
+    "Küresel mikro dizi geliri 2026'da 20 milyar dolar (+%24), 15,2 milyar doları Çin'den (MPA, 26 Kasım).",
+    "Çin dışındaki uygulama geliri 4,87 milyar dolar; 2031'de 11 milyar dolar bekleniyor (tahmin).",
+    "ABD geliri 1,71 milyar dolar, geçen yılın %2 altında; Çin dışı gelirin %65'i dört grupta.",
+    "Omdia'nın önceki verisi: İngiltere'de FlickReels günlük kullanımı 22,39 dakika, Prime Video 21,47 dakika.",
+    "Türkiye için sayısal veri yok; yazı yalnız markaların formata ilgisini niteliksel anlatıyor."
+   ],
+   "impact": "Veri böyle: kısa bölümlü dikey dizi ayrı bir gelir kategorisine dönüştü, ama büyüme Çin dışında yoğunlaşmış ve ABD'de durmuş. Bizim okumamız: markalı içerik ve entegrasyon için yeni bir format doğuyor; izleyici ölçümü ve envanter standardı henüz yok.",
+   "action": "Genç hedefli markalı içerik planlarına mikro dizi entegrasyonunu pilot olarak ekleyin, ölçüm kriterini baştan sözleşmeye yazın.",
+   "counterView": "Rakamların çoğu Çin pazarından geliyor ve abonelik/uygulama içi satın almayı ölçüyor; reklam geliri veya Türkiye'deki izlenme hakkında bir şey söylemiyor.",
+   "sources": [
+    {
+     "name": "MediaCat • Telefonun yeni televizyonu: Dikey diziler neden bu kadar büyüdü?",
+     "url": "https://mediacat.com/telefonun-yeni-televizyonu-dikey-diziler-neden-bu-kadar-buyudu/",
+     "published": "30 Kasım 2026 15:04",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ],
+   "image": {
+    "url": "https://cdn.mediacat.com/uploads/2026/11/Adsiz-Tasarim-2026-11-30T150415.050.jpg",
+    "alt": "Dikey diziler yazısının kapak görseli",
+    "credit": "MediaCat",
+    "sourceUrl": "https://mediacat.com/telefonun-yeni-televizyonu-dikey-diziler-neden-bu-kadar-buyudu/"
+   }
+  },
+  {
+   "id": "datadome-black-friday-ai-ajan-trafigi-47",
+   "title": "Black Friday'de AI ajanı trafiği %47, insan trafiği %28 arttı (DataDome)",
+   "region": "Global",
+   "category": "Dijital & AI",
+   "layer": "Tüketici ve ekonomi",
+   "market": "ABD/Global",
+   "eventDate": "27 Kasım 2026 (Black Friday); paylaşım 30 Kasım, PPC Land 1 Aralık 02.43 UTC",
+   "label": "Tek kaynak (şirket verisi)",
+   "summary": "Bot güvenliği şirketi DataDome'un erken verisine göre Black Friday'de perakende sitelerine AI ajanı trafiği satış öncesi günlere göre %47, insan trafiği %28 arttı.",
+   "body": [
+    "AI ajanı trafiği satış öncesi günlere göre +%47, insan trafiği +%28; diğer botlar temel düzeyde (DataDome).",
+    "AI ajanı isteklerinde sepet ve ödeme sayfalarına yönelim +%77.",
+    "Meta'nın Muse ajanı perakendecilerdeki AI ajanı trafiğinin %53'ünü oluşturdu (DataDome).",
+    "AI asistanlarından gelen alışveriş oturumlarının %95'i ChatGPT kaynaklı.",
+    "Baz dönem, site sayısı ve mutlak hacim açıklanmadı; tam rapor Cyber Monday verisiyle bekleniyor."
+   ],
+   "impact": "Veri böyle: satın alma yolculuğunun bir kısmını artık ajanlar yürütüyor ve ödeme adımına kadar geliyor. Bizim okumamız: ürün sayfası verisi, fiyat ve stok bilgisinin makine tarafından okunabilir olması reklam kadar önem kazanıyor.",
+   "action": "E-ticaret ortaklarınızdan AI ajanı trafiğini insan trafiğinden ayrı raporlamalarını isteyin; dönüşüm ve ROAS hesaplarını bu ayrımla kontrol edin.",
+   "counterView": "Veri, bot engelleme hizmeti satan bir şirketin kendi müşteri ağından ve erken ölçümdür; bağımsız denetim yok, büyüme oranları küçük tabandan gelebilir.",
+   "sources": [
+    {
+     "name": "PPC Land • AI agents outgrew human visitors 47% to 28% on Black Friday, DataDome finds",
+     "url": "https://ppc.land/ai-agents-outgrew-human-visitors-47-to-28-on-black-friday-datadome-finds/",
+     "published": "1 Aralık 2026 02:43 UTC",
+     "country": "İspanya/Global",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://ppc.land/content/images/2026/12/datadome-black-friday-ai-agent-traffic-meta-muse-robot-shoppers-race-to-checkout.jpg",
+    "alt": "Ödeme noktasına koşan robot alışverişçiler illüstrasyonu",
+    "credit": "PPC Land",
+    "sourceUrl": "https://ppc.land/ai-agents-outgrew-human-visitors-47-to-28-on-black-friday-datadome-finds/"
+   }
+  },
+  {
+   "id": "comvergence-publicis-yeni-is-7-18-milyar",
+   "title": "COMvergence: 2026'nın ilk 9 ayında yeni işte Publicis 7,18 milyar dolarla önde, WPP Media en çok kaybeden",
+   "region": "Global",
+   "category": "Ajans & Marka",
+   "layer": "Düzenleme ve sektör",
+   "market": "Global (49 ülke)",
+   "eventDate": "Ocak-Eylül 2026 verisi; MediaPost yazısı (URL'ye göre 30 Kasım)",
+   "label": "Tek ikincil kaynak",
+   "summary": "MediaPost'un aktardığı COMvergence barometresine göre 2026'nın ilk dokuz ayında net yeni medya işinde Publicis 7,18 milyar dolarla holdingleri geride bıraktı.",
+   "body": [
+    "Net yeni iş (korunan hesaplar dahil): Publicis 7,18, Omnicom Media 4,79, WPP Media 1,72 milyar dolar.",
+    "WPP Media büyük holdingler arasında en çok iş kaybeden oldu; ağ bazında ilk sırada PHD (1,97 milyar dolar).",
+    "Kapsam: 49 ülkede 3.070 hesap hareketi, 31,1 milyar dolar medya harcaması; payın %41'i ABD.",
+    "Bağımsız ajanslar 4,6 milyar dolar (%15) aldı."
+   ],
+   "impact": "Veri böyle: büyük reklamverenler medya işini Publicis'e kaydırıyor, WPP Media net kayıpta. Bizim okumamız: holding değişimleri yerel ekip, araç ve fiyat koşullarını da etkiler; Türkiye'de de konkur ve devir gündemi canlı kalabilir.",
+   "action": "Ajans sözleşme yenilemelerinde global holding değişimlerinin Türkiye ekibine ve araç erişimine etkisini yazılı olarak sorun.",
+   "counterView": "Rakamlar tahmini medya harcamasına dayanır ve korunan hesapları da 'yeni iş' sayar; COMvergence'ın kendi sayfası açılmadı, yayın tarihi sayfada görünmedi.",
+   "sources": [
+    {
+     "name": "MediaPost • Publicis leads in new business by wide margin after 9 months",
+     "url": "https://www.mediapost.com/publications/article/419721/publicis-leads-in-new-business-by-wide-margin-afte.html",
+     "published": "Sayfada tarih yok; URL ve arama sonucu 30 Kasım 2026",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ]
+  },
+  {
+   "id": "brezilya-86176-yasadisi-bahis-sitesi",
+   "title": "Brezilya iki ayda 86.176 yasa dışı bahis sitesi ve hesabını kapattırdı ya da bildirdi",
+   "region": "Global",
+   "category": "Dijital & AI",
+   "layer": "Düzenleme ve sektör",
+   "market": "Brezilya",
+   "eventDate": "26 Kasım 2026 (Bakanlık açıklaması); PPC Land 1 Aralık 02.45 UTC",
+   "label": "Resmî veri (ikincil aktarım)",
+   "summary": "Brezilya Adalet Bakanlığı, yasa dışı bahise karşı geçici tedbir kapsamında iki ayda 86.176 site, profil ve grubu kapattırdığını veya kaldırılmaya yönlendirdiğini açıkladı.",
+   "body": [
+    "Toplam 86.176 öğe; 75.683'ü site engelleme için yönlendirildi (Bakanlık, 26 Kasım).",
+    "Sosyal medya: Facebook 6.786, Instagram 582, TikTok 127 profil; Telegram'da 2.983 grup.",
+    "348 influencer profili için de kaldırma talebi var; bu hesapların toplam takipçisi 150 milyonu aşıyor.",
+    "Dayanak 25 Eylül'de yayımlanan geçici tedbir; Kongre'nin onay süresi 4 Mart 2027."
+   ],
+   "impact": "Veri böyle: bahis reklamıyla mücadele, platform hesapları ve influencer'lar düzeyine indi. Bizim okumamız: Türkiye'de de yasa dışı bahis reklamı riski taşıyan influencer ve yayın ortamları marka güvenliği listelerinde önceliklendirilmeli.",
+   "action": "Influencer ve programatik marka güvenliği listelerinizi yasa dışı bahis ilişkili hesaplara karşı bu ay yeniden denetletin.",
+   "counterView": "Sayılar 'kaldırılan' ile 'kaldırılmaya yönlendirilen' ayrımını yapmıyor; takipçi toplamları çakışmalı olabilir ve engellemenin kalıcılığı bilinmiyor.",
+   "sources": [
+    {
+     "name": "PPC Land • Brazil flags 86,176 illegal betting sites and profiles in two months",
+     "url": "https://ppc.land/brazil-flags-86-176-illegal-betting-sites-and-profiles-in-two-months/",
+     "published": "1 Aralık 2026 02:45 UTC",
+     "country": "Brezilya",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://ppc.land/content/images/2026/12/brazil-betting-ban-86176-illegal-sites-influencers-whack-a-mole-bookies.jpg",
+    "alt": "Yasa dışı bahis sitelerine karşı 'köstebek vurma' illüstrasyonu",
+    "credit": "PPC Land",
+    "sourceUrl": "https://ppc.land/brazil-flags-86-176-illegal-betting-sites-and-profiles-in-two-months/"
+   }
+  },
+  {
+   "id": "yaratici-mecra-latina-prime-time-0-7",
+   "title": "Yaratıcı Mecra: Latina TV prime time'ı %0,7 hızlandırıp bağış reklamına süre yarattı (Peru)",
+   "region": "Global",
+   "category": "Yaratıcı Mecra",
+   "layer": "Marka ve kampanya",
+   "market": "Peru",
+   "eventDate": "2025 kampanyası; Cannes Lions ve El Sol 2026 ödülleri",
+   "label": "Yaratıcı vaka",
+   "summary": "Peru'da Latina Televisión, prime time yayınını fark edilmeyecek ölçüde %0,7 hızlandırarak kazandığı saniyeleri kanser vakfının bağış spotlarına ücretsiz verdi.",
+   "body": [
+    "Marka/kampanya: Latina Televisión x Fundación Peruana de Cáncer, 'Prime Time 0,7%'; ajans Fahrenheit DDB, Peru.",
+    "Mecra dönüşümü: yayın akışı %0,7 hızlandırıldı, satılmış reklam ve programa dokunmadan 30 saniyelik spot süresi yaratıldı.",
+    "Medya yatırımı sıfır; spotlar prime time'da vakfın bağış kampanyasını taşıdı (Selfstorming kredi sayfası).",
+    "Ödüller: Cannes Lions 2026'da Media ve Direct dallarında ödüller; El Sol 2026'da Medya Grand Prix (PressPeru).",
+    "Sonuç: The Current'a göre iki spot vakfın bağış hedefini aşmasına yardım etti; tutar açıklanmadı, bağımsız doğrulama yok."
+   ],
+   "impact": "Fikir neden bu mecrada çalıştı: TV'nin satılan ürünü zamandır ve fikir yeni zaman üretiyor; mesaj, en pahalı kuşakta ve en geniş erişimde, envantere ek maliyet olmadan yayınlandı.",
+   "action": "Türkiye'de kanal ortaklarıyla sosyal sorumluluk veya sezon açılışı için 'yaratılmış envanter' fikrini (ör. bayram, yılbaşı kuşağı) bir kategori markasıyla birlikte tartışın.",
+   "counterView": "Yayını hızlandırmak ses ve görüntü düzenlemesi ile RTÜK reklam süresi kurallarını ilgilendirir; ticari markada aynı uygulama kamu yararı çerçevesi olmadan tepki çekebilir, sonuçlar ödül başvurusu kaynaklıdır.",
+   "learning": "Yaratılmış envanter: Yayın akışında satılmış süreye dokunmadan yeni reklam süresi açmak. Fikrin kendisi mecradır. Tartışma sorusu: Bu fikir yılbaşı veya bayram kuşağında hangi çikolata ya da atıştırmalık markasına uyarlanabilir?",
+   "sources": [
+    {
+     "name": "Selfstorming • Prime Time 0.7% kampanya sayfası",
+     "url": "https://www.selfstorming.com/tools/libraries/campaigns/prime-time-07",
+     "published": "Derleme sayfası (tarih belirtilmiyor)",
+     "country": "Peru",
+     "language": "İngilizce"
+    },
+    {
+     "name": "Produ • Prime Time 0.7% Latina de Fahrenheit DDB",
+     "url": "https://www.produ.com/mercadeo/videos/prime-time-0-7-latina-de-fahrenheitddb/",
+     "published": "13 Mart 2026",
+     "country": "Peru",
+     "language": "İspanyolca"
+    },
+    {
+     "name": "PressPeru • Latina Televisión ve Fahrenheit DDB El Sol 2026'da Grand Prix kazandı",
+     "url": "https://pressperu.com/2026/06/11/latina-television-y-fahrenheit-ddb-ganan-grand-prix-y-cuatro-premios-mas-en-el-sol-2026/",
+     "published": "11 Haziran 2026",
+     "country": "Peru",
+     "language": "İspanyolca"
+    },
+    {
+     "name": "The Current • What does it take to win a Cannes Media Lion in 2026",
+     "url": "https://www.thecurrent.com/innovation/what-does-it-take-win-cannes-media-lion-2026-winners-simplicity-and-scalability",
+     "published": "Haziran 2026",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://images.produ.com/wp-content/uploads/2026/02/27161106/bigwp-PrimeTime07LatinaFahrenheitDDB.jpg",
+    "alt": "Latina Televisión 'Prime Time 0.7%' kampanya görseli",
+    "credit": "Produ / Fahrenheit DDB",
+    "sourceUrl": "https://www.produ.com/mercadeo/videos/prime-time-0-7-latina-de-fahrenheitddb/"
+   }
+  }
+ ],
+ "signals": [
+  {
+   "layer": "Tüketici ve ekonomi",
+   "region": "Global",
+   "text": "Google: Black Friday'de 'online siparişlerde iade politikası' aramaları geçen yıla göre %5.000'den fazla arttı; Gemini'de 'iyi fırsat mı?' istemleri +%190.",
+   "source": "PPC Land (Google Keyword blogu, 30 Kasım)",
+   "url": "https://ppc.land/google-return-policy-for-online-orders-searches-up-5-000-on-black-friday/",
+   "published": "2026-12-01"
+  },
+  {
+   "layer": "Tüketici ve ekonomi",
+   "region": "Global",
+   "text": "AP'nin aktardığı Adobe verisine göre ABD Cyber Monday harcaması gün sonunda 15,2-15,6 milyar dolar aralığında bekleniyor; nihai rakam henüz açıklanmadı (tahmin).",
+   "source": "AP (WHEC)",
+   "url": "https://www.whec.com/ap-top-news/cyber-monday-on-track-to-set-online-spending-record-as-shoppers-try-to-snag-more-discounts/",
+   "published": "2026-11-30"
+  },
+  {
+   "layer": "Platform ve ürün",
+   "region": "Global",
+   "text": "Meta'nın alışveriş ajanı Muse 24 Kasım'da İngiltere'de M&S, Sainsbury's, ASOS, easyJet dahil 15 ortakla açıldı; ICO gönüllü izleme düzenini duyurdu. Gecikmeli.",
+   "source": "PPC Land",
+   "url": "https://ppc.land/metas-muse-reaches-the-uk-with-15-partners-from-marks-spencer-to-easyjet/",
+   "published": "2026-12-01"
+  },
+  {
+   "layer": "Marka ve kampanya",
+   "region": "Türkiye",
+   "text": "Mondelez'in Milka Pralin çikolatası (114 g) 1 Aralık BİM aktüel kataloğunda ilk kez 159 TL fiyatla yer alıyor (satış noktası).",
+   "source": "Onedio",
+   "url": "https://onedio.com/haber/milka-pralin-cikolata-ilk-kez-bim-de-1-aralik-2026-bim-aktuel-haftanin-onerileri-katalogu-1398704",
+   "published": "2026-11-30"
+  },
+  {
+   "layer": "Düzenleme ve sektör",
+   "region": "Global",
+   "text": "Eurobest 2026'da 18 kategorinin kısa listeleri açıklandı; Grand Prix ve kalan kategoriler bugün 12.00'de duyurulacak.",
+   "source": "MediaCat",
+   "url": "https://mediacat.com/eurobest-2026da-kisa-listeler-aciklandi/",
+   "published": "2026-11-30"
+  },
+  {
+   "layer": "Medya tüketimi ve izleyici",
+   "region": "Global",
+   "text": "Spotify 2026 Wrapped'in 'yakında' çıkacağını açıkladı, tarih vermedi; Türkiye listesi henüz yok.",
+   "source": "Forbes",
+   "url": "https://www.forbes.com/sites/conormurray/2026/11/30/spotify-says-2026-wrapped-drops-soon-what-we-know-about-this-years-year-end-packages/",
+   "published": "2026-11-30"
+  }
+ ],
+ "matchesWindow": "1-6 Aralık 2026",
+ "matches": [
+  {
+   "date": "2026-12-03",
+   "time": "20:45",
+   "sport": "Basketbol",
+   "competition": "EuroLeague, 15. hafta",
+   "home": "Fenerbahçe Beko",
+   "away": "Kızılyıldız",
+   "broadcaster": null,
+   "source": "https://www.kanalda.com.tr/takim/fenerbahce-beko",
+   "note": "Saat iki bağımsız ikincil kaynakta uyumlu (Kanalda 20.45; Sportschau 18.45 Orta Avrupa saati). Hak sahibi S Sport Plus, maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "20:30",
+   "sport": "Basketbol",
+   "competition": "EuroLeague, 15. hafta",
+   "home": "Anadolu Efes",
+   "away": "Valencia Basket",
+   "broadcaster": null,
+   "source": "https://www.kanalda.com.tr/takim/anadolu-efes",
+   "note": "Saat iki bağımsız ikincil kaynakta uyumlu (Kanalda 20.30; Sportschau 18.30 Orta Avrupa saati). Hak sahibi S Sport Plus, maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-04",
+   "time": null,
+   "sport": "Basketbol",
+   "competition": "EuroLeague, 15. hafta",
+   "home": "Beşiktaş",
+   "away": "Panathinaikos",
+   "broadcaster": null,
+   "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386006/besiktas-jk_panathinaikos/blitztabelle",
+   "note": "Tek ikincil kaynak (Sportschau maç sayfası, 18.00 Orta Avrupa saati = 20.00 TSİ olabilir); EuroLeague sayfası açılmadı. Hak sahibi S Sport Plus, maç bazında teyitsiz."
+  }
+ ],
+ "highlights": [
+  "Süper Lig ve 1. Lig'in 2027-2032 yayın hakları 342 milyon dolarla yine beIN Media Group'ta.",
+  "Kanal D'de Susuz Yaz bu akşam 20.00'de başlıyor; Haysiyet 10 Aralık perşembe final yapıyor.",
+  "Black Friday'de AI ajanı trafiği %47, insan trafiği %28 arttı (DataDome, şirket verisi)."
+ ],
+ "watchlist": [
+  "TFF ihalesi: sözleşme imzası, bedelin sezonluk/toplam ve KDV ayrımı, TFF yönetim onayı.",
+  "Susuz Yaz'ın ilk haftası ve salı 20.00 rekabeti; Menekşe 7 Aralık 16.30 başlangıcı (Show TV) hâlâ geçerli mi.",
+  "Adobe Cyber Monday nihai verisi ve DataDome'un Cyber Monday dahil tam raporu.",
+  "TÜİK Kasım enflasyonu 3 Aralık perşembe 10.00.",
+  "Eurobest 2026 Grand Prix ve Türkiye'den kısa listeye kalan işler (1 Aralık 12.00).",
+  "Avrupa kupaları 8-10 Aralık: AEK–Galatasaray, LASK–Fenerbahçe, Trabzonspor–Jablonec, Leverkusen–Beşiktaş (ikincil kaynak)."
+ ],
+ "limitations": [
+  "Sürüm seçki: 7 kanalın resmî yayın akışı, Birsen Altuntaş ana sayfası, spor resmî kaynakları (TBF, TVF, VolleyStation, S Sport Plus, beIN, TRT Spor) ve Türkiye sektör/haber sitelerinin ana sayfaları izin hatası verdi (PROVENANCE_REQUIRED, art arda 4. iş günü). TFF duyurusu arama sonucundan açıldı.",
+  "TV: Bu haftanın 20.00 kuşağı yalnız derleme sitelerinden (Haberkenti, Genç Gazete, Politikam) okundu; hiçbir hücre resmî akışla teyit edilmedi. Menekşe 7 Aralık bilgisi bugün yeniden doğrulanamadı. MasterChef final tarihi bulunamadı. Diğer TV ve platform gelişmeleri için kontrol tamamlanamadı.",
+  "Spor: CEV Kadınlar Şampiyonlar Ligi 1-3 Aralık maçları ve Sultanlar Ligi bu hafta sonu programı teyit edilemedi; derbi olup olmadığı için kontrol tamamlanamadı. Süper Lig 14. haftasında derbi ve Trabzonspor–büyük üç maçı yok (Maçkolik, tek ikincil kaynak). Yayıncıların hiçbiri maç bazında teyit edilmedi. 30 Kasım BJK–GS 1-1 bitti (Galatasaray resmî sitesi).",
+  "Rakip: marka adlarıyla arama yapıldı (Ülker, ETİ, Nestlé, Mondelez/Milka, Ferrero, Sagra, Şölen, Torku); Mars, Altınmarka, Fiskobirlik, Doğkar, Altınkılıçlar ve Lider için ayrı arama yapılmadı. Pencere içinde yalnız Milka'nın BİM satış noktası haberi bulundu; şirket sayfaları okunmadığı için 'rakip gelişmesi yok' denemez.",
+  "Türkiye sektör: Pazarlamasyon, Webrazzi, Perakende.org, Ekonomim, Dünya ve CNBC-e'den pencere içi makale okunamadı; RTÜK, Reklam Kurulu ve KVKK için pencere içi kontrol tamamlanamadı. Türkiye'nin 2026 Efsane Cuma gerçekleşen harcama verisi bulunamadı.",
+  "Dijital gündem şeridi yok: Google Trends TR ve Netflix Tudum açılmadı; yalnız Social Media Today'den global öğeler bulundu (tek kaynak, şerit için yetersiz). Netflix Türkiye 23-29 Kasım listesi bulunamadı.",
+  "Media Guru'larından Notlar paneli yok: Ehrenberg-Bass açık erişim rapor sayfası açıldı ve Bellman ile Beal için yeni yayın görünmedi; Sharp, Riebe ve Nelson-Field için yalnız arama yapılabildi, kontrol tamamlanamadı.",
+  "Global haberlerin üçü PPC Land kaynaklı; DataDome ve Brezilya'da asıl yayıncıya (DataDome paylaşımı, Brezilya Adalet Bakanlığı) inilemedi. COMvergence'ın kendi sayfası açılmadı.",
+  "Görsel: 7 ana haberin 3'ünde (TFF, TV, COMvergence) görsel eklenemedi."
+ ],
+ "corrections": [
+  "30 Kasım sayısındaki TFF kartı şartname alanlar arasında Saran Holding ve Amazon'u ayrı yazdı; Politikam (17 Kasım) 'Saran Group-Amazon' diye tek alıcı listeliyor. İhale sonucunu veren AA ve TFF metinlerinde Saran-Amazon teklif verenler arasında anılmıyor.",
+  "30 Kasım sayısında 'Beşiktaş'ın EuroLeague 15. hafta maçı bulunamadı' denmişti: maç 4 Aralık cuma Beşiktaş–Panathinaikos (Sportschau, tek ikincil kaynak); panele eklendi. Aynı sayıdaki 'bu hafta Sultanlar Ligi'nde derbi yok' ifadesi kaynak açılmadan yazılmıştı; doğru ifade 'kontrol tamamlanamadı'."
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-01",
+ "sources": {
+  "tv-atv": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; 30 Kas ve 1 Ara kuşağı derleme sitelerinden"
+  },
+  "tv-now": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "tv-show": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "akış ve Menekşe sayfası açılmadı"
+  },
+  "tv-kanald": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Susuz Yaz CNN Türk ve derlemelerden"
+  },
+  "tv-star": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "tv-trt1": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "tv-tv8": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "tv-birsen": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Haysiyet kulisi yalnız Haberkenti atfıyla görüldü"
+  },
+  "tv-televizyongazetesi": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Haysiyet final makalesi (30 Kas) okundu"
+  },
+  "tv-canlitv-haftalik": {
+   "status": "not_checked"
+  },
+  "spor-tff": {
+   "status": "partial",
+   "relevant": true,
+   "note": "ana sayfa izin hatası; ihale duyurusu (30 Kas) arama sonucundan açıldı"
+  },
+  "spor-tbf": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-tvf": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-volleystation": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-ssportplus": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-bein": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-trtspor": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-sporekrani": {
+   "status": "not_checked"
+  },
+  "spor-kulup-mac-merkezleri": {
+   "status": "partial",
+   "relevant": true,
+   "note": "galatasaray.org maç sonucu sayfası okundu; diğer kulüpler denenmedi"
+  },
+  "sektor-mediacat": {
+   "status": "partial",
+   "relevant": true,
+   "note": "ana sayfa izin hatası; Eurobest, dikey diziler, Koç ve konkur etiket sayfaları okundu"
+  },
+  "sektor-marketingturkiye": {
+   "status": "partial",
+   "relevant": false,
+   "note": "ana sayfa izin, kategori sayfası robots; Black Friday derlemesi (28 Kas, pencere dışı) okundu"
+  },
+  "sektor-campaigntr": {
+   "status": "partial",
+   "relevant": false,
+   "note": "ana sayfa izin; konkur etiket sayfası açıldı, pencere içi haber yok"
+  },
+  "sektor-rtuk-reklamkurulu": {
+   "status": "search_only",
+   "note": "pencere içi karar aramada görülmedi; resmî sayfalar açılmadı"
+  },
+  "rakip-marka-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Ülker, ETİ, Nestlé, Mondelez/Milka, Ferrero, Sagra, Şölen, Torku arandı; Mars, Altınmarka, Fiskobirlik, Doğkar, Altınkılıçlar, Lider ayrı aranmadı"
+  },
+  "dijital-trends-tr": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "dijital-netflix-tr": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "23-29 Kasım listesi ikincil kaynakta da bulunamadı"
+  },
+  "global-ppcland": {
+   "status": "partial",
+   "relevant": true,
+   "note": "ana sayfa denenmedi; 5 makale arama sonucundan okundu"
+  },
+  "guru-byron-sharp": {
+   "status": "search_only",
+   "note": "LinkedIn robots"
+  },
+  "guru-steven-bellman": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ehrenberg-Bass açık erişim rapor sayfası okundu, yeni yayın yok"
+  },
+  "guru-virginia-beal": {
+   "status": "partial",
+   "relevant": false,
+   "note": "aynı sayfa"
+  },
+  "guru-erica-riebe": {
+   "status": "search_only"
+  },
+  "guru-karen-nelson-field": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "amplified.co/insight"
+  },
+  "haber-pazarlamasyon": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "haber-webrazzi": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "haber-aa": {
+   "status": "partial",
+   "relevant": true,
+   "note": "ana sayfa izin; ihale ve güven endeksi makaleleri okundu"
+  },
+  "haber-ekonomim": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "haber-dunya": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "haber-cnbce": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "haber-perakendeorg": {
+   "status": "inaccessible",
+   "error": "permission"
+  }
+ }
+}
