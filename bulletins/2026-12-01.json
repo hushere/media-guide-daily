@@ -9,10 +9,11 @@
   "writer": "Claude"
  },
  "review": {
-  "status": "approved",
+  "status": "approved_with_changes",
   "reviewer": "Claude",
   "reviewedAt": "2026-12-01T08:30+03:00",
-  "summary": "Resmî kaynakla teyit edilen: TFF ihale sonucu (tff.org duyurusu arama sonucundan açıldı; bedel AA ve Timeturk ile çapraz kontrol edildi), Galatasaray resmî sitesinde BJK–GS sonucu. İkincil kaynaklarla teyit edilen: Susuz Yaz 1 Aralık 20.00 (CNN Türk + iki derleme), Haysiyet 10 Aralık finali (iki kaynak), EuroLeague saatleri (Kanalda + Sportschau), PPC Land, MediaCat ve MediaPost yazıları. Açılamayan (izin hatası, PROVENANCE_REQUIRED): 7 kanalın yayın akışı, Birsen Altuntaş, TBF, TVF, VolleyStation, S Sport Plus, beIN, TRT Spor, MediaCat/Marketing Türkiye/Campaign TR ve günlük haber sitelerinin ana sayfaları, Google Trends TR, Netflix Tudum. Çıkarılanlar: CEV Kadınlar Şampiyonlar Ligi eşleşmeleri (teyitsiz), ChatGPT Ads Aleph/44 pazar haberi (12 Kasım, pencere dışı; ayrıca ele alınabilir), ETİ Deniz Baysal ve Ülker Clio haberleri (pencere dışı), Sinemalar Netflix listesi (2023 çıktı), Tadelle reklam filmi (Mart 2026)."
+  "summary": "Resmî kaynakla teyit edilen: TFF ihale sonucu (tff.org duyurusu arama sonucundan açıldı; bedel AA ve Timeturk ile çapraz kontrol edildi), Galatasaray resmî sitesinde BJK–GS sonucu. İkincil kaynaklarla teyit edilen: Susuz Yaz 1 Aralık 20.00 (CNN Türk + iki derleme), Haysiyet 10 Aralık finali (iki kaynak), EuroLeague saatleri (Kanalda + Sportschau), PPC Land, MediaCat ve MediaPost yazıları. Açılamayan (izin hatası, PROVENANCE_REQUIRED): 7 kanalın yayın akışı, Birsen Altuntaş, TBF, TVF, VolleyStation, S Sport Plus, beIN, TRT Spor, MediaCat/Marketing Türkiye/Campaign TR ve günlük haber sitelerinin ana sayfaları, Google Trends TR, Netflix Tudum. Çıkarılanlar: CEV Kadınlar Şampiyonlar Ligi eşleşmeleri (teyitsiz), ChatGPT Ads Aleph/44 pazar haberi (12 Kasım, pencere dışı; ayrıca ele alınabilir), ETİ Deniz Baysal ve Ülker Clio haberleri (pencere dışı), Sinemalar Netflix listesi (2023 çıktı), Tadelle reklam filmi (Mart 2026).",
+  "reportPath": "reviews/2026-12-01.md"
  },
  "attitudeRadar": {
   "note": "Günün haberlerinden okunan sinyaller; tek kaynaklı olanlar İşaret'tir, ölçüm değildir.",
@@ -236,14 +237,14 @@
    "market": "Global (49 ülke)",
    "eventDate": "Ocak-Eylül 2026 verisi; MediaPost yazısı (URL'ye göre 30 Kasım)",
    "label": "Tek ikincil kaynak",
-   "summary": "MediaPost'un aktardığı COMvergence barometresine göre 2026'nın ilk dokuz ayında net yeni medya işinde Publicis 7,18 milyar dolarla holdingleri geride bıraktı.",
+   "summary": "MediaPost'un aktardığı COMvergence barometresine göre 2026'nın ilk dokuz ayında toplam yeni medya işinde (korunan hesaplar dahil) Publicis 7,18 milyar dolarla holdingleri geride bıraktı.",
    "body": [
-    "Net yeni iş (korunan hesaplar dahil): Publicis 7,18, Omnicom Media 4,79, WPP Media 1,72 milyar dolar.",
+    "Toplam yeni iş (korunan hesaplar dahil): Publicis 7,18, Omnicom Media 4,79, WPP Media 1,72 milyar dolar.",
     "WPP Media büyük holdingler arasında en çok iş kaybeden oldu; ağ bazında ilk sırada PHD (1,97 milyar dolar).",
     "Kapsam: 49 ülkede 3.070 hesap hareketi, 31,1 milyar dolar medya harcaması; payın %41'i ABD.",
     "Bağımsız ajanslar 4,6 milyar dolar (%15) aldı."
    ],
-   "impact": "Veri böyle: büyük reklamverenler medya işini Publicis'e kaydırıyor, WPP Media net kayıpta. Bizim okumamız: holding değişimleri yerel ekip, araç ve fiyat koşullarını da etkiler; Türkiye'de de konkur ve devir gündemi canlı kalabilir.",
+   "impact": "Veri böyle: büyük reklamverenler medya işini Publicis'e kaydırıyor, en yüksek iş kaybı WPP Media'da. Bizim okumamız: holding değişimleri yerel ekip, araç ve fiyat koşullarını da etkiler; Türkiye'de de konkur ve devir gündemi canlı kalabilir.",
    "action": "Ajans sözleşme yenilemelerinde global holding değişimlerinin Türkiye ekibine ve araç erişimine etkisini yazılı olarak sorun.",
    "counterView": "Rakamlar tahmini medya harcamasına dayanır ve korunan hesapları da 'yeni iş' sayar; COMvergence'ın kendi sayfası açılmadı, yayın tarihi sayfada görünmedi.",
    "sources": [
@@ -303,7 +304,7 @@
    "summary": "Peru'da Latina Televisión, prime time yayınını fark edilmeyecek ölçüde %0,7 hızlandırarak kazandığı saniyeleri kanser vakfının bağış spotlarına ücretsiz verdi.",
    "body": [
     "Marka/kampanya: Latina Televisión x Fundación Peruana de Cáncer, 'Prime Time 0,7%'; ajans Fahrenheit DDB, Peru.",
-    "Mecra dönüşümü: yayın akışı %0,7 hızlandırıldı, satılmış reklam ve programa dokunmadan 30 saniyelik spot süresi yaratıldı.",
+    "Mecra dönüşümü: yayın akışı %0,7 hızlandırıldı, satılmış reklama dokunmadan bir dakika yaratıldı, iki 30 saniyelik spota bölündü.",
     "Medya yatırımı sıfır; spotlar prime time'da vakfın bağış kampanyasını taşıdı (Selfstorming kredi sayfası).",
     "Ödüller: Cannes Lions 2026'da Media ve Direct dallarında ödüller; El Sol 2026'da Medya Grand Prix (PressPeru).",
     "Sonuç: The Current'a göre iki spot vakfın bağış hedefini aşmasına yardım etti; tutar açıklanmadı, bağımsız doğrulama yok."
@@ -462,6 +463,8 @@
  ],
  "corrections": [
   "30 Kasım sayısındaki TFF kartı şartname alanlar arasında Saran Holding ve Amazon'u ayrı yazdı; Politikam (17 Kasım) 'Saran Group-Amazon' diye tek alıcı listeliyor. İhale sonucunu veren AA ve TFF metinlerinde Saran-Amazon teklif verenler arasında anılmıyor.",
-  "30 Kasım sayısında 'Beşiktaş'ın EuroLeague 15. hafta maçı bulunamadı' denmişti: maç 4 Aralık cuma Beşiktaş–Panathinaikos (Sportschau, tek ikincil kaynak); panele eklendi. Aynı sayıdaki 'bu hafta Sultanlar Ligi'nde derbi yok' ifadesi kaynak açılmadan yazılmıştı; doğru ifade 'kontrol tamamlanamadı'."
+  "30 Kasım sayısında 'Beşiktaş'ın EuroLeague 15. hafta maçı bulunamadı' denmişti: maç 4 Aralık cuma Beşiktaş–Panathinaikos (Sportschau, tek ikincil kaynak); panele eklendi. Aynı sayıdaki 'bu hafta Sultanlar Ligi'nde derbi yok' ifadesi kaynak açılmadan yazılmıştı; doğru ifade 'kontrol tamamlanamadı'.",
+  "Yayın sonrası düzeltme (10:44): COMvergence kartında 7,18/4,79/1,72 milyar dolar 'net yeni iş' değil, korunan hesaplar dahil toplam yeni iş değeridir (Publicis'in net yeni işi 6,19 milyar dolar); özet ve ilk madde düzeltildi. Aynı kartın impact cümlesindeki 'WPP Media net kayıpta' ifadesi kaynakla hizalandı: WPP Media'nın toplamı +1,72 milyar dolar, ancak büyük beşte en yüksek kaybedilen bütçe (−4,22 milyar dolar) onda (COMvergence basın bülteni, 24 Kasım).",
+  "Yayın sonrası düzeltme (10:44): Latina 'Prime Time 0.7%' kartında hızlandırmayla yaratılan süre 30 saniye değil bir dakikadır; bu dakika iki 30 saniyelik spota bölündü (Selfstorming, The Stable)."
  ]
 }
