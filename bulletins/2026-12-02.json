@@ -1,0 +1,543 @@
+{
+  "date": "2026-12-02",
+  "title": "Cyber Monday rekoru ve AI trafiği; Süper Lig'de 342 milyon dolar sezonluk; video kuşağında boş saniyeler görünür oluyor",
+  "summary": "Adobe'ye göre ABD Cyber Monday harcaması 15,6 milyar dolarla rekor kırdı, AI araçlarından gelen ziyaret %91 arttı. Dört ikincil kaynak TFF ihalesindeki 342 milyon doların sezonluk olduğunu yazıyor. Google Ad Manager video kuşaklarındaki doldurulamayan süreyi raporlayacak.",
+  "edition": "selection",
+  "window": "1 Aralık 2026 08:10 – 2 Aralık 2026 08:10 TSİ (Claude araştırması 07:45-08:10; 7 alt ajan)",
+  "status": "published",
+  "source": {
+    "writer": "Claude"
+  },
+  "review": {
+    "status": "approved",
+    "reviewer": "Claude",
+    "reviewedAt": "2026-12-02T08:40+03:00",
+    "summary": "Resmî/birincil kaynakla teyit edilen: Adobe Cyber Monday basın bülteni (news.adobe.com, arama sonucundan açıldı), TVF'nin CEV Şampiyonlar Ligi programı (tvf.org.tr haber sayfası). İkincil kaynakla teyit edilen: TFF ihalesinin sezonluk bedeli (Indigo, N24, Akşam, Karar), Susuz Yaz'ın 1 Aralık 20.00 yayını (Televizyon Gazetesi akışı, GZT, Milli Gazete), Haysiyet 3 ve 10 Aralık (Televizyon Gazetesi, GZT), Süper Lig ve EuroLeague saatleri (sporekrani + habercitv/bilettakvimi), PPC Land yazıları (Google Ad Manager, Schibsted, Disney, Koddi), Netherlands Goes Dark vaka sayfaları. Açılamayan (izin hatası, PROVENANCE_REQUIRED): 7 kanalın yayın akışı, Birsen Altuntaş, TFF, TBF, VolleyStation, S Sport Plus, beIN, TRT Spor, Campaign TR, Google Trends, Netflix Tudum ve Türkiye araştırma kuruluşlarının çoğu. Çıkarılan: Ülker Çikolata İstanbul Clio bronzu (25 Kasım sayısında verilmişti), Genç Gazete'nin 'Susuz Yaz çarşamba da yayında' satırı (tek derleme, salı akışının kopyası olabilir), Sultanlar Ligi VakıfBank–Fenerbahçe tarihi (kaynaklar çelişkili), dijital gündem şeridi (tek kaynak)."
+  },
+  "attitudeRadar": {
+    "note": "Günün haberlerinden okunan sinyaller; tek kaynaklı olanlar İşaret'tir, ölçüm değildir.",
+    "items": [
+      {
+        "tag": "AI ajanlı alışveriş",
+        "text": "Adobe: AI sohbet araçlarından ABD perakende sitelerine gelen ziyaret yıllık %91 arttı, bu ziyaretler daha iyi dönüşüyor. Ölçülen ajan alışverişi değil, AI'dan tıklayarak gelen trafik.",
+        "basis": "Veri",
+        "recurrence": "Tekrar ediyor",
+        "refs": ["adobe-cyber-monday-15-6-milyar-ai-trafigi"]
+      },
+      {
+        "tag": "satılmayan envanterin görünürlüğü",
+        "text": "Google video kuşaklarındaki boş saniyeleri raporlamaya hazırlanıyor; Schibsted satılmamış podcast alanlarını üçüncü tarafa açtı. Doldurulamayan süre ayrı bir ürün olarak yönetiliyor.",
+        "basis": "İşaret",
+        "recurrence": "Yeni",
+        "refs": ["google-ad-manager-video-pod-bos-saniye", "schibsted-podspace-satilmamis-podcast"]
+      },
+      {
+        "tag": "CTV'de satış ölçümü",
+        "text": "Koddi, CTV alımına alışveriş verisi eklemek için Subjective'i satın aldı; Disney kendi dizisindeki marka aktivasyonlarının etkisini kendi araştırmasıyla duyurdu. Satıcının kendi ölçümü öne çıkıyor.",
+        "basis": "İşaret",
+        "recurrence": "Tekrar ediyor",
+        "refs": ["disney-rivals-volkswagen-marka-etkisi"]
+      },
+      {
+        "tag": "spor haklarında süreklilik",
+        "text": "Süper Lig hakları 2032'ye kadar aynı platformda kalıyor; ikincil kaynaklara göre sezonluk bedel önceki ihalenin yaklaşık 1,9 katı.",
+        "basis": "İşaret",
+        "recurrence": "Tekrar ediyor",
+        "refs": ["tff-ihale-342-milyon-sezonluk"]
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "susuz-yaz-ilk-bolum-hamal-15-aralik",
+      "title": "Susuz Yaz ilk bölümüyle salı 20.00'de yayına girdi; ATV'de Hamal 15 Aralık'ta bekleniyor",
+      "region": "Türkiye",
+      "category": "TV & Entertainment",
+      "layer": "Medya tüketimi ve izleyici",
+      "market": "Türkiye",
+      "eventDate": "1 Aralık 2026 salı 20.00 (gerçekleşen, haber kaynaklı); 15 Aralık 2026 (planlanan)",
+      "label": "Haber kaynaklı (Kanal D ve ATV resmî akışları açılamadı)",
+      "summary": "Kanal D'nin yeni dizisi Susuz Yaz 1 Aralık salı 20.00'de ilk bölümüyle yayınlandı; ATV'nin Hamal'ı için haberlerde 15 Aralık salı tarihi veriliyor.",
+      "body": [
+        "Önceki bilgi: Susuz Yaz 1 Aralık salı başlıyor; 20.00 saati yalnız açılamayan kaynaklardaydı (1 Aralık sayısı).",
+        "Güncel durum: Televizyon Gazetesi 1 Aralık akışı Susuz Yaz'ı 20.00'de 'yeni dizi, ilk bölüm' olarak veriyor; tekrarlar 22.30 ve 01.30.",
+        "GZT (1 Aralık): Susuz Yaz, Haysiyet'in yerine salı 20.00 kuşağında; Milli Gazete 20.00-22.30, yaklaşık 150 dakika yazıyor.",
+        "Haysiyet: 12. bölüm 3 Aralık perşembe, final 13. bölüm 10 Aralık perşembe 20.00 (Televizyon Gazetesi, GZT).",
+        "Hamal (ATV): Milli Gazete'ye göre 15 Aralık salı bekleniyor; ATV saat açıklamamış, kanal teyidi yok.",
+        "Salı 20.00 rakipleri (1 Aralık): TRT 1 Mehmed, Star Tuzlu Kahve, NOW Anne Yarısı yeni bölümle, TV8 MasterChef."
+      ],
+      "impact": "Veri böyle: salı 20.00'de yerli dizi rekabeti yoğunlaştı ve 15 Aralık'tan itibaren ATV'nin yeni dizisi de aynı güne gelebilir. Bizim okumamız: Aralık salı kuşağında izleyici bölünmesi artabilir; ilk iki haftanın sonuçları kuşak fiyatı pazarlığında belirleyici olacak.",
+      "action": "Aralık salı 20.00 planlarında Susuz Yaz'ı yeni seçenek olarak ekleyin, Hamal tarihini kanal duyurusu gelene kadar kesin plan saymayın.",
+      "counterView": "Akış derlemeleri yayın niyetini gösterir; Kanal D'nin resmî akışı ve bölüm arşivi açılmadığı için yayının gerçekleştiği resmî kaynakla doğrulanmadı.",
+      "sources": [
+        {
+          "name": "Televizyon Gazetesi • 1 Aralık 2026 Salı TV yayın akışı",
+          "url": "https://televizyongazetesi.com/1-aralik-2026-sali-tv-yayin-akisi/265144",
+          "published": "1 Aralık 2026",
+          "country": "Türkiye",
+          "language": "Türkçe"
+        },
+        {
+          "name": "GZT • Haysiyet bugün neden yok? 1 Aralık Kanal D yayın akışı",
+          "url": "https://www.gzt.com/gundem/haysiyet-bugun-neden-yok-1-aralik-kanal-d-yayin-akisi-haysiyet-yeni-bolum-ne-zaman-bu-aksam-var-mi-4284946",
+          "published": "1 Aralık 2026",
+          "country": "Türkiye",
+          "language": "Türkçe"
+        },
+        {
+          "name": "Milli Gazete • Susuz Yaz saat kaçta başlıyor, kaçta bitiyor",
+          "url": "https://www.milligazete.com.tr/susuz-yaz-dizisi-saat-kacta-basliyor-kacta-bitiyor-kac-dakika-suruyor-kanal-d-yayin-saatleri",
+          "published": "Tarih sayfada görünmüyor (yayın öncesi içerik)",
+          "country": "Türkiye",
+          "language": "Türkçe"
+        },
+        {
+          "name": "Televizyon Gazetesi • Haysiyet 12. bölüm fragmanı ve final tarihi",
+          "url": "https://televizyongazetesi.com/haysiyet-12-bolum-fragmani-final-tarihi/265071",
+          "published": "30 Kasım 2026",
+          "country": "Türkiye",
+          "language": "Türkçe"
+        },
+        {
+          "name": "Milli Gazete • Hamal dizisi 1. bölüm hangi gün, hangi kanalda",
+          "url": "https://www.milligazete.com.tr/hamal-dizisi-1-bolum-hangi-gun-hangi-kanalda-saat-kacta",
+          "published": "25 Kasım 2026 16:49",
+          "country": "Türkiye",
+          "language": "Türkçe"
+        }
+      ]
+    },
+    {
+      "id": "tff-ihale-342-milyon-sezonluk",
+      "title": "TFF ihalesi: 342 milyon dolar sezonluk, beş sezonda toplam 1,71 milyar dolar (ikincil kaynaklar)",
+      "region": "Türkiye",
+      "category": "Spor",
+      "layer": "Reklam pazarı ve para",
+      "market": "Türkiye",
+      "eventDate": "30 Kasım 2026 (ihale); ayrıntılar 1 Aralık 2026 haberlerinde",
+      "label": "Önceki haberin devamı · haber kaynaklı",
+      "summary": "Dün açık kalan soru netleşti: Indigo, N24, Akşam ve Karar'a göre beIN Media Group'un 342 milyon dolarlık teklifi sezonluk bedel.",
+      "body": [
+        "342 milyon dolar yıllık bedel; 2027-28'den 2031-32'ye beş sezonda nominal toplam 1,71 milyar dolar (Indigo, N24, Akşam).",
+        "Önceki ihale sezonluk 182 milyon dolardı (KDV hariç); yeni bedel yaklaşık %88 yüksek.",
+        "KDV: Karar ve Indigo 'KDV hariç' diyor; TFF'nin resmî metni bugün açılamadı.",
+        "Turkcell (TV+) 339 milyon dolarda çekildi; ödeme yarı dolar, yarı TL (N24), kur yöntemi açıklanmadı.",
+        "Türk Telekom: Habertürk üç teklif sayıyor, Indigo yalnız beIN ve Turkcell diyor; TT'nin teklifi hiçbir kaynakta yok.",
+        "Sözleşme imzasına dair haber yok; Akşam'a göre kulüp payları TFF açıklamasından sonra netleşecek."
+      ],
+      "impact": "Veri böyle: haklar için ödenen sezonluk bedel neredeyse ikiye katlanıyor. Bizim okumamız: yayıncı bu maliyeti abonelik, reklam ve sponsorluk gelirinden çıkarmak isteyecek; 2027-28'den itibaren maç içi reklam ve sponsorluk fiyatlarında yukarı baskı olasılığı güçlendi.",
+      "action": "2027-28 spor sponsorluğu ve maç içi reklam senaryolarına sezonluk bedeldeki yaklaşık %88 artışı fiyat baskısı varsayımı olarak ekleyin.",
+      "counterView": "Bedelin yarısı TL ödenecek ve kur yöntemi açıklanmadı; dolar bazındaki artış, TL ödemelerin gerçek değeri ve KDV netleşmeden fiyat etkisini kesin saymak erken.",
+      "sources": [
+        {
+          "name": "Indigo Dergisi • Süper Lig yayın ihalesi",
+          "url": "https://indigodergisi.com/2026/12/super-lig-yayin-ihalesi/",
+          "published": "1 Aralık 2026",
+          "country": "Türkiye",
+          "language": "Türkçe"
+        },
+        {
+          "name": "N24 • beIN Süper Lig yayın haklarını 342 milyon dolara aldı",
+          "url": "https://www.n24.com.tr/spor/bein-super-lig-yayin-haklarini-342-milyon-dolara-aldi",
+          "published": "1 Aralık 2026",
+          "country": "Türkiye",
+          "language": "Türkçe"
+        },
+        {
+          "name": "Akşam • Niyet 500, kısmet 342",
+          "url": "https://www.aksam.com.tr/spor/niyet-500-kismet-342/haber-1718737",
+          "published": "1 Aralık 2026",
+          "country": "Türkiye",
+          "language": "Türkçe"
+        }
+      ]
+    },
+    {
+      "id": "adobe-cyber-monday-15-6-milyar-ai-trafigi",
+      "title": "ABD Cyber Monday 15,6 milyar dolarla rekor kırdı; AI araçlarından gelen ziyaret %91 arttı (Adobe)",
+      "region": "Global",
+      "category": "Ölçüm & Araştırma",
+      "layer": "Tüketici ve ekonomi",
+      "market": "ABD",
+      "eventDate": "30 Kasım 2026 (Cyber Monday); duyuru 1 Aralık 2026",
+      "label": "Birincil kaynak (Adobe Analytics)",
+      "summary": "Adobe Analytics'e göre ABD'de Cyber Monday çevrimiçi harcaması geçen yıla göre %9,5 artarak 15,6 milyar dolara ulaştı.",
+      "body": [
+        "Cyber Monday: 15,6 milyar dolar, yıllık +%9,5; Adobe'nin Eylül tahmini 15,1 milyar dolardı.",
+        "Cyber Week (Şükran Günü-Cyber Monday, 5 gün): 48,6 milyar dolar, +%9,9; Black Friday 13,1 milyar dolar, +%11,1.",
+        "Mobil 9,2 milyar dolarla harcamanın %59'u; şimdi al sonra öde (BNPL) 1,10 milyar dolarla rekor.",
+        "AI sohbet araçlarından tıklayarak gelen ziyaret +%91; bu ziyaretler AI dışı trafiğe göre %72 daha iyi dönüştü.",
+        "Gelir payları: ücretli arama %31,5, ortaklık/influencer %25,1, sosyal %4,5 (en hızlı artış, +%26)."
+      ],
+      "impact": "Veri böyle: indirim haftasında harcama büyüdü, mobil ve AI kaynaklı ziyaretler payını artırdı. Bizim okumamız: arama ve ortaklık kanalları hâlâ gelirin yarıdan fazlasını getiriyor; AI'dan gelen ziyaret küçük tabanlı ama yüksek niyetli bir kanal olarak ölçüm planına girmeli.",
+      "action": "Yıl sonu e-ticaret raporlarında AI sohbet araçlarından gelen trafiği ayrı kanal olarak etiketleyin ve dönüşümünü arama trafiğiyle karşılaştırın.",
+      "counterView": "Rakamlar nominal dolar; Adobe fiyat ve adet etkisini ayırmıyor, büyümenin bir kısmı fiyat artışı olabilir. AI trafiğinin mutlak payı açıklanmadı, yüzde artış küçük bir tabandan geliyor.",
+      "sources": [
+        {
+          "name": "Adobe • US Cyber Monday hits record",
+          "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+          "published": "1 Aralık 2026",
+          "country": "ABD",
+          "language": "İngilizce"
+        },
+        {
+          "name": "Startup Fortune • Adobe says Cyber Monday hit a record $15.6 billion",
+          "url": "https://startupfortune.com/adobe-says-cyber-monday-hit-a-record-156-billion-as-ai-referred-traffic-jumped-91/",
+          "published": "2 Aralık 2026",
+          "country": "Hindistan",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://news.adobe.com/news/2026/12/media_19e6e247aadc055fc88dd8a9adbbfe1924da64f25.png?width=1200&format=pjpg&optimize=medium",
+        "alt": "Adobe Cyber Monday 2026 basın bülteni görseli",
+        "credit": "Adobe",
+        "sourceUrl": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
+      }
+    },
+    {
+      "id": "google-ad-manager-video-pod-bos-saniye",
+      "title": "Google Ad Manager video reklam kuşaklarındaki boş saniyeleri raporlayacak",
+      "region": "Global",
+      "category": "Dijital & AI",
+      "layer": "Platform ve ürün",
+      "market": "Global",
+      "eventDate": "Google sürüm notu 30 Kasım 2026; kullanıma giriş 'Aralık 2026'",
+      "label": "İkincil kaynak (PPC Land); Google sürüm notu açılmadı",
+      "summary": "Google Ad Manager, optimize edilmiş video reklam kuşaklarında talep edilen, servis edilen ve doldurulamayan süreyi raporlamaya başlayacak.",
+      "body": [
+        "Aralık 2026'da instream video kuşakları için talep edilen, servis edilen ve doldurulamayan süre metrikleri geliyor (PPC Land, 1 Aralık).",
+        "Kesin gün, metrik adları ve API desteği açıklanmadı; standart kuşakların kapsamda olup olmadığı belirtilmedi.",
+        "Örnek: 120 saniyelik arada üç 15 saniyelik reklam servis edilirse 75 saniye boş kalıyor.",
+        "Bugüne kadar doluluk çoğunlukla reklam adedi üzerinden okunuyordu; yeni rapor süre bazlı okumayı mümkün kılıyor."
+      ],
+      "impact": "Veri böyle: yayıncılar CTV ve online videoda kuşağın ne kadarını gerçekten doldurduklarını süre olarak görecek. Bizim okumamız: süre bazlı doluluk görünür olunca yayıncılar boş saniyeleri kısa formatlarla satmak isteyecek; alıcılar için 15 ve 6 saniyelik sürümler pazarlık kozu olabilir.",
+      "action": "CTV ve online video yayıncılarından 2027 tekliflerinde kuşak doluluğunu adet yerine süre bazında raporlamalarını isteyin.",
+      "counterView": "Bilgi Google'ın kendi sürüm notunu aktaran tek ikincil kaynaktan; özellik yalnız Google Ad Manager kullanan yayıncıları kapsar ve takvimi kesin değil.",
+      "sources": [
+        {
+          "name": "PPC Land • Google Ad Manager reports will show the empty seconds in video ad breaks",
+          "url": "https://ppc.land/google-ad-manager-reports-will-show-the-empty-seconds-in-video-ad-breaks/",
+          "published": "1 Aralık 2026 20:28 UTC",
+          "country": "Global",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://ppc.land/content/images/2026/12/google-ad-manager-pod-duration-reporting-unfilled-seconds-pea-pod-tv-sets-measuring-tape.jpg",
+        "alt": "Video reklam kuşağı süresini temsil eden illüstrasyon",
+        "credit": "PPC Land",
+        "sourceUrl": "https://ppc.land/google-ad-manager-reports-will-show-the-empty-seconds-in-video-ad-breaks/"
+      }
+    },
+    {
+      "id": "schibsted-podspace-satilmamis-podcast",
+      "title": "Schibsted'in 50'den fazla İsveç podcast'indeki satılmamış reklam alanı Podspace'e geçiyor",
+      "region": "Global",
+      "category": "Ajans & Marka",
+      "layer": "Reklam pazarı ve para",
+      "market": "İsveç",
+      "eventDate": "1 Aralık 2026 (duyuru); devreye alma 2027 baharı",
+      "label": "İkincil kaynak (PPC Land); Schibsted bülteni açılmadı",
+      "summary": "İskandinav yayıncı Schibsted, 50'den fazla İsveç podcast'inde satamadığı reklam alanlarının satışını Podspace'e verdi.",
+      "body": [
+        "Kapsam 50'den fazla podcast; Aftonbladet Daily ve Sportbladet Daily dahil (Schibsted bülteni, PPC Land aktarımı).",
+        "Schibsted portföyü haftalık 1 milyonun üzerinde dinleme getiriyor (Poddindex, toplam dinleme).",
+        "PPC Land hesabına göre Podspace'in haftalık dinlemesi yaklaşık 4,6 milyona çıkıyor; bu rakam birincil kaynakta yok.",
+        "Uygulama 2027 baharında başlayacak; mali şartlar açıklanmadı."
+      ],
+      "impact": "Veri böyle: büyük bir haber yayıncısı kendi satış ekibinin dolduramadığı podcast envanterini üçüncü taraf ağa açıyor. Bizim okumamız: podcast'te alım yayıncı yayıncı değil ağ üzerinden yapılmaya kayıyor; bu, ölçek kazandırırken içerik bağlamı kontrolünü zorlaştırabilir.",
+      "action": "Podcast alımlarında ağ üzerinden gelen envanter için yayın listesi ve içerik kategorisi raporunu sözleşme şartı yapın.",
+      "counterView": "Duyuru Schibsted ve Podspace'in kendi açıklaması; dinleme rakamları toplam dinleme, tekil dinleyici değil, ve Türkiye'de doğrudan karşılığı yok.",
+      "sources": [
+        {
+          "name": "PPC Land • Podspace wins unsold ad slots on more than 50 Schibsted podcasts",
+          "url": "https://ppc.land/podspace-wins-unsold-ad-slots-on-more-than-50-schibsted-podcasts/",
+          "published": "1 Aralık 2026 19:33 UTC",
+          "country": "İsveç",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://ppc.land/content/images/2026/12/schibsted-podspace-unsold-podcast-ads-50-shows-4-6-million-listens-radio-house-chute-wheelbarrow.jpg",
+        "alt": "Satılmamış podcast reklam alanlarını temsil eden illüstrasyon",
+        "credit": "PPC Land",
+        "sourceUrl": "https://ppc.land/podspace-wins-unsold-ad-slots-on-more-than-50-schibsted-podcasts/"
+      }
+    },
+    {
+      "id": "disney-rivals-volkswagen-marka-etkisi",
+      "title": "Disney+ İngiltere: 'Rivals' dizisindeki marka aktivasyonları VW T-Roc'u düşünme oranını 20 puan artırdı (Disney ölçümü)",
+      "region": "Global",
+      "category": "Ölçüm & Araştırma",
+      "layer": "Marka ve kampanya",
+      "market": "Birleşik Krallık",
+      "eventDate": "Anket Nisan ve Haziran 2026; duyuru 1 Aralık 2026",
+      "label": "Şirket ölçümü · ikincil kaynak (PPC Land)",
+      "summary": "Disney Advertising, 'Rivals' ikinci sezonundaki markalı aktivasyonların Volkswagen T-Roc'u sahip olmayı düşünme oranını 20 puan artırdığını açıkladı.",
+      "body": [
+        "Volkswagen: kampanya hatırlama %73, T-Roc'a sahip olmayı düşünme +20 puan (Disney ve RedC çalışması).",
+        "Yöntem: öncesi/sonrası anket (21-29 Nisan, 18-29 Haziran 2026); 338 kişi, kampanyayı hatırlayan izleyiciler.",
+        "+20 puanın başlangıç düzeyi açıklanmadı; Waitrose için hatırlama %75, yöntem verilmedi.",
+        "Bombay Sapphire için Londra Outernet ekran alanı 30 Kasım-14 Aralık arası diziyle bağlantılı kullanılıyor."
+      ],
+      "impact": "Veri böyle: yayıncı, kendi dizisine bağlı marka entegrasyonlarının etkisini kendi araştırmasıyla raporluyor. Bizim okumamız: streaming platformları markalı içeriği ölçüm paketiyle satıyor; Türkiye'de dijital platform dizilerindeki entegrasyon tekliflerinde aynı tür veri istenebilir.",
+      "action": "Dijital platform veya kanal dizisi entegrasyon tekliflerinde marka etkisi ölçümünün yöntemini, örneklemini ve başlangıç düzeyini yazılı isteyin.",
+      "counterView": "Çalışma Disney'in kendi ölçümü; örneklem yalnız kampanyayı hatırlayan izleyiciler olduğu için etki büyük görünür, bağımsız kontrol grubu bilgisi yok.",
+      "sources": [
+        {
+          "name": "PPC Land • Disney says Rivals raised interest in owning a Volkswagen T-Roc by 20 points",
+          "url": "https://ppc.land/disney-says-rivals-raised-interest-in-owning-a-volkswagen-t-roc-by-20-points/",
+          "published": "1 Aralık 2026 20:58 UTC",
+          "country": "Birleşik Krallık",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://ppc.land/content/images/2026/12/disney-advertising-rivals-season-2-volkswagen-bombay-sapphire-brand-lift-executive-grading-own-report-card.jpg",
+        "alt": "Kendi karnesini notlandıran yönetici illüstrasyonu",
+        "credit": "PPC Land",
+        "sourceUrl": "https://ppc.land/disney-says-rivals-raised-interest-in-owning-a-volkswagen-t-roc-by-20-points/"
+      }
+    },
+    {
+      "id": "yaratici-mecra-netherlands-goes-dark",
+      "title": "Yaratıcı Mecra: Hollanda bir günlüğüne 'karardı', acil durum kitapçığı çöpe gitmedi (Eurobest 2026 Media Grand Prix)",
+      "region": "Global",
+      "category": "Yaratıcı Mecra",
+      "layer": "Marka ve kampanya",
+      "market": "Hollanda",
+      "eventDate": "Kampanya 17 Kasım 2025; Eurobest 2026 Media Grand Prix 1 Aralık 2026",
+      "label": "Yaratıcı vaka · kategori dışı",
+      "summary": "Hollanda hükümeti acil durum kitapçığını göndermeden önce istasyon, market, ATM ve TV ekranlarında bir günlük sahte 'kesinti' yaşattı.",
+      "body": [
+        "Marka/kampanya: NCTV (Ulusal Terörle Mücadele ve Güvenlik Koordinatörlüğü), 'Denk Vooruit'; ajans Havas Lemz Amsterdam, Hollanda 2025.",
+        "Fikir: 8,5 milyon haneye gidecek kitapçık istenmeden gelirse çöpe gider; önce ülke 'yok oluşu' deneyimledi.",
+        "Mecra dönüşümü: market ekranları, istasyonlar, ATM'ler ve TV kanallarında arıza/parazit görüntüsü; sokak lambaları söndürüldü (yapımcı vaka sayfası).",
+        "Aynı akşam bakan kitapçığı çözüm olarak sundu; 60 ve 20 saniyelik TV filmleri destekledi.",
+        "Sonuç (yapımcı vaka sayfası): 807 bin avro ücretli medya, 16 milyon avronun üzerinde kazanılmış medya; kitapçığı saklayan %73.",
+        "Acil durum çantası sahipliği %51'e çıktı (Ocak 2026); başlangıç %26 mı %35 mi, kaynaklar ayrışıyor; Ipsos I&O Nisan'da %44."
+      ],
+      "impact": "Fikir neden bu mecrada çalıştı: mecranın kendisi mesajdı; insanların her gün güvendiği ekranlar bozulunca 'hazırlıksız kalmak' anlatılmadan yaşatıldı ve ardından gelen kitapçık beklenen bir çözüm hâline geldi.",
+      "action": "Yılbaşı veya bayram kuşağında kanal ortaklarıyla 'kısa sahte kesinti + çözüm' kurgusunu bir kategori markası için mevzuat ve kanal onayıyla birlikte tartışın.",
+      "counterView": "Kamu kurumunun çok kurumlu koordinasyonu ticari markada kolay kurulmaz; sahte arıza görüntüsü tüketici şikâyeti ve RTÜK riski taşır. Sonuçlar ajans/yapımcı kaynaklı ve kaynaklar arasında farklı.",
+      "learning": "Mecra olarak kesinti: Mesajı anlatmak yerine mecranın olağan işleyişini kısa süreliğine durdurup boşluğu yaşatmak. Tartışma sorusu: Bu fikir hangi çikolata ya da atıştırmalık markasının 'mola' veya 'paylaşım' anına uyarlanabilir?",
+      "sources": [
+        {
+          "name": "Reinvdven • NL valt uit (yapımcı vaka sayfası)",
+          "url": "https://reinvdven.nl/project/nlvaltuit",
+          "published": "Tarih belirtilmiyor",
+          "country": "Hollanda",
+          "language": "Felemenkçe"
+        },
+        {
+          "name": "Selfstorming • The Netherlands Goes Dark",
+          "url": "https://www.selfstorming.com/tools/libraries/campaigns/the-netherlands-goes-dark",
+          "published": "Derleme sayfası (tarih belirtilmiyor)",
+          "country": "Hollanda",
+          "language": "İngilizce"
+        },
+        {
+          "name": "Media & Marketing • Columbia Sportswear wins five Grand Prix at Eurobest 2026",
+          "url": "https://www.media-marketing.com/en/news/expedition-impossible-campaign-for-columbia-sportswear-wins-five-grand-prix-awards-at-eurobest-2026/",
+          "published": "1 Aralık 2026",
+          "country": "Hırvatistan",
+          "language": "İngilizce"
+        },
+        {
+          "name": "Golden Drum • The Netherlands Goes Dark",
+          "url": "https://goldendrum.com/showcase/30014GD26-the-netherlands-goes-dark",
+          "published": "2026",
+          "country": "Slovenya",
+          "language": "İngilizce"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "layer": "Reklam pazarı ve para",
+      "region": "Global",
+      "text": "Koddi, CTV alımına alışveriş verisi eklemek için Subjective'i satın aldı; bedel açıklanmadı.",
+      "source": "PPC Land (Koddi basın bülteni)",
+      "url": "https://ppc.land/koddi-acquires-subjective-to-put-shopping-data-behind-tv-ad-buys/",
+      "published": "2026-12-01"
+    },
+    {
+      "layer": "Platform ve ürün",
+      "region": "Global",
+      "text": "YouTube, kişiselleştirilmiş yıl sonu özetleri YouTube Recap ve YouTube Music Recap'i kullanıma açtı; Spotify Wrapped 2026 henüz yayımlanmadı.",
+      "source": "MediaCat (TechCrunch aktarımı)",
+      "url": "https://mediacat.com/spotifyi-beklerken-youtube-geldi-yil-sonu-ozeti-yayinda/",
+      "published": "2026-12-01"
+    },
+    {
+      "layer": "Düzenleme ve sektör",
+      "region": "Global",
+      "text": "Eurobest 2026: Columbia Sportswear 'Expedition Impossible' (adam&eveTBWA) beş Grand Prix aldı; Outdoor Grand Prix Levi's 'The Cover-Up'a gitti.",
+      "source": "Media & Marketing (tek ikincil kaynak)",
+      "url": "https://www.media-marketing.com/en/news/expedition-impossible-campaign-for-columbia-sportswear-wins-five-grand-prix-awards-at-eurobest-2026/",
+      "published": "2026-12-01"
+    },
+    {
+      "layer": "Tüketici ve ekonomi",
+      "region": "Türkiye",
+      "text": "TÜİK Kasım enflasyonunu 3 Aralık 10.00'da açıklayacak; ekonomistlerin beklentisi aylık %1,13, yıllık %30,10.",
+      "source": "Karar (ekonomist anketi, 27 Kasım)",
+      "url": "https://www.karar.com/ekonomi-haberleri/gozler-3-aralikta-ekonomistlerin-enflasyon-beklentisi-belli-oldu-1-2086649",
+      "published": "2026-11-27"
+    },
+    {
+      "layer": "Düzenleme ve sektör",
+      "region": "Türkiye",
+      "text": "Perakende sektörünün Ortakakıl Konferansları 1-3 Aralık'ta çevrim içi yapılıyor; 3 Aralık oturumlarında retail media da var.",
+      "source": "Gazete Birlik (tek ikincil kaynak)",
+      "url": "https://www.gazetebirlik.com/ekonomi/perakende-sektoru-1-3-aralikta-ortakakil-konferanslari-2026da-bulusuyor/1125745",
+      "published": "2026-12-01"
+    }
+  ],
+  "matchesWindow": "2-6 Aralık 2026",
+  "matches": [
+    {
+      "date": "2026-12-02",
+      "time": "19:30",
+      "sport": "Voleybol (kadın)",
+      "competition": "CEV Şampiyonlar Ligi, D Grubu",
+      "home": "Eczacıbaşı",
+      "away": "Turan Tovuz",
+      "broadcaster": null,
+      "source": "https://www.tvf.org.tr/icerik/temsilcilerimiz-avrupa-kupalarinda-sahaya-cikacak-25",
+      "note": "Saat TVF resmî sayfasından. Yayıncı yalnız Voleybol Gündem'de (TRT Spor Yıldız), teyitsiz."
+    },
+    {
+      "date": "2026-12-03",
+      "time": "19:00",
+      "sport": "Voleybol (kadın)",
+      "competition": "CEV Şampiyonlar Ligi, E Grubu",
+      "home": "Galatasaray",
+      "away": "VfB Suhl",
+      "broadcaster": null,
+      "source": "https://www.tvf.org.tr/icerik/temsilcilerimiz-avrupa-kupalarinda-sahaya-cikacak-25",
+      "note": "Saat TVF resmî sayfasından. Yayıncı yalnız Voleybol Gündem'de (TRT Spor Yıldız), teyitsiz."
+    },
+    {
+      "date": "2026-12-03",
+      "time": "20:30",
+      "sport": "Basketbol",
+      "competition": "EuroLeague, 15. hafta",
+      "home": "Anadolu Efes",
+      "away": "Valencia Basket",
+      "broadcaster": null,
+      "source": "https://www.sporekrani.com/home/match/497482/2026/12/03/anadolu-efes-valencia-basket-euroleague-hangi-kanalda",
+      "note": "Saat sporekrani'de; 1 Aralık sayısında Kanalda ve Sportschau ile uyumluydu. Hak sahibi S Sport Plus, maç bazında tek ikincil kaynak."
+    },
+    {
+      "date": "2026-12-03",
+      "time": "20:45",
+      "sport": "Basketbol",
+      "competition": "EuroLeague, 15. hafta",
+      "home": "Fenerbahçe",
+      "away": "Kızılyıldız",
+      "broadcaster": null,
+      "source": "https://www.sporekrani.com/home/match/497483/2026/12/03/fenerbahce-tarfin-kizilyildiz-euroleague-hangi-kanalda",
+      "note": "Saat sporekrani ve habercitv'de uyumlu. Hak sahibi S Sport Plus, maç bazında tek ikincil kaynak."
+    },
+    {
+      "date": "2026-12-03",
+      "time": "22:00",
+      "sport": "Voleybol (kadın)",
+      "competition": "CEV Şampiyonlar Ligi, C Grubu",
+      "home": "Levallois Paris Saint-Cloud",
+      "away": "Fenerbahçe Medicana",
+      "broadcaster": null,
+      "source": "https://www.tvf.org.tr/icerik/temsilcilerimiz-avrupa-kupalarinda-sahaya-cikacak-25",
+      "note": "Saat TVF resmî sayfasından. Yayıncı teyitsiz."
+    },
+    {
+      "date": "2026-12-04",
+      "time": "20:00",
+      "sport": "Futbol",
+      "competition": "Süper Lig, 14. hafta",
+      "home": "Galatasaray",
+      "away": "Çaykur Rizespor",
+      "broadcaster": null,
+      "source": "https://www.sporekrani.com/home/match/497156/2026/12/04/galatasaray-c.rizespor-trendyol-super-lig-hangi-kanalda",
+      "note": "Saat sporekrani, habercitv ve taraftar.tv'de uyumlu; TFF programı açılmadı. Hak sahibi beIN Sports, kanal teyitsiz."
+    },
+    {
+      "date": "2026-12-04",
+      "time": "20:00",
+      "sport": "Basketbol",
+      "competition": "EuroLeague, 15. hafta",
+      "home": "Beşiktaş",
+      "away": "Panathinaikos",
+      "broadcaster": null,
+      "source": "https://www.sporekrani.com/home/match/497488/2026/12/04/besiktas-panathinaikos-euroleague-hangi-kanalda",
+      "note": "Saat sporekrani ve bilettakvimi'nde uyumlu. Hak sahibi S Sport Plus, maç bazında tek ikincil kaynak."
+    },
+    {
+      "date": "2026-12-05",
+      "time": "19:00",
+      "sport": "Futbol",
+      "competition": "Süper Lig, 14. hafta",
+      "home": "Başakşehir",
+      "away": "Fenerbahçe",
+      "broadcaster": null,
+      "source": "https://www.sporekrani.com/home/match/497159/2026/12/05/istanbul-basaksehir-fenerbahce-trendyol-super-lig-hangi-kanalda",
+      "note": "Saat sporekrani ve habercitv'de uyumlu; TFF programı açılmadı. Hak sahibi beIN Sports, kanal teyitsiz."
+    },
+    {
+      "date": "2026-12-06",
+      "time": "16:00",
+      "sport": "Futbol",
+      "competition": "Süper Lig, 14. hafta",
+      "home": "Beşiktaş",
+      "away": "Samsunspor",
+      "broadcaster": null,
+      "source": "https://www.sporekrani.com/home/match/497162/2026/12/06/besiktas-samsunspor-trendyol-super-lig-hangi-kanalda",
+      "note": "Saat sporekrani ve habercitv'de uyumlu; TFF programı açılmadı. Hak sahibi beIN Sports, kanal teyitsiz."
+    },
+    {
+      "date": "2026-12-06",
+      "time": "19:00",
+      "sport": "Futbol",
+      "competition": "Süper Lig, 14. hafta",
+      "home": "Trabzonspor",
+      "away": "Çorum FK",
+      "broadcaster": null,
+      "source": "https://www.sporekrani.com/home/match/497163/2026/12/06/trabzonspor-corum-fk-trendyol-super-lig-hangi-kanalda",
+      "note": "Saat sporekrani ve habercitv'de uyumlu; TFF programı açılmadı. Hak sahibi beIN Sports, kanal teyitsiz."
+    }
+  ],
+  "highlights": [
+    "ABD Cyber Monday 15,6 milyar dolarla rekor; AI araçlarından gelen ziyaret yıllık %91 arttı (Adobe).",
+    "Süper Lig ihalesindeki 342 milyon dolar sezonluk bedel; beş sezonda nominal 1,71 milyar dolar (ikincil kaynaklar).",
+    "Google Ad Manager video kuşaklarında doldurulamayan süreyi Aralık'ta raporlamaya başlıyor (PPC Land)."
+  ],
+  "watchlist": [
+    "TFF ihalesi: resmî açıklama, KDV, Türk Telekom'un teklif verip vermediği, sözleşme imzası ve kulüp payları.",
+    "Susuz Yaz'ın ikinci haftası ve 15 Aralık'ta Hamal'ın ATV tarafından teyidi; Haysiyet finali 10 Aralık perşembe.",
+    "Menekşe 7 Aralık pazartesi 16.30 başlangıcı (Show TV); bugün yeni değişiklik bulunmadı.",
+    "TÜİK Kasım enflasyonu 3 Aralık perşembe 10.00.",
+    "Sultanlar Ligi VakıfBank–Fenerbahçe Medicana derbisinin tarihi (6 Aralık iddiası çelişkili).",
+    "Avrupa kupaları 8-10 Aralık: AEK–Galatasaray, LASK–Fenerbahçe, Trabzonspor–Jablonec, Leverkusen–Beşiktaş; 10 Aralık EuroLeague Fenerbahçe–Anadolu Efes (ikincil kaynaklar)."
+  ],
+  "limitations": [
+    "Sürüm seçki: 7 kanalın resmî yayın akışı, Birsen Altuntaş, TFF, TBF, VolleyStation, S Sport Plus, beIN, TRT Spor, Campaign TR, Google Trends ve Netflix Tudum izin hatası verdi (PROVENANCE_REQUIRED, art arda 5. iş günü). TVF'nin bir haber sayfası ve Adobe bülteni arama sonucundan açıldı.",
+    "TV: 30 Kasım-1 Aralık 20.00 kuşağı Televizyon Gazetesi derlemesinden okundu; hiçbir hücre resmî akışla teyit edilmedi. Genç Gazete'nin 2 Aralık listesinde Kanal D satırı Susuz Yaz gösteriyor, ama satırlar salı akışının kopyası gibi; kullanılmadı. 3 Aralık için tarihli derleme bulunamadı. MasterChef final tarihi bulunamadı. Birsen Altuntaş ve platform duyuruları için kontrol tamamlanamadı.",
+    "Spor: Süper Lig saatleri TFF programıyla teyit edilemedi; devir notundaki önceki saatler (GS–Rize 17.00 vb.) ikincil kaynaklarla uyuşmadı, bugünkü saatler iki ikincil kaynağa dayanıyor. Bu haftada FB, GS ve BJK arasında derbi yok. Sultanlar Ligi VakıfBank–Fenerbahçe tarihi çelişkili, panele alınmadı; BSL derbisi için kontrol tamamlanamadı. Hiçbir maçta yayıncı teyit edilmedi.",
+    "Rakip (çarşamba turu): 14 şirketin 10'unun resmî sayfası açıldı (Altınmarka, ETİ, Fiskobirlik, Nestlé, Ferrero, Sagra, Mars tam; Ülker, Mondelez, Torku kısmen). Bu sayfalarda pencere içi yeni gelişme görülmedi. Şölen ve Altınkılıçlar sayfaları site hatası, Doğkar ve Lider Çikolata robots nedeniyle açılmadı; bu dört şirket için kontrol tamamlanamadı. Arama bütçesi bittiği için Benim'O, Browni, Nutella, Kinder, Toblerone, M&M's, Twix ve Çokoprens için ayrı marka araması tamamlanamadı.",
+    "Offline mecra taraması: pencere içinde izleme evrenindeki markalara ait doğrulanmış TV, OOH, radyo, basın veya sinema kampanyası bulunamadı; kaynakların bir kısmı açılmadığı için 'yok' denemez.",
+    "Türkiye sektör: MediaCat (etiket sayfaları) ve Pazarlamasyon ana sayfası okundu; pencere içinde ajans, konkur, RTÜK veya Reklam Kurulu haberi görülmedi. Campaign TR açılmadı; Marketing Türkiye, Webrazzi, AA, Dünya ve Perakende.org için kontrol tamamlanamadı; Ekonomim ve CNBC-e denenmedi.",
+    "Türkiye araştırma kuruluşları (ilk çarşamba turu): Ipsos, Gemius, RİAK, Twentify, FutureBright, KONDA, PwC, TÜAD, ARVAK, Ticaret Bakanlığı, ETBİS ve DataReportal sayfaları açılmadı. IAB Türkiye (iabtr.org), TÜİK (tuik.gov.tr) ve BTK (btk.gov.tr) adresleri arama sonucunda doğrulandı; MMA Türkiye ve Reklamcılar Derneği adresleri doğrulanamadı. Kasım 2026 tüketici güveni değeri açılan bir kaynakta bulunamadı.",
+    "Dijital gündem şeridi yok: Google Trends TR ve Netflix Tudum izin hatası verdi; yalnız Social Media Today'den iki global öğe bulundu (tek kaynak, şerit için yetersiz). Spotify Wrapped 2026 henüz yayımlanmadı.",
+    "Media Guru'larından Notlar paneli yok: Ehrenberg-Bass açık erişim rapor sayfası açıldı, 2026 tarihli yeni kayıt görünmedi; Sharp, Bellman, Beal, Riebe ve Nelson-Field için kişi sayfaları açılmadığından kontrol tamamlanamadı.",
+    "Global haberlerin dördü (Google Ad Manager, Schibsted, Disney, Koddi) PPC Land kaynaklı; asıl yayıncılara (Google sürüm notu, Schibsted ve Disney bültenleri, Koddi GlobeNewswire) inilemedi. Adobe kartı birincil kaynaktan.",
+    "Yaratıcı vaka: Eurobest Media Grand Prix bilgisi tek ikincil kaynakta (Media & Marketing); Eurobest/LBB birincil sayfası açılmadı. Vaka sonuçları ajans/yapımcı kaynaklı ve kaynaklar arasında farklı.",
+    "Görsel: 7 ana haberin 3'ünde (TV, TFF, yaratıcı vaka) görsel eklenemedi."
+  ],
+  "corrections": [
+    "1 Aralık sayısındaki iki hata yayın sonrası düzeltilmişti: COMvergence kartında 7,18 milyar dolar korunan hesaplar dahil toplam yeni iştir (net yeni iş 6,19 milyar); Latina vakasında yaratılan süre bir dakikadır (iki 30 saniyelik spot).",
+    "1 Aralık TFF kartı bedelin sezonluk mu toplam mı olduğunu açık bırakmıştı: dört ikincil kaynak (Indigo, N24, Akşam, Karar) 342 milyon doları sezonluk bedel olarak veriyor; aynı karttaki 'açık artırma 330 milyon dolardan başladı' ifadesi Gazete Birlik'te ara sonrası Turkcell ve Digiturk teklifi olarak geçiyor."
+  ]
+}

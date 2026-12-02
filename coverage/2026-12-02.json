@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-02",
+ "sources": {
+  "tv-atv": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; kuşak bilgisi derleme sitelerinden"
+  },
+  "tv-now": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; kuşak bilgisi derleme sitelerinden"
+  },
+  "tv-show": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; kuşak bilgisi derleme sitelerinden"
+  },
+  "tv-kanald": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; kuşak bilgisi derleme sitelerinden"
+  },
+  "tv-star": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; kuşak bilgisi derleme sitelerinden"
+  },
+  "tv-trt1": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; kuşak bilgisi derleme sitelerinden"
+  },
+  "tv-tv8": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; kuşak bilgisi derleme sitelerinden"
+  },
+  "tv-birsen": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "ana sayfa izin, alt sayfa robots"
+  },
+  "tv-televizyongazetesi": {
+   "status": "partial",
+   "relevant": true,
+   "note": "30 Kas, 1 Ara akışları ve Haysiyet makalesi okundu"
+  },
+  "tv-canlitv-haftalik": {
+   "status": "not_checked"
+  },
+  "spor-tff": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "program sayfası yalnız arama sonucunda görüldü"
+  },
+  "spor-tbf": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-ssportplus": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-bein": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-trtspor": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "spor-tvf": {
+   "status": "partial",
+   "relevant": true,
+   "note": "CEV maç programı haberi arama sonucundan açıldı; ana sayfa izin hatası"
+  },
+  "spor-volleystation": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "/tr/schedule site hatası"
+  },
+  "spor-sporekrani": {
+   "status": "partial",
+   "relevant": true,
+   "note": "maç sayfaları okundu"
+  },
+  "spor-kulup-mac-merkezleri": {
+   "status": "inaccessible",
+   "error": "site_error",
+   "note": "fenerbahce.org site hatası; diğerleri yalnız aramada"
+  },
+  "sektor-mediacat": {
+   "status": "partial",
+   "relevant": true,
+   "note": "ana sayfa izin; etiket sayfaları ve 2 makale okundu (YouTube Recap)"
+  },
+  "sektor-marketingturkiye": {
+   "status": "partial",
+   "relevant": false,
+   "note": "ana sayfa izin; tek eski makale"
+  },
+  "sektor-campaigntr": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "sektor-rtuk-reklamkurulu": {
+   "status": "search_only",
+   "note": "pencere içi karar görülmedi"
+  },
+  "dijital-trends-tr": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "dijital-netflix-tr": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "global-ppcland": {
+   "status": "opened",
+   "relevant": true,
+   "note": "ana sayfa ve 8 makale"
+  },
+  "rakip-marka-arama": {
+   "status": "search_only",
+   "note": "marka adlarıyla aramalar yapıldı; bütçe bitince bazı markalar tamamlanamadı"
+  },
+  "rakip-altinmarka": {
+   "status": "opened",
+   "relevant": false,
+   "note": "resmî basın/haber sayfası okundu; pencere içi gelişme yok"
+  },
+  "rakip-eti": {
+   "status": "opened",
+   "relevant": false,
+   "note": "resmî basın/haber sayfası okundu; pencere içi gelişme yok"
+  },
+  "rakip-fiskobirlik": {
+   "status": "opened",
+   "relevant": false,
+   "note": "resmî basın/haber sayfası okundu; pencere içi gelişme yok"
+  },
+  "rakip-nestle": {
+   "status": "opened",
+   "relevant": false,
+   "note": "resmî basın/haber sayfası okundu; pencere içi gelişme yok"
+  },
+  "rakip-ferrero": {
+   "status": "opened",
+   "relevant": false,
+   "note": "resmî basın/haber sayfası okundu; pencere içi gelişme yok"
+  },
+  "rakip-sagra": {
+   "status": "opened",
+   "relevant": false,
+   "note": "resmî basın/haber sayfası okundu; pencere içi gelişme yok"
+  },
+  "rakip-mars": {
+   "status": "opened",
+   "relevant": false,
+   "note": "resmî basın/haber sayfası okundu; pencere içi gelişme yok"
+  },
+  "rakip-ulker": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Yıldız Holding medya merkezi okundu; ulker.com.tr TR haber sayfası site hatası"
+  },
+  "rakip-mondelez": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Türkiye bülten sayfası eski (2023); /turkey/ izin hatası"
+  },
+  "rakip-torku": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Konya Şeker haber listesi okundu; torku.com.tr site hatası"
+  },
+  "rakip-solen": {
+   "status": "inaccessible",
+   "error": "site_error"
+  },
+  "rakip-altinkiliclar": {
+   "status": "inaccessible",
+   "error": "site_error",
+   "note": "şirket eşleştirmesi belirsiz"
+  },
+  "rakip-dogkar": {
+   "status": "inaccessible",
+   "error": "robots"
+  },
+  "rakip-lider-cikolata": {
+   "status": "inaccessible",
+   "error": "robots"
+  },
+  "guru-byron-sharp": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ehrenberg-Bass açık erişim rapor sayfası; 2026 kaydı yok"
+  },
+  "guru-steven-bellman": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ehrenberg-Bass açık erişim rapor sayfası; 2026 kaydı yok"
+  },
+  "guru-virginia-beal": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ehrenberg-Bass açık erişim rapor sayfası; 2026 kaydı yok"
+  },
+  "guru-erica-riebe": {
+   "status": "search_only"
+  },
+  "guru-karen-nelson-field": {
+   "status": "search_only"
+  },
+  "haber-pazarlamasyon": {
+   "status": "opened",
+   "relevant": false,
+   "note": "en yeni haberler 30 Kasım"
+  },
+  "haber-webrazzi": {
+   "status": "search_only"
+  },
+  "haber-aa": {
+   "status": "partial",
+   "relevant": false,
+   "note": "yalnız eski makale"
+  },
+  "haber-ekonomim": {
+   "status": "not_checked"
+  },
+  "haber-dunya": {
+   "status": "inaccessible",
+   "error": "site_error"
+  },
+  "haber-cnbce": {
+   "status": "not_checked"
+  },
+  "haber-perakendeorg": {
+   "status": "search_only"
+  },
+  "arastirma-ipsos": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-gemius": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-riak": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-twentify": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-futurebright": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-konda-hayat": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-pwc-tr": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-tuad": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-arvak": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-ticaret": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-etbis": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-datareportal-tr": {
+   "status": "inaccessible",
+   "error": "permission"
+  },
+  "arastirma-iab-tr": {
+   "status": "partial",
+   "relevant": false,
+   "note": "iabtr.org; en son görülen duyuru 28 Nisan 2025"
+  },
+  "arastirma-mma-tr": {
+   "status": "search_only"
+  },
+  "arastirma-reklamcilar-dernegi": {
+   "status": "search_only"
+  },
+  "arastirma-tuik": {
+   "status": "partial",
+   "relevant": false,
+   "note": "veri takvimi sayfası açıldı, tarihler okunamadı"
+  },
+  "arastirma-btk": {
+   "status": "partial",
+   "relevant": false,
+   "note": "2025 Q4 pazar verileri PDF'i açıldı; 2026 raporu bulunamadı"
+  }
+ }
+}
