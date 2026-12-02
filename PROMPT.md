@@ -54,7 +54,8 @@ GPT karşılaştırmasında görülen açıkları kapatmak için:
 
 **Yayıncı ve saat:**
 - Maç yayıncısı yalnız resmî yayıncı, federasyon, organizatör veya kulüp kaynağıyla ya da birbirini kopyalamayan iki bağımsız kaynakla yazılır. Tek ikincil kaynak varsa `broadcaster: null` ve `note` içinde kaynağı belirt.
-- Yayın hakkı sahibi resmî olarak biliniyorsa (örn. EuroLeague için S Sport Plus) maç sayfasında da teyit ara; teyit varsa yaz, yoksa `note` içinde "hak sahibi X, maç bazında teyitsiz" de.
+- **Hak sahibi tablosu (2 Aralık 2026, kullanıcı kararı):** Hak sahibi belli olan organizasyonlarda `broadcaster` boş bırakılmaz, hak sahibinin adı yazılır: Trendyol Süper Lig ve 1. Lig: beIN Sports (tek resmî yayıncı, 2026-27 sonuna kadar); THY EuroLeague: S Sport / S Sport Plus; CEV kadınlar Şampiyonlar Ligi: TRT Spor / TRT Spor Yıldız (Tabii Spor ve Red Bull TV de görülebilir); UEFA kulüp turnuvaları: TRT 1, TRT Spor, Tabii Spor; Ziraat Türkiye Kupası ve Süper Kupa: A Spor / ATV; TVF Sultanlar ve Efeler Ligi: TRT Spor / TRT Spor Yıldız. Hangi alt kanalın (beIN Sports 1/2/3 gibi) yayınlayacağı maç sayfasında görünmüyorsa `note` içinde "kanal ayrımı maç bazında teyitsiz" yaz. Tabloda olmayan organizasyonda eski kural geçerli (`null`). Her sezon başında tablo yeniden doğrulanır; hak sahibi değiştiyse önce buradaki satır güncellenir.
+- Eski kuralın yerine geçer: aşağıdaki "maç bazında teyitsiz" ifadesi yalnız alt kanal için kullanılır.
 
 **Rakip izleme (her gün):**
 - Haber araması yeterli değil. İzleme evrenindeki şirketlerin kendi basın/haber sayfalarını ve markalarının kampanya sayfalarını kontrol et; ayrıca MediaCat ve Marketing Türkiye'de marka adlarıyla (Tadelle, Sarelle, Nutella, Milka, Nestlé, Torku, Şölen, ETİ markaları vb.) arama yap. Advertorial/sponsorlu içerikleri etiketle.
@@ -139,7 +140,7 @@ Türkiye tarafı güçlendirilir; kapsam ve bülten düzeni değişmez. Kaynak l
 **Yayın biçimi (12 Ekim 2026 güncellemesi):**
 - Maç listesi haber kartı (article) olarak değil, bültenin `matches` alanına yapılandırılmış satırlar olarak yazılır; sitede sağdaki "Haftanın önemli maçları" panelinde gösterilir. `matchesWindow` alanına kapsanan tarih aralığını yaz.
 - Her maç: `date`, `time` (TSİ, SS:DD; teyitsizse `null`), `sport`, `competition`, `home`, `away`, `broadcaster` (doğrulanmışsa; değilse `null`), `source` (resmî kaynak URL'si), gerekiyorsa kısa `note` ve `tags` (Derbi, Final, Millî maç).
-- Teyitsiz saat veya yayıncıyı tahminle doldurma; `null` bırak, panel bunu "teyitsiz" olarak gösterir.
+- Teyitsiz saati tahminle doldurma; `null` bırak. Yayıncı için hak sahibi tablosu (yukarıda, "Yayıncı ve saat") geçerlidir; tabloda olmayan organizasyonda yayıncıyı tahminle doldurma, `null` bırak, panel "teyitsiz" gösterir.
 - `Spor` kategorisinde haber kartı yalnız gerçek bir gelişme varsa yazılır (yayın hakkı, sponsorluk, yayıncı değişikliği, fikstür değişikliği gibi) ve planlama etkisi, Counter-View gibi standart haber alanlarını taşır.
 - Medya etkisi yorumunu panelde değil, gerekiyorsa ilgili haber kartında veya `watchlist` içinde yaz; tahmini etkiyi ölçülmüş sonuç gibi sunma.
 
