@@ -134,6 +134,8 @@ index.html, assets/           Site (GitHub Pages)
 
 En yeni en üstte. Claude her çalışmada bu kayda bakar.
 
+- **2026-12-02 (site, kullanıcı kararı):** Haftalık Dizi Takvimi başlığındaki "... itibarıyla" tarihi kaldırıldı (yalnız Pazartesi-Pazar aralığı kalır). Haber listesinin üstündeki "■ Editörün seçkisi <tarih>" çubuğu ve "Tüm sayılar" düğmesi kaldırıldı; arşive üst menüdeki "Arşiv" düğmesinden girilir.
+
 - **2026-12-02 (site, kullanıcı kararı):** "2026 TV Dizi Takvimi" adı "Haftalık Dizi Takvimi" oldu. Başlığın altında bültenin içinde bulunduğu haftanın Pazartesi-Pazar aralığı yazılır (ör. 30 Kasım - 06 Aralık; yıl sınırında yıllar da görünür). Aralık `assets/app.js` içinde bülten tarihinden hesaplanır, `data/tv-takvim.json` içine elle yazılmaz. `title` alanı yeni adı taşır.
 
 - **2026-12-02 (site, kullanıcı kararı):** "Yaklaşımımız" kaldırıldı (üst menü bağlantısı, alt bilgi metni, haber listesi yanındaki bağlantı). Yerine "2026 Medya Radar" bölümü eklendi: yıllık olay ve dönem takvimi, 29 madde, 6 kategori (Hassas olay, Medya / TV, Ticari dönem, Spor, Ekonomi / Hukuk, Tatil / Takvim). Veri `data/medya-radar-2026.json`, çizim `assets/medya-radar.js`, stil `assets/experiment.css`. Günlük Radar (bültendeki tutum sinyalleri) ayrıdır, karışmasın. Kaynak: kullanıcının sağladığı "2026 Türkiye Medya ve Reklam Gündemi" dosyası; maddeler metin olarak aynen alındı, her madde bağımsız doğrulanmadı (HABAŞ, Fifty5Blue ve Kahramanmaraş maddeleri arama ile kontrol edildi). Yeni madde eklemek için JSON'a satır eklenir.

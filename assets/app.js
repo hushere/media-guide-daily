@@ -512,7 +512,7 @@
       return '<li class="st-' + k + '"><span class="tv-dot" aria-hidden="true"></span>' + TV_STATUS[k] + '</li>';
     }).join("");
     return '<section class="tvgrid" id="tvTakvim" aria-labelledby="tvTitle"><div class="tv-head"><div><span class="eyebrow">TV takvimi</span>' +
-      '<h2 id="tvTitle">' + esc(tv.title || "Haftalık Dizi Takvimi") + '</h2><p><strong class="tv-week">' + esc(weekRange(b.date)) + '</strong> · ' + esc(fmtDate(tv.updated)) + ' itibarıyla · Kanal yayın akışlarına göre</p></div>' +
+      '<h2 id="tvTitle">' + esc(tv.title || "Haftalık Dizi Takvimi") + '</h2><p><strong class="tv-week">' + esc(weekRange(b.date)) + '</strong> · Kanal yayın akışlarına göre</p></div>' +
       '<ul class="tv-legend" aria-label="Durum renkleri">' + legend + '</ul></div>' +
       '<div class="tv-scroll" tabindex="0" role="region" aria-label="Haftalık dizi takvimi, yatay kaydırılabilir"><table class="tv-table"><thead>' + head + '</thead><tbody>' + rows + '</tbody></table></div>' +
       '</section>';
@@ -531,7 +531,6 @@
         '<div class="hero-meta">' + esc(fmtDate(b.date, true)) + ' <span>·</span> ' + b.articles.length + ' gelişme</div>' +
       '</div>' + dayBriefHTML(b) + '<div class="hero-row"><aside class="highlights"><h2>Bu sayıda</h2><ol>' + highlights + '</ol><p>Kaynaklı bilgi. Net planlama etkisi. <span aria-hidden="true">↗</span></p></aside>' +
       fixtures + gurusHTML(b) + '</div></section>' + signalsHTML(b) + tvHTML(b) +
-      '<div class="edition-bar"><span>■ &nbsp; Editörün seçkisi <span class="edition-date">' + esc(fmtDate(b.date)) + '</span></span><button class="text-btn" id="allIssues">Tüm sayılar &nbsp; →</button></div>' +
       weeklyHTML(b) + socialHTML(b) +
       '<div class="reading-layout"><aside class="discover"><h2>Keşfet</h2><div id="filters"></div>' +
         '<div class="discover-note"><span class="eyebrow">Daha iyi kararlar için</span><p>Haberin ötesinde,<br>medya etkisine bak.</p><a href="#medya-radar-2026">2026 Medya Radar ↗</a></div></aside>' +
@@ -545,7 +544,6 @@
       '</section>' + issueNavHTML(b) + '</section><aside class="radar"><span class="eyebrow">Radarda</span><h2>Sırada ne var?</h2><p class="muted">Kararları değiştirebilecek sinyaller.</p><ol>' +
         (b.watchlist || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') +
       '</ol><div class="share-card"><h3>İyi bilgi paylaştıkça değerli.</h3><p>Bu sayıyı ekibinizle paylaşın. Üyelik gerektirmez.</p><button class="btn" id="shareIssue">Bağlantıyı kopyala ↗</button></div></aside></div>';
-    document.getElementById("allIssues").addEventListener("click", function () { document.getElementById("archive").showModal(); });
     document.getElementById("shareIssue").addEventListener("click", function () { document.getElementById("shareBtn").click(); });
     
     document.getElementById("articles").addEventListener("click", function (e) {
