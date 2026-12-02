@@ -588,7 +588,7 @@ dialog::backdrop { background: rgba(10,15,23,.6); backdrop-filter: blur(4px); }
 .saved-remove { position: absolute; top: 10px; right: 10px; width: 26px; height: 26px; border-radius: 50%; border: 0; background: none; color: var(--muted); font-size: 18px; cursor: pointer; }
 .saved-remove:hover { background: var(--surface-2); color: var(--text); }
 
-@media (max-width: 480px) { .main-nav { gap: 20px; } .main-nav a[href="#medya-radar-2026"] { display: none; } }
+@media (max-width: 480px) { .main-nav { gap: 20px; } }
 
 /* TV dizi takvimi (21 Ekim 2026) */
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
