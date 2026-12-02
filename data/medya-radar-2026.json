@@ -1,0 +1,265 @@
+{
+ "title": "2026 Medya Radar",
+ "updated": "2026-12-02",
+ "note": "Yıllık olay ve dönem takvimi. Maddelerin kaynak bağlantıları bu listede yer almaz.",
+ "categories": [
+  {
+   "id": "hassas",
+   "label": "Hassas olay"
+  },
+  {
+   "id": "medya",
+   "label": "Medya / TV"
+  },
+  {
+   "id": "ticari",
+   "label": "Ticari dönem"
+  },
+  {
+   "id": "spor",
+   "label": "Spor"
+  },
+  {
+   "id": "ekonomi",
+   "label": "Ekonomi / Hukuk"
+  },
+  {
+   "id": "tatil",
+   "label": "Tatil / Takvim"
+  }
+ ],
+ "items": [
+  {
+   "month": "OCAK",
+   "date": "19-30 Ocak",
+   "event": "Yarıyıl tatili",
+   "category": "Tatil / Takvim",
+   "cat": "tatil",
+   "info": "İlk ve ortaöğretimde iki haftalık yarıyıl tatili uygulandı."
+  },
+  {
+   "month": "ŞUBAT",
+   "date": "6 Şubat",
+   "event": "Kahramanmaraş depremlerinin 3. yıl dönümü",
+   "category": "Hassas olay",
+   "cat": "hassas",
+   "info": "2023 depremlerinin üçüncü yıl dönümünde ülke genelinde anma programları düzenlendi ve deprem bölgesi yeniden gündeme geldi."
+  },
+  {
+   "month": "ŞUBAT",
+   "date": "14 Şubat (Cumartesi)",
+   "event": "Sevgililer Günü",
+   "category": "Ticari dönem",
+   "cat": "ticari",
+   "info": "Hediye alışverişine yönelik kampanyaların özel günü bu yıl cumartesiye denk geldi."
+  },
+  {
+   "month": "ŞUBAT",
+   "date": "19 Şubat - 19 Mart",
+   "event": "Ramazan ayı",
+   "category": "Tatil / Takvim",
+   "cat": "tatil",
+   "info": "İlk oruç 19 Şubat Perşembe, son oruç 19 Mart Perşembe günü tutuldu; ilk sahur 18 Şubat gecesi yapıldı. Kadir Gecesi 16 Mart olarak açıklandı."
+  },
+  {
+   "month": "MART",
+   "date": "16-20 Mart",
+   "event": "Okullarda ikinci ara tatil",
+   "category": "Tatil / Takvim",
+   "cat": "tatil",
+   "info": "İkinci dönemin ara tatili Ramazan Bayramı haftasına denk geldi."
+  },
+  {
+   "month": "MART",
+   "date": "19 Mart (arife) / 20-22 Mart",
+   "event": "Ramazan Bayramı",
+   "category": "Tatil / Takvim",
+   "cat": "tatil",
+   "info": "Arife tatili 19 Mart Perşembe saat 13.00'te başladı; bayram 20-22 Mart (Cuma-Pazar) arasındaydı. İdari izinle uzatma yapılmadı."
+  },
+  {
+   "month": "MART",
+   "date": "21-22 Mart",
+   "event": "Katar'da helikopter kazası: 3 Türk personel şehit",
+   "category": "Hassas olay",
+   "cat": "hassas",
+   "info": "Katar-Türk Birleşik Müşterek Kuvvet Komutanlığı bünyesindeki eğitimde düşen helikopterde 1 TSK personeli ve 2 ASELSAN teknisyeni şehit oldu."
+  },
+  {
+   "month": "MART",
+   "date": "31 Mart",
+   "event": "Türkiye'nin Dünya Kupası'na katılma hakkı kazanması",
+   "category": "Spor",
+   "cat": "spor",
+   "info": "A Milli Futbol Takımı, play-off finalinde Kosova'yı 1-0 yenerek 24 yıl sonra Dünya Kupası'na katılma hakkı kazandı."
+  },
+  {
+   "month": "NİSAN",
+   "date": "1 Nisan",
+   "event": "Türkiye'de 5G hizmetinin başlaması",
+   "category": "Medya / TV",
+   "cat": "medya",
+   "info": "Mobil operatörler 81 ilde kademeli olarak 5G hizmeti sunmaya başladı."
+  },
+  {
+   "month": "NİSAN",
+   "date": "14-15 Nisan",
+   "event": "Şanlıurfa ve Kahramanmaraş'ta okul saldırıları",
+   "category": "Hassas olay",
+   "cat": "hassas",
+   "info": "14 Nisan'da Siverek'teki Ahmet Koyuncu Mesleki ve Teknik Anadolu Lisesinde öğrenci ve öğretmenlerin de aralarında bulunduğu 16 kişi yaralandı. 15 Nisan'da Kahramanmaraş Ayser Çalık Ortaokulu'nda 9 öğrenci ve 1 öğretmen hayatını kaybetti. RTÜK yayın uyarısı yaptı, öğretmen sendikaları iş bıraktı."
+  },
+  {
+   "month": "NİSAN",
+   "date": "15-19 Nisan",
+   "event": "Okul saldırıları sonrası TV yayın akışında değişiklik",
+   "category": "Medya / TV",
+   "cat": "medya",
+   "info": "İki ildeki saldırıların ardından ulusal kanallar dizilerin yeni bölümlerini erteledi; o hafta üç dizi dışında hiçbir dizinin yeni bölümü yayınlanmadı."
+  },
+  {
+   "month": "MAYIS",
+   "date": "10 Mayıs (Pazar)",
+   "event": "Anneler Günü",
+   "category": "Ticari dönem",
+   "cat": "ticari",
+   "info": "Mayısın ikinci pazarı, Anneler Günü hediye kampanyalarının takvim tarihiydi."
+  },
+  {
+   "month": "MAYIS",
+   "date": "20 Mayıs",
+   "event": "İstanbul'da UEFA Avrupa Ligi finali",
+   "category": "Spor",
+   "cat": "spor",
+   "info": "İstanbul, 2009'dan sonra ikinci kez UEFA Avrupa Ligi finaline ev sahipliği yaptı."
+  },
+  {
+   "month": "MAYIS",
+   "date": "21-31 Mayıs",
+   "event": "Birden fazla ilde sel, taşkın ve heyelan",
+   "category": "Hassas olay",
+   "cat": "hassas",
+   "info": "AFAD, Tokat ve Trabzon'un da aralarında bulunduğu illerde aşırı yağışların yol açtığı afetlere müdahale edildiğini bildirdi."
+  },
+  {
+   "month": "MAYIS",
+   "date": "26 Mayıs (arife) / 27-30 Mayıs",
+   "event": "Kurban Bayramı (9 günlük tatil dönemi)",
+   "category": "Tatil / Takvim",
+   "cat": "tatil",
+   "info": "Arife tatili 26 Mayıs Salı saat 13.00'te başladı; dört günlük bayram 27-30 Mayıs (Çarşamba-Cumartesi) arasındaydı. İdari izinle kamu çalışanları için tatil 9 güne çıktı."
+  },
+  {
+   "month": "HAZİRAN",
+   "date": "11 Haziran - 19 Temmuz",
+   "event": "2026 FIFA Dünya Kupası ve Türkiye yayınları",
+   "category": "Medya / TV",
+   "cat": "medya",
+   "info": "ABD, Kanada ve Meksika'nın ev sahipliğindeki turnuvaya Türkiye 24 yıl sonra katıldı. Turnuvanın 104 maçının Türkiye yayıncısı TRT oldu. Final 19 Temmuz'da oynandı."
+  },
+  {
+   "month": "HAZİRAN",
+   "date": "14, 20, 26 Haziran (TSİ)",
+   "event": "A Milli Takım'ın Dünya Kupası grup maçları",
+   "category": "Spor",
+   "cat": "spor",
+   "info": "Türkiye Avustralya'ya 2-0, Paraguay'a 1-0 yenildi; ABD'yi 3-2 yendi ancak grubu son sırada bitirerek elendi. Maçlar Türkiye saatiyle sabaha karşı oynandı."
+  },
+  {
+   "month": "TEMMUZ",
+   "date": "26 Temmuz",
+   "event": "Filenin Sultanları VNL şampiyonu",
+   "category": "Spor",
+   "cat": "spor",
+   "info": "A Milli Kadın Voleybol Takımı, 2026 FIVB Milletler Ligi finalinde Brezilya'yı 3-1 yendi."
+  },
+  {
+   "month": "AĞUSTOS",
+   "date": "21 Ağustos - 6 Eylül",
+   "event": "Kadınlar Avrupa Voleybol Şampiyonası",
+   "category": "Spor",
+   "cat": "spor",
+   "info": "Türkiye'nin ortak ev sahipliğindeki turnuvada A Milli Kadın Voleybol Takımı, 6 Eylül'de İstanbul'daki finalde İtalya'yı 3-2 yenerek üst üste ikinci kez Avrupa şampiyonu oldu."
+  },
+  {
+   "month": "EYLÜL",
+   "date": "9 Eylül - 1 Ekim",
+   "event": "Fon krizi ve fon soruşturması (Tera grubu dahil)",
+   "category": "Ekonomi / Hukuk",
+   "cat": "ekonomi",
+   "info": "Konu 9 Eylül'de gündeme geldi; 15 Eylül'de Pusula Portföy iade ödemelerinde temerrüde düştüğünü açıkladı. SPK 17 Eylül'de 7 portföy yönetim şirketine ait, 455 bin 758 yatırımcıyı ilgilendiren 131 fonun tasfiyesine karar verdi. Tera grubu yöneticilerinin de aralarında bulunduğu şüpheliler hakkında 23 Eylül ve 1 Ekim'de tutuklama kararları verildi; 30 Eylül'de 3 yatırım bankası ve 2 faktoring şirketinin yönetimi TMSF'ye devredildi. Soruşturma sürüyor."
+  },
+  {
+   "month": "EYLÜL",
+   "date": "14 Eylül",
+   "event": "Yeni eğitim öğretim yılının başlaması",
+   "category": "Tatil / Takvim",
+   "cat": "tatil",
+   "info": "Türkiye genelinde ilk ve ortaöğretim kurumlarında 2026-2027 eğitim öğretim yılının ilk ders günüydü."
+  },
+  {
+   "month": "EYLÜL",
+   "date": "22 Eylül",
+   "event": "Manisa Turgutlu'da lise yakınında silahlı saldırı",
+   "category": "Hassas olay",
+   "cat": "hassas",
+   "info": "İnci Üzmez Mesleki ve Teknik Anadolu Lisesi yakınında düzenlenen saldırıda 2'si ağır 11 öğrenci yaralandı. Saldırgan çocuk gözaltına alındı, RTÜK yayın yasağını duyurdu."
+  },
+  {
+   "month": "EKİM",
+   "date": "14-15 Ekim",
+   "event": "İstanbul'da şiddetli yağış ve sel",
+   "category": "Hassas olay",
+   "cat": "hassas",
+   "info": "Beykoz'da metrekareye 255,8 kg yağış ölçüldü; 1985'ten bu yana en yüksek yağışlardan biri. Sel ve heyelanlarda İstanbul'da 5, Kocaeli'de 1 kişi hayatını kaybetti; okullar tatil edildi."
+  },
+  {
+   "month": "KASIM",
+   "date": "1-30 Kasım",
+   "event": "Kasım indirimleri ve reklam denetimleri",
+   "category": "Ticari dönem",
+   "cat": "ticari",
+   "info": "Perakende ve e-ticaret kampanyaları 1 Kasım itibarıyla başladı ve ay boyunca sürdü. Ticaret Bakanlığı tüm mecralardaki indirimli satış reklamlarını izleyeceğini duyurdu."
+  },
+  {
+   "month": "KASIM",
+   "date": "5 Kasım",
+   "event": "Afyonkarahisar'da silahlı saldırılar",
+   "category": "Hassas olay",
+   "cat": "hassas",
+   "info": "İhsaniye ilçesindeki üç köy ve kent merkezinde düzenlenen saldırılarda 8 kişi hayatını kaybetti, 1 kişi ağır yaralandı. Şüpheli Eskişehir'de yakalandı; RTÜK yayın yasağını duyurdu."
+  },
+  {
+   "month": "KASIM",
+   "date": "9 Kasım",
+   "event": "İzmir Aliağa'da HABAŞ demir çelik fabrikasında patlama",
+   "category": "Hassas olay",
+   "cat": "hassas",
+   "info": "Fabrikadaki patlama ve yangında 13 Kasım itibarıyla 19 kişinin hayatını kaybettiği bildirildi. Olayla ilgili adli soruşturma başlatıldı."
+  },
+  {
+   "month": "KASIM",
+   "date": "11 Kasım",
+   "event": "11.11 alışveriş kampanyaları",
+   "category": "Ticari dönem",
+   "cat": "ticari",
+   "info": "E-ticaret platformları 11 Kasım çevresinde özel indirim kampanyaları düzenledi; ayın ilk büyük kampanya dönemi oldu."
+  },
+  {
+   "month": "KASIM",
+   "date": "12 Kasım",
+   "event": "TV reyting ölçümü hakkında soruşturma",
+   "category": "Medya / TV",
+   "cat": "medya",
+   "info": "Rekabet Kurulu, televizyon izleyici ölçüm hizmeti sunan Fifty5Blue'nun uygulamalarını incelemek üzere soruşturma açtı."
+  },
+  {
+   "month": "KASIM",
+   "date": "27 Kasım",
+   "event": "Black Friday",
+   "category": "Ticari dönem",
+   "cat": "ticari",
+   "info": "Türkiye'de Efsane Cuma ve benzeri adlarla yürütülen perakende kampanyalarının ortak takvim günüydü."
+  }
+ ]
+}
