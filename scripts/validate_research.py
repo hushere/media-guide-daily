@@ -99,8 +99,8 @@ def check(path: Path):
             warns.append(f"bir katman toplamın %{round(100 * top / len(layered))}'ini oluşturuyor (hedef en fazla %40)")
         mains = sum(1 for it in layered if it.get("tier") == "main")
         sigs = sum(1 for it in layered if it.get("tier") == "signal")
-        if mains and not 5 <= mains <= 8:
-            warns.append(f"ana haber sayısı {mains} (hedef 5-8)")
+        if mains and not 5 <= mains <= 10:
+            warns.append(f"ana haber sayısı {mains} (hedef 7-10; 3 Aralık'tan itibaren)")
         if sigs and not 4 <= sigs <= 6:
             warns.append(f"kısa sinyal sayısı {sigs} (hedef 4-6)")
     for i, m in enumerate(d.get("matches") or []):

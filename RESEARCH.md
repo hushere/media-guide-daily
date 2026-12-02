@@ -41,7 +41,7 @@ Haberleri "o gün kim ne yayımladı"ya göre değil, 6 katmana göre ara ve se�
 
 Katmanlar (`layer`): `Medya tüketimi ve izleyici`, `Reklam pazarı ve para`, `Platform ve ürün`, `Marka ve kampanya`, `Tüketici ve ekonomi`, `Düzenleme ve sektör`.
 
-- Her `items[]` kaydına `layer` ve `tier` ekle. `tier: "main"` (ana haber, 5-8 adet, tam `facts`) veya `tier: "signal"` (kısa sinyal, 4-6 adet, tek `facts` maddesi yeter).
+- Her `items[]` kaydına `layer` ve `tier` ekle. `tier: "main"` (ana haber, 7-10 adet; dağılım Türkiye 4-5, global 2-4, 1 Yaratıcı Mecra; PROMPT 5.8, tam `facts`) veya `tier: "signal"` (kısa sinyal, 4-6 adet, tek `facts` maddesi yeter).
 - Gün içinde mümkünse en az 4 katmandan içerik getir; tek katman toplamın en fazla %40'ı olsun. TV yayın akışı haberleri tek başına gündemi doldurmasın. Bir katmanda doğrulanmış içerik yoksa boş bırak ve `limitations` içine "X katmanında yeni içerik bulunamadı" yaz; dolgu haber ekleme.
 - Toplam sayı sabit değil: genelde 8-14. Zayıf haberle sayı doldurma.
 - Katman başına önerilen kaynaklar: tüketim için Netflix Tudum, YouTube, DataReportal, GWI, TÜİK, BTK, Reuters Digital News Report, Google Trends; reklam pazarı için Reklamcılar Derneği, IAB Türkiye, şirket çeyrek sonuçları; düzenleme için RTÜK, Reklam Kurulu, Ticaret Bakanlığı, Resmî Gazete; tüketici için TÜİK, TCMB tüketici güven endeksi, e-ticaret ve perakende dernekleri. Erişemediğin kaynağı `accessLog` ve `limitations` içine yaz.

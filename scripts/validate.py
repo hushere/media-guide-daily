@@ -152,6 +152,24 @@ def validate(path: Path, data: dict) -> list:
                     errs.append(f"{tag}: recurrence 'Yeni', 'Tekrar ediyor' veya 'Tek günlük olabilir' olmalı")
                 if "refs" in it and (not isinstance(it["refs"], list) or not all(nonempty_str(x) for x in it["refs"])):
                     errs.append(f"{tag}: refs metin listesi olmalı")
+    if isinstance(ar, dict) and "alerts" in ar:
+        al = ar["alerts"]
+        if not isinstance(al, list) or not al:
+            errs.append("attitudeRadar.alerts boş olmayan liste olmalı (bulgu yoksa alanı hiç ekleme)")
+        else:
+            for i, it in enumerate(al):
+                tag = f"attitudeRadar.alerts[{i}]"
+                if not isinstance(it, dict):
+                    errs.append(f"{tag}: nesne olmalı"); continue
+                if it.get("kind") not in ("Yayın yasağı", "Mücbir durum"):
+                    errs.append(f"{tag}: kind 'Yayın yasağı' veya 'Mücbir durum' olmalı")
+                for k in ("text", "authority", "date", "source", "url"):
+                    if not nonempty_str(it.get(k)):
+                        errs.append(f"{tag}: {k} eksik")
+                if nonempty_str(it.get("url")) and not it["url"].startswith("https://"):
+                    errs.append(f"{tag}: url https:// ile başlamalı")
+                if len(str(it.get("text", "")).split()) > 40:
+                    errs.append(f"{tag}: text 40 kelimeyi aşıyor")
     sg = data.get("signals")
     if gate and sg is None:
         errs.append("signals (Kısa sinyaller) zorunlu")
@@ -181,6 +199,17 @@ def validate(path: Path, data: dict) -> list:
         if len(layers_seen & LAYERS) < 4:
             print(f"UYARI {path.name}: yalnız {len(layers_seen & LAYERS)} katman var (hedef en az 4); limitations içinde açıkla")
 
+    if str(data.get("date", "")) >= "2026-12-03":  # Bugün ne var? dağılımı (PROMPT 5.8); yalnız UYARI
+        arts = [a for a in data.get("articles", []) if isinstance(a, dict)]
+        cre = [a for a in arts if a.get("category") == "Yaratıcı Mecra"]
+        tr_n = sum(1 for a in arts if a.get("market") == "Türkiye")
+        gl_n = sum(1 for a in arts if a.get("market") != "Türkiye" and a.get("category") != "Yaratıcı Mecra")
+        if not 4 <= tr_n <= 5:
+            print(f"UYARI {path.name}: Türkiye ana haber {tr_n} (hedef 4-5); eksikse limitations içinde açıkla")
+        if not 2 <= gl_n <= 4:
+            print(f"UYARI {path.name}: global ana haber {gl_n} (hedef 2-4)")
+        if len(cre) != 1:
+            print(f"UYARI {path.name}: Yaratıcı Mecra uygulaması {len(cre)} (hedef 1)")
     wk = data.get("weekly")
     if wk is not None:
         if not isinstance(wk, dict) or not isinstance(wk.get("items"), list) or not wk["items"]:

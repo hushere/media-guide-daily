@@ -270,14 +270,19 @@
      editorial.js Spor Takvimi panelini bu bandın içine, Radar'ın yanına taşır. */
   function dayBriefHTML(b) {
     var ar = b.attitudeRadar;
-    if (!(ar && ar.items && ar.items.length)) return "";
-    var items = ar.items.map(function (it) {
+    var al = (ar && ar.alerts) || [];
+    if (!(ar && ((ar.items && ar.items.length) || al.length))) return "";
+    var items = (ar.items || []).map(function (it) {
       var cls = it.basis === "Veri" ? "att-basis veri" : "att-basis";
       return '<li><div class="att-meta"><span class="att-tag">' + esc(it.tag) + '</span><span class="' + cls + '">' + esc(it.basis) + '</span><span class="att-rec">' + esc(it.recurrence) + '</span></div><p>' + esc(it.text) + '</p></li>';
     }).join("");
+    /* Yayın yasakları ve mücbir durumlar (2 Aralık 2026): bulgu varsa Radar'ın en üstünde, yoksa hiç çizilmez. */
+    var alerts = al.length ? '<div class="att-alerts" role="group" aria-label="Yayın yasakları ve mücbir durumlar">' + al.map(function (x) {
+      return '<div class="att-alert"><div class="att-meta"><span class="att-kind">' + esc(x.kind) + '</span><span class="att-rec">' + esc(x.date) + '</span></div><p>' + esc(x.text) + '</p><a href="' + esc(safeUrl(x.url)) + '" target="_blank" rel="noopener">' + esc(x.authority) + ' · ' + esc(x.source) + ' ↗</a></div>';
+    }).join("") + '</div>' : "";
     return '<section class="day-brief agenda-panels" aria-label="Radar ve Spor Takvimi">' +
       '<aside class="attitude agenda-panel" aria-labelledby="radarTitle"><div class="att-head"><span class="eyebrow">Medya tutumunda bugün</span><h2 id="radarTitle">Radar</h2></div>' +
-      '<div class="att-body"><ul class="att-list">' + items + '</ul>' + (ar.note ? '<p class="att-note">' + esc(ar.note) + '</p>' : "") + '</div></aside></section>';
+      '<div class="att-body">' + alerts + (items ? '<ul class="att-list">' + items + '</ul>' : "") + (ar.note ? '<p class="att-note">' + esc(ar.note) + '</p>' : "") + '</div></aside></section>';
   }
   function signalsHTML(b) {
     var sg = b.signals;
