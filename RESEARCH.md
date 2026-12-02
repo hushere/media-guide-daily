@@ -91,7 +91,7 @@ Okunan: N ana haber, M kısa sinyal. Kaynak açılamayan: ...
 
 ## TV dizi takvimi güncellemesi (her gün, 12 Kasım 2026 kullanıcı kararı)
 
-Sitede "2026 TV Dizi Takvimi" tablosu vardır (kanal x gün). Kaynağı `data/tv-takvim.json` dosyasıdır ve **Claude her sabah** günceller (bülten commit'iyle yayımlanır). Tablo sitede güncel kalmalıdır; bir gün atlanırsa bir sonraki gün tam kontrol yapılır.
+Sitede "Haftalık Dizi Takvimi" tablosu vardır (eski adı "2026 TV Dizi Takvimi"; başlıkta Pazartesi-Pazar hafta aralığı otomatik yazılır, elle yazılmaz) (kanal x gün). Kaynağı `data/tv-takvim.json` dosyasıdır ve **Claude her sabah** günceller (bülten commit'iyle yayımlanır). Tablo sitede güncel kalmalıdır; bir gün atlanırsa bir sonraki gün tam kontrol yapılır.
 
 **Her sabah yapılacaklar (hafta içi, bülten yayınından önce)**
 1. 7 kanalın resmî yayın akışı sayfasını aç ve **bulunulan haftanın Pazartesi-Pazar akışını** gün gün oku (kanal başına 7 gün; en az bugün ve yarın zorunlu, haftanın geri kalanı da bakılır). Resmî sayfa açılmıyorsa (ör. TV8 "yenileniyor") kaydı değiştirme, `checked` tarihini ilerletme ve bunu bülten `limitations` alanına ve `state/handoff.md` içine yaz.

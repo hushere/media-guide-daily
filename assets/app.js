@@ -29,6 +29,16 @@
     var s = p[2] + " " + MONTHS[p[1] - 1] + " " + p[0];
     return withDay ? s + ", " + DAYS[d.getUTCDay()] : s;
   }
+  /* Haftalık Dizi Takvimi (2 Aralık 2026): bülten tarihinin içinde bulunduğu hafta, Pazartesi-Pazar. Örnek: "30 Kasım - 06 Aralık". */
+  function weekRange(iso) {
+    var p = iso.split("-").map(Number);
+    var d = new Date(Date.UTC(p[0], p[1] - 1, p[2]));
+    var back = (d.getUTCDay() + 6) % 7;
+    var s = new Date(d.getTime() - back * 864e5), e = new Date(s.getTime() + 6 * 864e5);
+    function f(x, y) { return ("0" + x.getUTCDate()).slice(-2) + " " + MONTHS[x.getUTCMonth()] + (y ? " " + x.getUTCFullYear() : ""); }
+    var cross = s.getUTCFullYear() !== e.getUTCFullYear();
+    return f(s, cross) + " - " + f(e, cross);
+  }
   function toast(msg) {
     var t = document.getElementById("toast");
     t.textContent = msg; t.classList.add("show");
@@ -502,7 +512,7 @@
       return '<li class="st-' + k + '"><span class="tv-dot" aria-hidden="true"></span>' + TV_STATUS[k] + '</li>';
     }).join("");
     return '<section class="tvgrid" id="tvTakvim" aria-labelledby="tvTitle"><div class="tv-head"><div><span class="eyebrow">TV takvimi</span>' +
-      '<h2 id="tvTitle">' + esc(tv.title || "TV Dizi Takvimi") + '</h2><p>' + esc(fmtDate(tv.updated)) + ' itibarıyla · Kanal yayın akışlarına göre</p></div>' +
+      '<h2 id="tvTitle">' + esc(tv.title || "Haftalık Dizi Takvimi") + '</h2><p><strong class="tv-week">' + esc(weekRange(b.date)) + '</strong> · ' + esc(fmtDate(tv.updated)) + ' itibarıyla · Kanal yayın akışlarına göre</p></div>' +
       '<ul class="tv-legend" aria-label="Durum renkleri">' + legend + '</ul></div>' +
       '<div class="tv-scroll" tabindex="0" role="region" aria-label="Haftalık dizi takvimi, yatay kaydırılabilir"><table class="tv-table"><thead>' + head + '</thead><tbody>' + rows + '</tbody></table></div>' +
       '</section>';
