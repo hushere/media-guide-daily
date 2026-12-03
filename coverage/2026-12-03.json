@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-03",
+ "sources": {
+  "tv-atv": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Ana akış doğrudan izin hatası; arama sonucundan tarihsiz tek gün açıldı; Dehşet Bey duyuru sayfası açıldı"
+  },
+  "tv-now": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Doğrudan izin hatası; arama sonucundan 2 Aralık akışı açıldı, haftalık tablo bayat (Halef)"
+  },
+  "tv-show": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Arama sonucundan haftalık akış (30 Kas-6 Ara) açıldı; Menekşe 7 Aralık bildirimi"
+  },
+  "tv-kanald": {
+   "status": "partial",
+   "relevant": true,
+   "note": "/yayin-akisi/cuma ve /cumartesi açıldı; /carsamba, /persembe izin hatası"
+  },
+  "tv-star": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; arama sonuçları eski"
+  },
+  "tv-trt1": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; arama sonuçları eski"
+  },
+  "tv-tv8": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; arama sonuçları eski"
+  },
+  "tv-birsen": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Ana sayfa izin hatası; /category/dizi/ ve iki haber sayfası arama sonucundan açıldı"
+  },
+  "tv-canlitv-haftalik": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Haftalık dizi programı 30 Kas-6 Ara"
+  },
+  "tv-televizyongazetesi": {
+   "status": "partial",
+   "relevant": true,
+   "note": "2 Aralık akışı, Haysiyet ve Menekşe makaleleri"
+  },
+  "spor-tff": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; Süper Lig saatleri ikincil kaynaklardan"
+  },
+  "spor-tbf": {
+   "status": "not_checked",
+   "note": "EuroLeague saatleri S Sport Plus akışından"
+  },
+  "spor-tvf": {
+   "status": "partial",
+   "relevant": true,
+   "note": "CEV programı haber sayfası (www'suz adres) arama sonucundan açıldı"
+  },
+  "spor-volleystation": {
+   "status": "inaccessible",
+   "error": "site_error",
+   "note": "/en/schedule izin hatası, /tr/schedule client_error"
+  },
+  "spor-ssportplus": {
+   "status": "partial",
+   "relevant": true,
+   "note": "/yayin-akisi arama sonucundan açıldı (kısmen okundu); 3-4 Aralık EuroLeague"
+  },
+  "spor-bein": {
+   "status": "not_checked",
+   "note": "Süper Lig kanalı sporekrani ve Haberci TV'den"
+  },
+  "spor-trtspor": {
+   "status": "search_only",
+   "note": "Haber sayfası site_error; yalnız arama sonucu"
+  },
+  "spor-sporekrani": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Lig sayfası, S Sport Plus kanal sayfası, 3 maç sayfası"
+  },
+  "spor-kulup-mac-merkezleri": {
+   "status": "partial",
+   "relevant": true,
+   "note": "galatasaray.org açıldı; fenerbahce.org site_error; eczacibasi robots"
+  },
+  "sektor-mediacat": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Kategori/etiket sayfaları ve makaleler; marka-pazarlama ve ajans etiketleri izin hatası"
+  },
+  "sektor-marketingturkiye": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Ana sayfa akışı ve makaleler (Octopus); /haberler/ dizini izin hatası"
+  },
+  "sektor-campaigntr": {
+   "status": "inaccessible",
+   "error": "other",
+   "note": "Ana sayfa açıldı ama haber listesi yok (statik başlık); haber okunmadı"
+  },
+  "sektor-rtuk-reklamkurulu": {
+   "status": "search_only",
+   "note": "RTÜK ve ticaret.gov.tr izin hatası; Reklam Kurulu haberi Marketing Türkiye üzerinden"
+  },
+  "dijital-trends-tr": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; yalnız arama sonucu"
+  },
+  "dijital-netflix-tr": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; 23-29 Kasım listesi bulunamadı"
+  },
+  "global-ppcland": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Ana sayfa (yalnız tarih) ve 7 makale açıldı"
+  },
+  "rakip-marka-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "14 şirket ve marka adlarıyla arama yapıldı (şirket sayfası okunmadı); Şölen yönetim değişikliği bulundu"
+  },
+  "guru-byron-sharp": {
+   "status": "partial",
+   "relevant": false,
+   "note": "marketingscience.info ana sayfa ve haberler; yeni araştırma yok"
+  },
+  "guru-steven-bellman": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Açık erişim rapor listesi 2. sayfa; en yeni kayıt 2025"
+  },
+  "guru-virginia-beal": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Açık erişim rapor listesi 2. sayfa; en yeni kayıt 2025"
+  },
+  "guru-erica-riebe": {
+   "status": "search_only",
+   "note": "Yalnız arama sonucu"
+  },
+  "guru-karen-nelson-field": {
+   "status": "partial",
+   "relevant": false,
+   "note": "amplified.co insights; en yeni içerik 27 Kasım (kullanıldı)"
+  },
+  "haber-pazarlamasyon": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ana sayfa izin; makale listesi önbellekli, en yeni 9 Kasım"
+  },
+  "haber-webrazzi": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Pazarlama ve reklam kategorileri; en yeni 1 Aralık, ilgili yok"
+  },
+  "haber-aa": {
+   "status": "search_only",
+   "note": "Octopus haberi AA künyeli aktarımla okundu; aa.com.tr izin hatası"
+  },
+  "haber-ekonomim": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Tek makale (IAB Europe AdEx), pencere dışı"
+  },
+  "haber-dunya": {
+   "status": "inaccessible",
+   "error": "site_error",
+   "note": "Makaleler client_error, /sektorler izin hatası"
+  },
+  "haber-cnbce": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Şirket haberleri, haberler ve veriler listeleri; İTO verisi"
+  },
+  "haber-perakendeorg": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED"
+  },
+  "arastirma-tuik": {
+   "status": "search_only",
+   "note": "tuik.gov.tr açılmadı; enflasyon beklentisi ikincil"
+  }
+ }
+}

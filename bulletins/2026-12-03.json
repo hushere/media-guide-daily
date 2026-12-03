@@ -1,0 +1,635 @@
+{
+ "date": "2026-12-03",
+ "title": "Octopus ekranları programatik alıma açılıyor, Dentsu 2027'de %6,3 büyüme bekliyor",
+ "summary": "Türkiye'de Octopus'un asansör ve kafe ekranları Google Ad Manager'a açılıyor, Şölen'de yönetim kurulu başkanlığı el değiştirdi ve Google 2027'de Türkiye reklam ek ücretini düşürüyor. Globalde Dentsu 2027 için %6,3 reklam büyümesi öngörüyor; Amazon Twitch bahis reklamlarına saat sınırı getirdi.",
+ "edition": "selection",
+ "window": "2 Aralık 2026 08:10 – 3 Aralık 2026 08:10 TSİ (Claude araştırması 07:46-08:10; 6 alt ajan + 1 sayfa okuma turu)",
+ "status": "published",
+ "review": {
+  "status": "approved",
+  "reviewer": "Claude",
+  "reviewedAt": "2026-12-03T08:45+03:00",
+  "summary": "Resmî kaynakla teyit edilen: ATV'nin Dehşet Bey cuma 20.00 duyurusu (atv.com.tr), Show TV haftalık akışında Menekşe 7 Aralık bildirimi, Kanal D cuma/cumartesi akışları, TVF'nin CEV programı ve S Sport Plus yayın akışı (arama sonucundan açıldı), Spotify Wrapped 2026 (Spotify Newsroom). Sayfa okuma turunda yeniden açılarak teyit edilen: Dentsu rakamları (medianews4u; Wisevoter yalnız başlık rakamları), Octopus (Marketing Türkiye), Şölen (Notbir), Amazon/Twitch (PPC Land), Google ek ücreti (CNBC-e), Başkalarının Hayatı kulisi (Birsen Altuntaş; kanal adı sayfada yok). Açılamayan (PROVENANCE_REQUIRED): 7 kanalın ana akış sayfaları (Show hariç), TFF, VolleyStation, beIN, TRT Spor, Google Trends, Netflix Tudum, Dentsu ve Amazon birincil sayfaları, Perakende.org, Dünya. Çıkarılan: Pronet, Vionyx ve THETECH haberleri (basın bülteni/etkinlik), tüketici güveni 86,8 (25 Kasım'da verildi), Hepsiburada Efsane Kasım verisi (dönem ve ciro yok), fındık fiyatı haberi (tek yerel kaynak), Real Madrid–Barcelona basketbol maçı (Türk takımı yok). Ana oturumun ek arama turu, araştırma alt ajanlarıyla paylaşılan WebSearch bütçesi dolduğu için yapılamadı."
+ },
+ "source": {
+  "writer": "Claude"
+ },
+ "articles": [
+  {
+   "id": "octopus-google-ad-manager-dooh-programatik",
+   "title": "Octopus asansör ve kafe ekranlarını Google Ad Manager üzerinden programatik alıma açıyor",
+   "region": "Türkiye",
+   "category": "Dijital & AI",
+   "layer": "Platform ve ürün",
+   "market": "Türkiye",
+   "eventDate": "2 Aralık 2026 (duyuru); canlıya geçiş tarihi açıklanmadı",
+   "label": "Şirket açıklaması",
+   "summary": "Octopus, Türkiye'deki 20 binden fazla asansör ve kafe ekranının yakında Google Ad Manager'dan programatik satın alınabileceğini duyurdu.",
+   "body": [
+    "Ağda 20 binden fazla asansör ve kafe ekranı var; şirket bunu 'Lifestyle Out-of-Home' olarak adlandırıyor.",
+    "Şirkete göre ekranların önünden her gün 8 milyonu aşkın kişi geçiyor; bağımsız ölçüm açıklanmadı.",
+    "Alım doğrudan sipariş veya Programmatic Guaranteed (PG) ile yapılacak; tarih yok, şirket 'yakında' diyor.",
+    "Hedefleme ekran yerine kitle üzerinden: konum verisi ve yakındaki mobil bağlantılara dayanan 'Affinity Group' modeli.",
+    "Kurucu ve CEO Emre Yıldız ekranların mobil, masaüstü ve CTV ile aynı arayüzde planlanabileceğini söylüyor."
+   ],
+   "impact": "Ajans gözüyle: DOOH, dijital bütçeyle aynı ekrandan planlanan bir kalem olmaya yaklaşıyor. Marka gözüyle: ev ve ofis çevresindeki tekrar eden temaslar küçük bütçelerle test edilebilir. Veri şirket beyanı; erişim rakamı ölçülmüş izlenme değildir.",
+   "action": "DOOH planlarında Octopus envanteri açıldığında PG fiyatını, kitle tanımını ve doğrulama yöntemini satış ekibinden yazılı isteyin.",
+   "counterView": "Duyuru tek şirketin açıklaması; Google tarafında ayrı bir duyuru görülmedi. 'Önünden geçen kişi' görme veya dikkat anlamına gelmez; mobil sinyalle kitle eşleştirmenin doğruluğu bağımsız denetlenmedi.",
+   "sources": [
+    {
+     "name": "Marketing Türkiye • Octopus ve Google'dan iş birliği",
+     "url": "https://www.marketingturkiye.com.tr/haberler/octopus-ve-googledan-is-birligi-asansor-ve-kafe-ekranlari-programatik-satin-almaya-aciliyor/",
+     "published": "2 Aralık 2026 15:28",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "En Son Dakika (AA künyeli) • Octopus'tan Google ile programatik reklam iş birliği",
+     "url": "https://www.ensondakika.com.tr/octopus-tan-google-ile-programatik-reklam-isbirligi/753372/",
+     "published": "2 Aralık 2026 18:39",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Haber Aktüel • Octopus Google Ad Manager'a entegre oluyor",
+     "url": "https://www.haberaktuel.com/octopus-google-ad-managera-entegre-oluyor-3537824",
+     "published": "2 Aralık 2026 10:48",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ],
+   "image": {
+    "url": "https://www.marketingturkiye.com.tr/wp-content/uploads/2026/12/Octopus-Google-Basin-Gorseli-Yatay-1920x1080.jpg.jpeg",
+    "alt": "Octopus ve Google iş birliği basın görseli",
+    "credit": "Octopus / Marketing Türkiye",
+    "sourceUrl": "https://www.marketingturkiye.com.tr/haberler/octopus-ve-googledan-is-birligi-asansor-ve-kafe-ekranlari-programatik-satin-almaya-aciliyor/"
+   }
+  },
+  {
+   "id": "solen-yonetim-kurulu-elif-coban",
+   "title": "Şölen'de yönetim kurulu başkanlığı İsmail Çoban'dan Elif Çoban'a geçti",
+   "region": "Türkiye",
+   "category": "Rekabet",
+   "layer": "Marka ve kampanya",
+   "market": "Türkiye",
+   "eventDate": "Haberler 2 Aralık 2026 akşamı; Ticaret Sicil ilan tarihi görülmedi",
+   "label": "Haber kaynaklı",
+   "summary": "Ticaret Sicil kayıtlarına dayanan haberlere göre Şölen Çikolata'da kurucu İsmail Çoban yönetim kurulu başkanlığını Elif Çoban'a devretti.",
+   "body": [
+    "Notbir'e göre Ticaret Sicil Gazetesi kayıtlarında başkanlık Elif Çoban'a geçti, Ali Çoban başkanvekili oldu.",
+    "İsmail Çoban 1989'dan beri başkandı; haberlere göre onursal başkan olarak CBN Holding'e odaklanacak.",
+    "CEO Erdoğan Çoban görevine devam ediyor.",
+    "Elif Çoban'a atfedilen öncelikler: üretim, teknoloji, inovasyon, marka yatırımı ve yetenek geliştirme.",
+    "Elif Çoban'ın önceki CEO süresi kaynaklarda farklı: 'yaklaşık dokuz yıl' (Notbir) ve 2010-2022 (Narkoz Haber)."
+   ],
+   "impact": "Marka gözüyle: kurucu kuşaktan sonraki kuşağa geçiş, Şölen'in marka yatırımı ve iletişim önceliklerini yeniden çizebilir. Ajans gözüyle: yönetim değişiklikleri çoğu kez ajans ve mecra karması gözden geçirmesiyle birlikte gelir; bu bir çıkarım, açıklanmış plan yok.",
+   "action": "Şölen markalarının (Ozmo vb.) önümüzdeki aylardaki reklam ve mecra hareketlerini rakip izleme listesinde ayrı takip edin.",
+   "counterView": "Üç haber büyük olasılıkla aynı metne dayanıyor; şirketin kendi açıklaması ve Sicil ilanı açılamadı. Başkanlık değişikliği tek başına reklam stratejisinde değişiklik anlamına gelmez.",
+   "sources": [
+    {
+     "name": "Notbir • Türkiye'nin köklü firması Şölen'de yönetim değişikliği",
+     "url": "https://notbir.com.tr/gundem/turkiye-nin-koklu-firmasi-solen-de-yonetim-degisikligi",
+     "published": "2 Aralık 2026 20:01",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Narkoz Haber • Gaziantep'in çikolata devinde bayrak değişimi",
+     "url": "https://www.narkozhaber.com/gaziantepin-cikolata-devinde-bayrak-degisimi-solende-yeni-donem/",
+     "published": "2 Aralık 2026 20:43",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Olay Medya • Çikolata devinde tarihi devir",
+     "url": "https://www.olaymedya.com/ekonomi/17425170/gaziantepin-ve-turkiyenin-cikolata-devinde-tarihi-devir",
+     "published": "2 Aralık 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ],
+   "image": {
+    "url": "https://www.narkozhaber.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-20.47.20-1.webp",
+    "alt": "Şölen yönetim değişikliği haber görseli",
+    "credit": "Narkoz Haber",
+    "sourceUrl": "https://www.narkozhaber.com/gaziantepin-cikolata-devinde-bayrak-degisimi-solende-yeni-donem/"
+   }
+  },
+  {
+   "id": "baskalarinin-hayati-final-kulisi-dehset-bey-cuma",
+   "title": "Başkalarının Hayatı için final kulisi; ATV cuma 20.00'ye Dehşet Bey'i koyuyor",
+   "region": "Türkiye",
+   "category": "TV & Entertainment",
+   "layer": "Medya tüketimi ve izleyici",
+   "market": "Türkiye",
+   "eventDate": "2-4 Aralık 2026",
+   "label": "Kulis + kanal teyitli",
+   "summary": "Cumartesi dizisi Başkalarının Hayatı'nın final yapacağı konuşulurken ATV, Dehşet Bey'i cuma 20.00'de 'TV'de ilk kez' yayınlayacağını duyurdu.",
+   "body": [
+    "Kulis: Birsen Altuntaş 2 Aralık'ta Başkalarının Hayatı'nın 10. bölümde veda edeceğini yazdı; kanal teyidi yok.",
+    "Türkiye Gazetesi ve Haber Kenti finali 11. bölüm, 12 Aralık cumartesi olarak aktarıyor; bölüm numarası çelişkili.",
+    "ATV duyurusu (1 Aralık): 'Dehşet Bey TV'de ilk kez Cuma 20.00'de'. Önceki cuma bu kuşakta Altı Üstü İstanbul vardı.",
+    "Haysiyet: 12. bölüm bu akşam 20.00, finalin 10 Aralık olduğu haber kaynaklı; Kanal D resmî akışında teyitsiz.",
+    "Susuz Yaz 2 Aralık çarşamba yeni bölümle değil tekrarla yayındaydı; 2. bölüm 8 Aralık salı (Milli Gazete)."
+   ],
+   "impact": "Planlama gözüyle: cuma ve cumartesi 20.00 kuşaklarında içerik değişiyor; final ve yeni yapım haftaları kuşak fiyatı ve izleyici akışında oynaklık yaratır. Onedio'nun sayımına göre sezonda 8 dizi için final haberi geldi; yerli dizi arzı daralıyor.",
+   "action": "Cuma ATV ve cumartesi Star TV prime time rezervasyonlarını 12 Aralık haftası için kanal satış ekipleriyle yeniden teyit edin.",
+   "counterView": "Final bilgisi kulis; Star TV ve yapımcı Ay Yapım açıklama yapmadı. Dehşet Bey'in daha önce başka bir mecrada yayınlanıp yayınlanmadığı ve 4 Aralık resmî akışı teyit edilemedi.",
+   "sources": [
+    {
+     "name": "Birsen Altuntaş • Başkalarının Hayatı final yapıyor",
+     "url": "https://www.birsenaltuntas.com/dizi/baskalarinin-hayati-final-yapiyor/79973/",
+     "published": "2 Aralık 2026 14:48",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Türkiye Gazetesi • Başkalarının Hayatı final mi yapıyor",
+     "url": "https://www.turkiyegazetesi.com.tr/haberler/baskalarinin-hayati-final-mi-yapiyor-neden-final-bolumu-belli-oldu-1833106",
+     "published": "2 Aralık 2026 15:49",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "ATV • Dehşet Bey TV'de ilk kez Cuma 20.00'de",
+     "url": "https://www.atv.com.tr/diger/dehset-bey-tvde-ilk-kez-cuma-2000de-atvde/ozelvideo/izle",
+     "published": "1 Aralık 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Televizyon Gazetesi • 2 Aralık 2026 TV yayın akışı",
+     "url": "https://televizyongazetesi.com/2-aralik-2026-carsamba-tv-yayin-akisi/265351",
+     "published": "2 Aralık 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Milli Gazete • Susuz Yaz yayın takvimi",
+     "url": "https://www.milligazete.com.tr/susuz-yaz-hangi-gun-hangi-kanalda-saat-kacta-tekrari-ne-zaman-kanal-dnin-yeni-dizisinin-yayin-takvimi",
+     "published": "1 Aralık 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Onedio • 26 diziyle başlayan sezonda 8 final haberi",
+     "url": "https://onedio.com/haber/26-diziyle-baslayan-sezonda-8-final-haberi-geldi-kac-dizi-kaldi-1399502",
+     "published": "2 Aralık 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ]
+  },
+  {
+   "id": "google-turkiye-yasal-isletim-ucreti-2027",
+   "title": "Google, Türkiye'deki reklam ek ücretini 1 Ocak 2027'den düşürüyor; yeni oran %2,25 mi %2,5 mi belirsiz",
+   "region": "Türkiye",
+   "category": "Dijital & AI",
+   "layer": "Reklam pazarı ve para",
+   "market": "Türkiye",
+   "eventDate": "Duyuru 11 Kasım 2026; yürürlük 1 Ocak 2027",
+   "label": "Gecikmeli fakat önemli",
+   "summary": "Google, Türkiye'de Google Ads, YouTube rezervasyon ve DV360 faturalarına eklenen yüzde 4,5'lik 'yasal işletim maliyeti' ücretini 2027'de düşürecek.",
+   "body": [
+    "Bugünkü ek ücret %4,5; indirim 1 Ocak 2027'de başlıyor.",
+    "Google Payments e-postası yeni oranı %2,25, Google destek sayfası %2,5 gösteriyor; kesin oran teyitsiz.",
+    "Kapsam: Google Ads, YouTube Reservation ve Display & Video 360.",
+    "Haber 11 Kasım'da yayımlandı; bu bültende daha önce yer almadı, 2027 bütçe dönemi nedeniyle şimdi veriliyor."
+   ],
+   "impact": "Ajans ve marka gözüyle: Google kanallarında aynı bütçe 2027'de yaklaşık 2 puan daha fazla medyaya dönüşebilir. Veri iki ikincil kaynağın aynı e-postaya dayanan aktarımı; okumamız, 2027 dijital bütçe tablolarında ek ücret satırının güncellenmesi gerektiği.",
+   "action": "2027 dijital bütçe şablonlarında Google ek ücretini değişken bırakın ve oranı ilk Ocak faturasında doğrulayın.",
+   "counterView": "Google'ın kendi duyurusu açılamadı; iki oran arasındaki fark çözülmedi. Kur ve açık artırma fiyatlarındaki değişim ek ücret indiriminden daha büyük etki yapabilir.",
+   "sources": [
+    {
+     "name": "CNBC-e • Google'dan Türkiye'deki reklamverenlere indirim",
+     "url": "https://www.cnbce.com/haberler/googledan-turkiyedeki-reklam-verenlere-indirim-2027de-yari-yariya-dusebilir-h41591",
+     "published": "11 Kasım 2026 18:12",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Webtekno • Google Türkiye 2027 reklam ek ücret oranı düşüyor",
+     "url": "https://webtekno.com/google-turkiye-2027-reklam-ek-ucret-orani-dusuyor-h228802.html",
+     "published": "11 Kasım 2026 17:34",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ]
+  },
+  {
+   "id": "dentsu-2027-reklam-harcamasi-6-3",
+   "title": "Dentsu: küresel reklam harcaması 2027'de %6,3 büyüyerek 1,16 trilyon dolara çıkacak",
+   "region": "Global",
+   "category": "Ölçüm & Araştırma",
+   "layer": "Reklam pazarı ve para",
+   "market": "Global (56 pazar; Türkiye rakamı görülmedi)",
+   "eventDate": "2 Aralık 2026 (yayın); tahmin dönemi 2026-2029",
+   "label": "Tahmin; ikincil kaynak",
+   "summary": "Dentsu'nun Aralık tahminine göre küresel reklam harcaması 2026'da %6,5, 2027'de %6,3 büyüyecek; dijitalin payı 2027'de %71,4'e çıkacak.",
+   "body": [
+    "2026 büyüme tahmini %6,5'e yükseldi; Mayıs 2026 tahmini %5,0'dı.",
+    "2027 tahmini: %6,3 büyüme, toplam 1,16 trilyon dolar; 56 pazar kapsanıyor.",
+    "Dijitalin 2027 payı %71,4; retail media +%12,9 ile en hızlı büyüyen kalemlerden.",
+    "TV toplamı +%0,4: CTV +%6,9, yayın TV −%2,2. OOH +%4,1, sinema +%2,5.",
+    "Rakamlar tahmindir; Dentsu'nun kendi sayfası açılamadı, medianews4u ve Wisevoter aktarımından alındı."
+   ],
+   "impact": "Ajans gözüyle: büyüme dijitalde ve retail media'da toplanıyor, lineer TV'de yerinde sayıyor; TV bütçesi CTV ve yayıncıların dijital ürünlerine kayarak korunuyor. Marka gözüyle: 2027 planlarında perakende ve CTV kalemleri pazarlık konusu olacak. Türkiye verisi bu aktarımlarda yok.",
+   "action": "2027 mecra karması sunumlarında küresel tahmini yalnız yön göstergesi olarak kullanın, Türkiye için yerel yatırım verisini ayrı koyun.",
+   "counterView": "Dentsu'nun tabanı WARC ve WPP Media'dan farklı tanımlanıyor; üç kurumun rakamları aynı tabloda kıyaslanmamalı. Tahminler ajans grubunun kendi müşteri verisine ve makro varsayımlara dayanıyor.",
+   "sources": [
+    {
+     "name": "medianews4u • Global ad spend to reach $1.16 trillion in 2027 (dentsu)",
+     "url": "https://www.medianews4u.com/global-ad-spend-to-reach-1-16-trillion-in-2027-as-digital-takes-71-4-share-dentsu/",
+     "published": "3 Aralık 2026 09:21 IST",
+     "country": "Hindistan",
+     "language": "İngilizce"
+    },
+    {
+     "name": "Wisevoter • Dentsu raises global ad growth forecast",
+     "url": "https://wisevoter.com/world/2026/12/02/dentsu-raises-global-ad-growth-forecast-2026",
+     "published": "2 Aralık 2026 18:07 UTC",
+     "country": "ABD",
+     "language": "İngilizce"
+    },
+    {
+     "name": "Adlatina • La inversión publicitaria global crecerá 6,3% en 2027",
+     "url": "https://www.adlatina.com/publicidad/la-inversin-publicitaria-global-crecera-63-en-2027",
+     "published": "3 Aralık 2026",
+     "country": "Arjantin",
+     "language": "İspanyolca"
+    }
+   ]
+  },
+  {
+   "id": "amazon-twitch-abd-bahis-reklami-saat-siniri",
+   "title": "Amazon, ABD'de Twitch bahis reklamlarını belirli saat dilimine bağladı",
+   "region": "Global",
+   "category": "Dijital & AI",
+   "layer": "Düzenleme ve sektör",
+   "market": "ABD (Avrupa saat pencereleriyle karşılaştırma)",
+   "eventDate": "2 Aralık 2026 (politika metni yürürlükte)",
+   "summary": "Amazon'un güncel reklam politikasına göre ABD'de Twitch'teki spor bahsi ve kumar reklamları yalnız belirlenen saat diliminde yayınlanabilecek.",
+   "body": [
+    "Kapsam: günlük fantezi spor, spor bahsi, at yarışı ve fiziksel kumar reklamları.",
+    "15 Kasım sürümünde ABD için saat sınırı yoktu; yeni metin 2 Aralık'ta yürürlükte (PPC Land karşılaştırması).",
+    "Tahmin piyasaları (prediction markets) 'yalnız ABD' etiketiyle kısıtlı kategori listesine eklendi; saat sınırı onları kapsamıyor.",
+    "İngiltere'de Twitch'te bu reklamlar zaten 21.00-06.00 arasıyla sınırlı."
+   ],
+   "impact": "Platformlar canlı yayın ortamında hassas kategori reklamlarını saat bazlı kuşak mantığıyla yönetmeye başlıyor; bu, TV'deki koruyucu kuşak düzenine benziyor. Türkiye'de bahis reklamı zaten yasak; ilgisi, genç kitlenin yoğun olduğu canlı yayın platformlarında kategori bazlı kısıtların yayılması.",
+   "action": "Canlı yayın ve oyun platformu planlarında platformların hassas kategori ve saat kısıtı listelerini marka güvenliği kontrol listesine ekleyin.",
+   "counterView": "Bilgi PPC Land'in politika sayfası karşılaştırmasına dayanıyor; Amazon'un açıklaması veya gerekçesi yok. Saat diliminin kendisi metinde açık değil.",
+   "sources": [
+    {
+     "name": "PPC Land • Amazon forces US betting ads on Twitch into set hours",
+     "url": "https://ppc.land/amazon-forces-us-betting-ads-on-twitch-into-set-hours/",
+     "published": "2 Aralık 2026 21:04 UTC",
+     "country": "Global",
+     "language": "İngilizce"
+    },
+    {
+     "name": "Amazon Ads • Gambling and games policy",
+     "url": "https://advertising.amazon.com/help/GYN86Z5STCSCPDLJ",
+     "published": "Tarih yok; açılamadı",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://ppc.land/content/images/2026/12/amazon-twitch-us-gambling-ads-daypart-prediction-markets-grandfather-clock-velvet-rope-bookmakers.jpg",
+    "alt": "Twitch bahis reklamlarına saat sınırı temalı illüstrasyon",
+    "credit": "PPC Land",
+    "sourceUrl": "https://ppc.land/amazon-forces-us-betting-ads-on-twitch-into-set-hours/"
+   }
+  },
+  {
+   "id": "yaratici-mecra-levis-the-cover-up",
+   "title": "Yaratıcı Mecra: Levi's 'The Cover-Up' – zorunlu örtüyü OOH mesajına çevirmek",
+   "region": "Global",
+   "category": "Yaratıcı Mecra",
+   "layer": "Marka ve kampanya",
+   "market": "ABD ve 20 ülke",
+   "eventDate": "Haziran-Temmuz 2026 (uygulama); Eurobest Outdoor Grand Prix 1 Aralık 2026",
+   "summary": "FIFA'nın Dünya Kupası'nda Levi's Stadium logosunu örtme zorunluluğunu Levi's, logoyu beyaz çarşafla sararak hem stadyumda hem mağaza tabelalarında kampanyaya çevirdi.",
+   "body": [
+    "Marka/ajans: Levi Strauss & Co., BETC Paris ve AKQA Londra; ABD, 2026.",
+    "Fikir: sponsor olmayan markaya stadyum görünürlüğü yasaktı; batwing logosu çarşafla sarıldı, şekil altından okunuyordu.",
+    "Aynı beyaz örtü Paris, Londra, Hong Kong dahil mağaza tabelalarına taşındı; sosyal profiller de örtülü logoya geçti.",
+    "CEO Michelle Gass'e göre kampanya yaklaşık 1 milyar gösterim üretti; Eurobest dosyası 2,06 milyar diyor (farklı kaynak, uzlaştırılamadı).",
+    "Eurobest 2026'da Outdoor Grand Prix aldı; satış etkisi açıklanmadı."
+   ],
+   "impact": "Mecra fikri: kısıt mecranın kendisini mesaja çevirdi; yayında görünen stadyum tabelası bedava bir marka işaretine dönüştü. Çikolata kategorisine uyarlama: güçlü şekil veya renk varlığı olan bir ambalaj, logosuz veya örtülü OOH panoyla test edilebilir (bizim önerimiz).",
+   "action": "Ambalaj şekli veya rengi güçlü markalarda 'logosuz tanınırlık' testini bir DOOH veya stadyum envanteri fırsatıyla planlayın.",
+   "counterView": "Bağlam (FIFA yasağı) tek seferlik ve tekrar edilemez; Heinz benzer bir örtüyü kullandı. Sonuçlar şirket ve ödül dosyası kaynaklı, OOH'un kendi erişimi ve satış etkisi bağımsız ölçülmedi. Yalnız çok tanınan logolar için çalışır. Tartışma sorusu: hangi Türk markası logosu örtüldüğünde bile tanınır?",
+   "sources": [
+    {
+     "name": "LLLITL • Levi's 'The Cover-Up'",
+     "url": "https://www.llllitl.fr/2026/12/levis-the-cover-up/",
+     "published": "1 Aralık 2026",
+     "country": "Fransa",
+     "language": "Fransızca"
+    },
+    {
+     "name": "Retail Dive • Levi's World Cup virality",
+     "url": "https://www.retaildive.com/news/levis-world-cup-virality-earnings-boost/824805/",
+     "published": "9 Temmuz 2026",
+     "country": "ABD",
+     "language": "İngilizce"
+    },
+    {
+     "name": "Inc. • How Levi's pulled off its biggest social media stunt",
+     "url": "https://www.inc.com/ali-donaldson/how-levis-pulled-off-its-biggest-social-media-stunt-of-all-time/91372544",
+     "published": "10 Temmuz 2026",
+     "country": "ABD",
+     "language": "İngilizce"
+    },
+    {
+     "name": "Media & Marketing • Eurobest 2026 Grand Prix kazananları",
+     "url": "https://www.media-marketing.com/en/news/expedition-impossible-campaign-for-columbia-sportswear-wins-five-grand-prix-awards-at-eurobest-2026/",
+     "published": "1 Aralık 2026",
+     "country": "Avrupa",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://www.llllitl.fr/wp-content/uploads/2026/12/levis-the-cover-up-Unsponsored.jpg",
+    "alt": "Beyaz örtüyle sarılmış Levi's logosu",
+    "credit": "Levi's / BETC (LLLITL)",
+    "sourceUrl": "https://www.llllitl.fr/2026/12/levis-the-cover-up/"
+   }
+  }
+ ],
+ "signals": [
+  {
+   "layer": "Düzenleme ve sektör",
+   "region": "Türkiye",
+   "text": "Reklam Kurulu, Arabam.com'un '90 dakikada sat' reklamını koşullar açıklanmadığı için yanıltıcı bularak durdurdu; ceza tutarı haberde yok (Gecikmeli, 30 Kasım).",
+   "source": "Marketing Türkiye",
+   "url": "https://www.marketingturkiye.com.tr/haberler/arabam-comun-90-dakikada-arac-satisi-reklamina-reklam-kurulundan-durdurma-karari/",
+   "published": "2026-11-30"
+  },
+  {
+   "layer": "Tüketici ve ekonomi",
+   "region": "Türkiye",
+   "text": "İTO verisine göre İstanbul'da Kasım'da perakende fiyatlar aylık %1,09, yıllık %32,32 arttı; gıda aylık %2,11. TÜİK Kasım enflasyonu bugün 10.00'da.",
+   "source": "CNBC-e",
+   "url": "https://www.cnbce.com/veriler/ito-duyurdu-istanbul-enflasyonu-belli-oldu-h43017",
+   "published": "2026-12-01"
+  },
+  {
+   "layer": "Platform ve ürün",
+   "region": "Global",
+   "text": "Google, Search Console'a AI Overviews ve AI Mode kaynaklı tıklama ve ortalama tıklama oranı verisi eklemeye başladı; dağıtım küresel bir alt kümeyle başlıyor.",
+   "source": "PPC Land",
+   "url": "https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/",
+   "published": "2026-12-01"
+  },
+  {
+   "layer": "Platform ve ürün",
+   "region": "Global",
+   "text": "Twitch CEO'su Dan Clancy görevden ayrılacağını duyurdu; halef ve tarih açıklanmadı, halef gelene kadar görevde kalacak.",
+   "source": "PPC Land",
+   "url": "https://ppc.land/twitch-ceo-dan-clancy-to-exit-with-no-successor-named/",
+   "published": "2026-12-02"
+  },
+  {
+   "layer": "Düzenleme ve sektör",
+   "region": "Global",
+   "text": "IAB Europe ve egta dahil 11 sektör kuruluşu, EDPB'den anonimleştirme kılavuzunu Digital Omnibus müzakereleri bitene kadar bekletmesini istedi.",
+   "source": "PPC Land",
+   "url": "https://ppc.land/11-industry-groups-ask-edpb-to-wait-for-digital-omnibus-on-anonymity-rules/",
+   "published": "2026-12-02"
+  }
+ ],
+ "attitudeRadar": {
+  "note": "Günün haberlerinden okunan sinyaller; tek kaynaklı olanlar İşaret'tir, ölçüm değildir.",
+  "items": [
+   {
+    "tag": "OOH'un programatikleşmesi",
+    "text": "Octopus asansör ve kafe ekranlarını Google Ad Manager'a açıyor; Dentsu küresel OOH'ta 2027 için +%4,1, dijital OOH'ta daha hızlı büyüme bekliyor. Açık hava dijital alım akışına giriyor.",
+    "basis": "İşaret",
+    "recurrence": "Yeni",
+    "refs": [
+     "octopus-google-ad-manager-dooh-programatik",
+     "dentsu-2027-reklam-harcamasi-6-3"
+    ]
+   },
+   {
+    "tag": "lineer TV durgunluğu",
+    "text": "Dentsu 2027'de TV toplamında +%0,4, yayın TV'de −%2,2, CTV'de +%6,9 öngörüyor; Türkiye'de sezonda 8 dizi için final haberi geldi. Bir küresel tahmin ve bir yerel sayım, aynı ölçüm değil.",
+    "basis": "İşaret",
+    "recurrence": "Yeni",
+    "refs": [
+     "dentsu-2027-reklam-harcamasi-6-3",
+     "baskalarinin-hayati-final-kulisi-dehset-bey-cuma"
+    ]
+   },
+   {
+    "tag": "hassas kategoride saat kuşağı",
+    "text": "Amazon, ABD'de Twitch bahis reklamlarını belirli saatlere bağladı. TV'deki koruyucu kuşak mantığı canlı yayın platformlarına taşınıyor.",
+    "basis": "İşaret",
+    "recurrence": "Tek günlük olabilir",
+    "refs": [
+     "amazon-twitch-abd-bahis-reklami-saat-siniri"
+    ]
+   },
+   {
+    "tag": "AI kaynaklı trafik",
+    "text": "Google, AI Overviews ve AI Mode'dan gelen tıklamaları Search Console'da göstermeye başladı. AI aramanın yayıncı trafiğine etkisi ölçülebilir hale geliyor.",
+    "basis": "İşaret",
+    "recurrence": "Tekrar ediyor"
+   }
+  ]
+ },
+ "social": {
+  "window": "2 Aralık 2026 08:10 – 3 Aralık 2026 08:10 TSİ",
+  "note": "Spotify listeleri dinleme sıralamasıdır; erişim veya reklam etkisi ölçümü değildir. YouTube, Threads ve Google öğeleri platform duyurularının Social Media Today aktarımıdır ve Türkiye verisi içermez. Türkiye'ye özgü liste (Google Trends TR, Netflix TR, Spotify TR) bugün alınamadı.",
+  "items": [
+   {
+    "platform": "Spotify",
+    "type": "Yıl sonu listesi",
+    "rank": 1,
+    "title": "Spotify 2026 Wrapped: küresel 1 numara Bad Bunny; şarkıda Djo 'End of Beginning'",
+    "market": "Global, Türkiye'de henüz yok",
+    "metric": "Spotify: 788 milyondan fazla kişi 2026'da dinledi; Bad Bunny 19,5 milyardan fazla stream",
+    "whyItMatters": "Küresel dinleme eğilimini gösterir; Türkiye listesi açıklanmadığı için yerel plana doğrudan aktarılamaz.",
+    "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/",
+    "source": "Spotify Newsroom",
+    "published": "2026-12-02"
+   },
+   {
+    "platform": "Spotify",
+    "type": "Ürün/format",
+    "title": "Wrapped 2026'da Audio Twin, sanatçı kartları ve 24 saatlik Wrapped Party",
+    "market": "Global, Türkiye'de de görünür",
+    "whyItMatters": "Paylaşılabilir kişisel özet formatı, markaların yıl sonu sosyal içerik kurgusuna referans oluyor.",
+    "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+    "source": "Spotify Newsroom",
+    "published": "2026-12-02"
+   },
+   {
+    "platform": "YouTube",
+    "type": "Trend",
+    "title": "YouTube 2026 trend listesi: Dünya Kupası, GTA VI, KATSEYE ve The Amazing Digital Circus öne çıktı",
+    "market": "Global, Türkiye'de henüz yok",
+    "whyItMatters": "Genç izleyicinin ilgisinin spor, oyun ve animasyon dizilerinde toplandığını gösteriyor; liste ABD odaklı.",
+    "url": "https://www.socialmediatoday.com/news/youtube-reveals-top-trends-of-2026/876084/",
+    "source": "Social Media Today",
+    "published": "2026-12-01"
+   },
+   {
+    "platform": "Threads",
+    "type": "Platform değişikliği",
+    "title": "Threads Topluluklar özelliğini genişletiyor",
+    "market": "Global, Türkiye'de henüz yok",
+    "metric": "Meta (SMT aktarımı): topluluklar Eylül 2025'ten bu yana 5 katından fazla büyüdü",
+    "whyItMatters": "Konu odaklı topluluklar ileride ilgi tabanlı hedefleme alanı olabilir; reklam ürünü henüz yok.",
+    "url": "https://www.socialmediatoday.com/news/threads-expands-communities-features/876079/",
+    "source": "Social Media Today",
+    "published": "2026-12-01"
+   },
+   {
+    "platform": "Google",
+    "type": "Arama ürünü",
+    "title": "Google 'Favorites' ve Search Console'da AI özelliklerinden gelen tıklama verisi",
+    "market": "Global, Türkiye'de de görünür",
+    "metric": "Google (SMT aktarımı): Preferred Sources kullanımı 2025'e göre 7 kat",
+    "whyItMatters": "Yayıncılar AI arama kaynaklı trafiği ölçebilecek; Türkiye'de kullanılabilirlik doğrulanmadı.",
+    "url": "https://socialmediatoday.com/news/google-launches-new-data-tools-amid-ai-shift/876092",
+    "source": "Social Media Today",
+    "published": "2026-12-01"
+   }
+  ]
+ },
+ "matchesWindow": "3-6 Aralık 2026",
+ "matches": [
+  {
+   "date": "2026-12-03",
+   "time": "19:00",
+   "sport": "Voleybol (kadın)",
+   "competition": "CEV Şampiyonlar Ligi, E Grubu",
+   "home": "Galatasaray Daikin",
+   "away": "VfB Suhl Thüringen",
+   "broadcaster": "TRT Spor Yıldız",
+   "source": "https://tvf.org.tr/icerik/temsilcilerimiz-avrupa-kupalarinda-sahaya-cikacak-25",
+   "note": "Saat ve kanal TVF (30 Kasım) ve galatasaray.org (2 Aralık)."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "20:30",
+   "sport": "Basketbol",
+   "competition": "THY EuroLeague, 15. hafta",
+   "home": "Anadolu Efes",
+   "away": "Valencia Basket",
+   "broadcaster": "S Sport Plus / S Sport 2",
+   "source": "https://www.ssportplus.com/yayin-akisi/",
+   "note": "S Sport Plus yayın akışı (arama sonucundan açıldı) ve Fotomaç."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "20:45",
+   "sport": "Basketbol",
+   "competition": "THY EuroLeague, 15. hafta",
+   "home": "Fenerbahçe Tarfin",
+   "away": "Kızılyıldız",
+   "broadcaster": "S Sport Plus / S Sport",
+   "source": "https://www.ssportplus.com/yayin-akisi/",
+   "note": "S Sport Plus yayın akışı; saat Basketfaul ve Akşam ile uyumlu."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "22:00",
+   "sport": "Voleybol (kadın)",
+   "competition": "CEV Şampiyonlar Ligi, C Grubu",
+   "home": "Levallois Paris Saint-Cloud",
+   "away": "Fenerbahçe Medicana",
+   "broadcaster": "TRT Spor Yıldız",
+   "source": "https://tvf.org.tr/icerik/temsilcilerimiz-avrupa-kupalarinda-sahaya-cikacak-25",
+   "note": "TVF resmî sayfası; saat dogayidinle (yerel 20.00) ile uyumlu."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 14. hafta",
+   "home": "Galatasaray",
+   "away": "Çaykur Rizespor",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.sporekrani.com/home/league/trendyol-super-lig",
+   "note": "Saat sporekrani ve Haberci TV; TFF programı okunamadı. Sporekrani beIN Sports 1 diyor; kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:00",
+   "sport": "Basketbol",
+   "competition": "THY EuroLeague, 15. hafta",
+   "home": "Beşiktaş Fuzul",
+   "away": "Panathinaikos",
+   "broadcaster": "S Sport Plus / S Sport",
+   "source": "https://www.ssportplus.com/yayin-akisi/",
+   "note": "S Sport Plus yayın akışı ve sporekrani maç sayfası."
+  },
+  {
+   "date": "2026-12-05",
+   "time": "19:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 14. hafta",
+   "home": "İstanbul Başakşehir",
+   "away": "Fenerbahçe",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.sporekrani.com/home/match/497159/2026/12/05/istanbul-basaksehir-fenerbahce-trendyol-super-lig-hangi-kanalda",
+   "note": "Saat sporekrani ve Haberci TV; sporekrani beIN Sports 1; kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 14. hafta",
+   "home": "Beşiktaş",
+   "away": "Samsunspor",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.sporekrani.com/home/league/trendyol-super-lig",
+   "note": "Saat sporekrani ve Haberci TV; kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-06",
+   "time": "19:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 14. hafta",
+   "home": "Trabzonspor",
+   "away": "Arca Çorum FK",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.sporekrani.com/home/match/497163/2026/12/06/trabzonspor-corum-fk-trendyol-super-lig-hangi-kanalda",
+   "note": "Saat sporekrani ve Haberci TV; sporekrani beIN Sports 1; kanal ayrımı maç bazında teyitsiz."
+  }
+ ],
+ "highlights": [
+  "Octopus'un 20 binden fazla asansör ve kafe ekranı Google Ad Manager'dan PG ile alınabilecek; tarih yok, erişim rakamı şirket beyanı.",
+  "Dentsu: küresel reklam harcaması 2027'de %6,3 büyüyüp 1,16 trilyon dolara çıkacak; dijital payı %71,4, yayın TV −%2,2 (tahmin).",
+  "Google'ın Türkiye'deki %4,5 'yasal işletim maliyeti' ek ücreti 1 Ocak 2027'de %2,25 veya %2,5'e iniyor; kesin oran teyitsiz."
+ ],
+ "watchlist": [
+  "TÜİK Kasım enflasyonu bugün 10.00 (beklenti aylık %1,13, yıllık %30,10; AA Finans anketi).",
+  "Başkalarının Hayatı finali için Star TV teyidi ve bölüm numarası (10 mu 11 mi); Haysiyet finali 10 Aralık resmî akışta.",
+  "Octopus envanterinin Google Ad Manager'da canlıya geçiş tarihi ve Google tarafındaki açıklama.",
+  "WPP Media ve Magna'nın yıl sonu reklam harcaması tahminleri (henüz çıkmadı).",
+  "Google Türkiye ek ücretinin kesin 2027 oranı (%2,25 / %2,5).",
+  "Spotify Wrapped 2026 Türkiye listeleri ve Google Year in Search 2026."
+ ],
+ "limitations": [
+  "Sürüm seçki: 7 kanalın ana yayın akışı, Birsen Altuntaş ana sayfası, TFF, TBF, VolleyStation, beIN, TRT Spor, Campaign TR, Google Trends ve Netflix Tudum doğrudan adresle izin hatası verdi (PROVENANCE_REQUIRED, art arda 6. iş günü). Show TV akışı, Kanal D cuma/cumartesi akışı, ATV duyuru sayfası, TVF ve S Sport Plus akışı arama sonucundan açıldı. Ana oturumun ek doğrulama aramaları paylaşılan arama bütçesi dolduğu için yapılamadı; riskli sayılar ayrı bir sayfa okuma turunda yeniden kontrol edildi.",
+  "Türkiye ana haber: 4 (biri 'Gecikmeli'). Pencerede yeterli doğrulanmış gelişme yok; kontrol edilen kaynaklar: MediaCat (kısmi), Marketing Türkiye, CNBC-e açıldı; Pazarlamasyon, Webrazzi, Ekonomim kısmi; Dünya, Perakende.org, Campaign TR açılamadı; AA yalnız arama.",
+  "TV: 3 ve 4 Aralık 20.00 kuşağı tarihli derlemelerden (Genç Gazete, İlkses, Televizyon Gazetesi, televizyon.com.tr) okundu; Star, TRT 1, TV8 ve NOW resmî akışı açılamadı. Çelişkiler: NOW'da Ömür Usta perşembe mi yalnız pazar mı, Star'da Tuzlu Kahve pazartesi mi salı mı, TRT 1 Mehmed salı yeni bölüm mü tekrar mı; tabloda değiştirilmedi. MasterChef final tarihi bulunamadı. Somer Sivrioğlu'nun 1 Aralık bölümünde yer almadığı Karar'da var, TV8 açıklaması yok.",
+  "Spor: Süper Lig saatleri TFF programıyla teyit edilemedi (iki ikincil kaynak: sporekrani, Haberci TV). Yayıncılar hak sahibi tablosundan (PROMPT 4.1); Süper Lig'de alt kanal maç bazında teyitsiz. Bu hafta FB, GS, BJK arasında derbi ve Türk kulüplerinin UEFA maçı yok. Sultanlar Ligi 12. haftada VakıfBank, Fenerbahçe ve Eczacıbaşı'nın maçı görünmüyor (Voleybol Aktüel 3 Kasım programı; TVF/VolleyStation okunamadığı için kontrol tamamlanamadı). Real Madrid–Barcelona futbol maçı bu hafta görülmedi (LaLiga fikstürü açılmadı).",
+  "Rakip: marka adlarıyla aramalar yapıldı; Şölen dışında pencere içi kampanya, lansman veya reklam haberi aramada görülmedi. Şirket basın sayfaları bugün kontrol edilmedi (haftalık, çarşamba); Yıldız Holding medya merkezi açıldı, Aralık bülteni yok. MediaCat/Marketing Türkiye etiket sayfaları kısmen açıldığı için rakip kampanyası kontrolü tamamlanamadı.",
+  "Düzenleme: pencere içinde RTÜK veya mahkeme kaynaklı yayın yasağı, milli yas veya mücbir durum aramada görülmedi; RTÜK sitesi açılmadığı için kontrol tamamlanamadı. Bu nedenle Radar'a uyarı eklenmedi.",
+  "Dijital gündem: Türkiye'ye özgü liste alınamadı (Google Trends TR, Netflix TR 23-29 Kasım, Spotify TR); şerit 2 kaynaktan (Spotify Newsroom, Social Media Today) global öğelerle sınırlı. Google Year in Search 2026 çıktığına dair kanıt bulunamadı.",
+  "Media Guru: Ehrenberg-Bass açık erişim rapor listesi ve Amplified sayfaları kısmen açıldı, pencere içi yeni yayın görünmedi; Erica Riebe yalnız arama; bu yüzden kişi bazında kontrol tamamlanamadı, panel eklenmedi.",
+  "Global: Dentsu ve Amazon birincil sayfaları açılamadı; Dentsu rakamları medianews4u'dan (Wisevoter yalnız 2026-2027 başlık rakamlarını veriyor). Global kaynak bağlantılarının çoğu PPC Land'den; Dentsu dışındaki global haberlerde asıl yayıncıya inilemedi.",
+  "Görsel: 7 ana haberin 4'ünde görsel var; TV, Google ek ücreti ve Dentsu kartlarında haberle ilgili doğrudan görsel bulunamadı."
+ ],
+ "corrections": [
+  "2 Aralık sayısının düzeltmeler bölümü 1 Aralık TFF kartındaki 'açık artırma 330 milyon dolardan başladı' ifadesini sorgulatıyordu; bu ifade AA'nın 30 Kasım haberinde aynen geçiyor. 1 Aralık kartı doğruydu; Gazete Birlik'teki farklı aktarım ara sonrası tekliflere ilişkin (yayın sonrası değerlendirme, 2 Aralık).",
+  "2 Aralık TFF kartı ve watchlist: Türk Telekom ihale salonunda hazır bulundu, fiyat teklifi vermedi (AA 30 Kasım, Dumlupınar); açık soru kapandı. KDV konusunda kaynaklar ayrışıyor: Indigo 'KDV hariç' diyor, N24 'netleştirilmedi' diyor.",
+  "2 Aralık spor limitations satırındaki 'Hiçbir maçta yayıncı teyit edilmedi' ifadesi, aynı gün hak sahibi tablosuyla doldurulan yayıncı alanlarıyla çelişiyordu; doğrusu: yayıncılar hak sahibi tablosundan, alt kanal maç bazında teyitsiz. CEV maçlarında kanal TRT Spor Yıldız (TVF, Fotomaç)."
+ ]
+}

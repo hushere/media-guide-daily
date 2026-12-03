@@ -1,6 +1,21 @@
 {
   "bulletins": [
     {
+      "date": "2026-12-03",
+      "title": "Octopus ekranları programatik alıma açılıyor, Dentsu 2027'de %6,3 büyüme bekliyor",
+      "summary": "Türkiye'de Octopus'un asansör ve kafe ekranları Google Ad Manager'a açılıyor, Şölen'de yönetim kurulu başkanlığı el değiştirdi ve Google 2027'de Türkiye reklam ek ücretini düşürüyor. Globalde Dentsu 2027 için %6,3 reklam büyümesi öngörüyor; Amazon Twitch bahis reklamlarına saat sınırı getirdi.",
+      "edition": "selection",
+      "articleCount": 7,
+      "categories": [
+        "Dijital & AI",
+        "Rekabet",
+        "TV & Entertainment",
+        "Yaratıcı Mecra",
+        "Ölçüm & Araştırma"
+      ],
+      "review": "approved"
+    },
+    {
       "date": "2026-12-02",
       "title": "Cyber Monday rekoru ve AI trafiği; Süper Lig'de 342 milyon dolar sezonluk; video kuşağında boş saniyeler görünür oluyor",
       "summary": "Adobe'ye göre ABD Cyber Monday harcaması 15,6 milyar dolarla rekor kırdı, AI araçlarından gelen ziyaret %91 arttı. Dört ikincil kaynak TFF ihalesindeki 342 milyon doların sezonluk olduğunu yazıyor. Google Ad Manager video kuşaklarındaki doldurulamayan süreyi raporlayacak.",
