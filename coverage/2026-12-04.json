@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-04",
+ "sources": {
+  "tv-atv": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Arama sonucundan akış açıldı; sayfa gün etiketsiz, cumartesi/pazar içeriği alınamadı; Dehşet Bey duyuru sayfası"
+  },
+  "tv-now": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Akış açıldı; sekmeler tarihsiz, günler sıradan eşlendi"
+  },
+  "tv-show": {
+   "status": "opened",
+   "relevant": true,
+   "note": "/yayin-akisi/persembe, cuma, cumartesi, pazar tarihli sayfalar açıldı; ana sayfa izin hatası; Menekşe fragman sayfası"
+  },
+  "tv-kanald": {
+   "status": "partial",
+   "relevant": false,
+   "note": "/yayin-akisi/cuma açıldı; /cumartesi ve /pazar izin hatası"
+  },
+  "tv-star": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Doğrudan PROVENANCE_REQUIRED, arama sonucundan site_error"
+  },
+  "tv-trt1": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Arama sonucundan gün etiketsiz akış açıldı"
+  },
+  "tv-tv8": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Cuma 4 Aralık açıldı; cumartesi/pazar sekmeleri içeriksiz"
+  },
+  "tv-birsen": {
+   "status": "opened",
+   "relevant": true,
+   "note": "/category/dizi/ ve 4 haber sayfası açıldı"
+  },
+  "spor-tff": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; Süper Lig programı AA ve Maçkolik'ten"
+  },
+  "spor-tbf": {
+   "status": "not_checked",
+   "note": "Denenmedi (arama bütçesi)"
+  },
+  "spor-tvf": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED"
+  },
+  "spor-volleystation": {
+   "status": "not_checked",
+   "note": "Denenmedi; Sultanlar Ligi Voleybol Aktüel'den"
+  },
+  "spor-ssportplus": {
+   "status": "not_checked",
+   "note": "Bugün denenmedi; EuroLeague satırları 3 Aralık okumasından"
+  },
+  "spor-bein": {
+   "status": "not_checked",
+   "note": "Denenmedi"
+  },
+  "spor-trtspor": {
+   "status": "not_checked",
+   "note": "Denenmedi"
+  },
+  "spor-sporekrani": {
+   "status": "not_checked",
+   "note": "Bugün açılmadı; 3 Aralık okuması kullanıldı"
+  },
+  "sektor-mediacat": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Kategori sayfası izin hatası; 3 makale arama sonucundan okundu (WARC maliyet yazısı dahil)"
+  },
+  "sektor-marketingturkiye": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ana sayfa izin hatası; 2 eski makale okundu"
+  },
+  "sektor-campaigntr": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Ana sayfa PROVENANCE_REQUIRED; yalnız arama sonuçları görüldü"
+  },
+  "sektor-rtuk-reklamkurulu": {
+   "status": "partial",
+   "relevant": false,
+   "note": "RTÜK yasak detay sayfaları okundu (pencere öncesi); yeni Reklam Kurulu kararı bulunamadı"
+  },
+  "rakip-marka-arama": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ülker, ETİ, Şölen, Nestlé, Ferrero, Torku, Mondelez arandı; Mars, Altınmarka, Fiskobirlik, Doğkar, Altınkılıçlar, Lider, Godiva, Sagra aranmadı"
+  },
+  "dijital-trends-tr": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; Nükteler derlemesi kullanıldı"
+  },
+  "dijital-netflix-tr": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; 24-30 Kasım listesi bulunamadı"
+  },
+  "sinema-boxoffice": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Takvim sayfası izin hatası"
+  },
+  "sinema-paribu": {
+   "status": "not_checked",
+   "note": "Denenmedi"
+  },
+  "global-ppcland": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Ana sayfa izin hatası; makaleler arama sonucundan okundu"
+  },
+  "haber-pazarlamasyon": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Eti Bol haberi (11 Kasım) okundu"
+  },
+  "haber-webrazzi": {
+   "status": "search_only",
+   "note": "Yalnız arama sonucu"
+  },
+  "haber-aa": {
+   "status": "inaccessible",
+   "error": "robots",
+   "note": "Enflasyon haberi ROBOTS_UNREACHABLE"
+  },
+  "haber-ekonomim": {
+   "status": "inaccessible",
+   "error": "site_error"
+  },
+  "haber-dunya": {
+   "status": "inaccessible",
+   "error": "site_error"
+  },
+  "haber-cnbce": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Google ek ücret haberi (11 Kasım) okundu"
+  },
+  "haber-perakendeorg": {
+   "status": "not_checked",
+   "note": "Arama sonuç vermedi"
+  },
+  "guru-byron-sharp": {
+   "status": "search_only"
+  },
+  "guru-steven-bellman": {
+   "status": "search_only"
+  },
+  "guru-virginia-beal": {
+   "status": "search_only"
+  },
+  "guru-erica-riebe": {
+   "status": "search_only"
+  },
+  "guru-karen-nelson-field": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "amplified.co/insights PROVENANCE_REQUIRED"
+  }
+ }
+}

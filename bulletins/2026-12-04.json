@@ -1,0 +1,759 @@
+{
+ "date": "2026-12-04",
+ "title": "Finaller yaklaşıyor, Spotify Türkiye listesi açıklandı, AB'den Meta'ya dolandırıcılık reklamı uyarısı",
+ "summary": "Star ve Kanal D'de iki dizi finale giderken ATV'nin cuma akışı belirsiz. Spotify 2026 Türkiye listelerinde rap önde; Kasım enflasyonu yıllık %30,08. Global tarafta AB Meta'ya DSA ön bulgusu gönderdi, WARC Meta reklam fiyatlarında %14 artış raporladı.",
+ "edition": "selection",
+ "window": "3 Aralık 2026 08:10 – 4 Aralık 2026 08:15 TSİ (Claude araştırması 07:45-08:15; 6 alt ajan + 1 sayfa okuma turu)",
+ "status": "published",
+ "review": {
+  "status": "approved",
+  "reviewer": "Claude",
+  "reviewedAt": "2026-12-04T08:40+03:00",
+  "summary": "Resmî kaynakla teyit edilen: Show TV perşembe-pazar akışları ve Menekşe 7 Aralık 16.30 (showtv.com.tr), Kanal D cuma akışı, TV8 cuma akışı, ATV Dehşet Bey duyurusu; ATV akışı gün etiketsiz olduğu için Dehşet Bey çelişkisi açık bırakıldı. Sayfa okuma turunda yeniden açılarak teyit edilen: Kasım enflasyonu (Forbes Türkiye; TÜİK ve AA açılamadı), Meta DSA ön bulgusu (PPC Land; Komisyon bildirisi açılmadı), WARC Meta fiyat verisi (MediaCat), Spotify Türkiye listeleri (Teknoblog), Zeta-Tealium bedeli (Digiday). Açılamayan: Star, TRT 1 (kısmi), TFF, TVF, VolleyStation, Box Office Türkiye, Google Trends, Netflix Tudum, MediaCat/Marketing Türkiye/Campaign Türkiye ana sayfaları, TÜİK. Çıkarılan: Susuz Yaz reyting haberi (reyting kapsam dışı), Kanlı Nigar müzikali (planlama bağı zayıf), Somer Sivrioğlu haberi (magazin, resmî açıklama yok), makeR.İstanbul müşteri haberi (küçük hesap), Amazon DSP Netflix metrikleri ve AB DMA çalışması (pencere dışı), Google ek ücreti tekrarı (yeni bilgi yok)."
+ },
+ "source": {
+  "writer": "Claude"
+ },
+ "articles": [
+  {
+   "id": "sezon-finalleri-baskalarinin-hayati-haysiyet-dehset-bey",
+   "title": "Başkalarının Hayatı ve Haysiyet finale gidiyor; ATV'nin cuma akışında Dehşet Bey görünmüyor",
+   "region": "Türkiye",
+   "category": "TV & Entertainment",
+   "layer": "Medya tüketimi ve izleyici",
+   "market": "Türkiye",
+   "eventDate": "Haysiyet final 10 Aralık (haber kaynaklı); Başkalarının Hayatı final tarihi açıklanmadı; 4 Aralık cuma akışı",
+   "label": "Kulis / haber kaynaklı",
+   "summary": "Star'ın Başkalarının Hayatı'nın 11. bölümle, Kanal D'nin Haysiyet'inin 10 Aralık'ta final yapacağı yazılıyor; ATV'nin duyurduğu Dehşet Bey bugünkü resmî akışta yok.",
+   "body": [
+    "Birsen Altuntaş (2 Aralık, kulis): Başkalarının Hayatı 11. bölümle final yapıyor; tarih yazılmadı, Star teyidi yok.",
+    "Cumartesi düzeniyle 10. bölüm 5 Aralık, 11. bölüm 12 Aralık'a denk geliyor; bu bizim hesabımız, duyuru değil.",
+    "Milli Gazete (30 Kasım): Haysiyet 13. bölümle 10 Aralık perşembe final yapıyor; Kanal D açıklaması görülmedi.",
+    "ATV 1 Aralık'ta 'Dehşet Bey TV'de ilk kez cuma 20.00' dedi; açılan resmî akışta 20.00'de 'Savaşçı Prenses' var.",
+    "ATV akış sayfası günü etiketlemiyor; Dehşet Bey'in bu cuma mı sonraki cuma mı yayınlanacağı teyitsiz.",
+    "Show TV resmî: Menekşe 7 Aralık pazartesiden itibaren hafta içi her gün 16.30'da başlıyor."
+   ],
+   "impact": "Ajans gözüyle: Aralık'ın ikinci haftasında iki prime time kuşağı boşalıyor; yerine gelecek içerik belli değil. Marka gözüyle: final bölümleri yüksek ilgi çeker, ama tarihler resmî değil. İzleyici gözüyle: cumartesi ve perşembe akşamı alışkanlıkları değişiyor.",
+   "action": "10 ve 12 Aralık rezervasyonlarında Kanal D ve Star'dan final ve yerine gelecek program bilgisini yazılı isteyin.",
+   "counterView": "Final tarihleri kulis ve haber sitesi kaynaklı; kanallar yayın planını reyting ve maç programına göre son anda değiştirebilir. Dehşet Bey için akışla duyuru arasındaki fark sayfa düzeninden kaynaklanıyor olabilir.",
+   "sources": [
+    {
+     "name": "Birsen Altuntaş • Başkalarının Hayatı final yapıyor",
+     "url": "https://www.birsenaltuntas.com/dizi/baskalarinin-hayati-final-yapiyor/79973/",
+     "published": "2 Aralık 2026 14:48",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Milli Gazete • Haysiyet son iki bölüm takvimi",
+     "url": "https://www.milligazete.com.tr/haysiyet-hangi-gun-yayinlanacak-ne-zaman-final-yapacak-kanal-dde-son-iki-bolum-icin-yeni-takvim",
+     "published": "30 Kasım 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "ATV • Dehşet Bey TV'de ilk kez cuma 20.00'de",
+     "url": "https://www.atv.com.tr/diger/dehset-bey-tvde-ilk-kez-cuma-2000de-atvde/ozelvideo/izle",
+     "published": "1 Aralık 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "ATV • Yayın akışı",
+     "url": "https://www.atv.com.tr/yayin-akisi",
+     "published": "4 Aralık 2026'da okundu; sayfa gün etiketsiz",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Show TV • Menekşe 7 Aralık pazartesi başlıyor",
+     "url": "https://www.showtv.com.tr/dizi/fragman/menekse-7-aralik-pazartesi-show-tvde-basliyor/136419",
+     "published": "25 Kasım 2026 (güncelleme 1 Aralık)",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ],
+   "image": {
+    "url": "https://www.birsenaltuntas.com/wp-content/uploads/2026/11/baskalarinin-hayati-scaled.jpg",
+    "alt": "Başkalarının Hayatı dizisinden tanıtım görseli",
+    "credit": "Birsen Altuntaş",
+    "sourceUrl": "https://www.birsenaltuntas.com/dizi/baskalarinin-hayati-final-yapiyor/79973/"
+   }
+  },
+  {
+   "id": "spotify-wrapped-2026-turkiye-motive-hileli",
+   "title": "Spotify 2026 Türkiye: yılın sanatçısı Motive, şarkısı manifest ve Ajda Pekkan'ın 'Hileli'",
+   "region": "Türkiye",
+   "category": "Dijital & AI",
+   "layer": "Medya tüketimi ve izleyici",
+   "market": "Türkiye",
+   "eventDate": "2-3 Aralık 2026 (Wrapped Türkiye listeleri)",
+   "label": "Haber kaynaklı",
+   "summary": "Spotify'ın 2026 Türkiye listelerinde rap ağırlığı sürüyor; şirket yerli müzik dinlemesinin %8, Türk sanatçıların yurt dışı dinlenmesinin %11 arttığını söylüyor.",
+   "body": [
+    "En çok dinlenen sanatçılar: Motive, UZI, BLOK3, manifest, Lvbel C5 (Teknoblog ve Diken aktarımı).",
+    "Yılın şarkısı manifest ve Ajda Pekkan'ın 'Hileli'; albümde BLOK3 'KAYIP PERSONA' birinci.",
+    "Podcast listesinde 'Ortamlarda Satılacak Bilgi' birinci sırada.",
+    "Spotify'ın bölge müzik direktörü Mark Abou Jaoude: Türkiye'de yerli müzik dinlemesi 2026'da %8 arttı.",
+    "Aynı açıklamaya göre Türk sanatçıların yurt dışındaki dinlenmesi bir önceki yıla göre %11 arttı."
+   ],
+   "impact": "Ajans gözüyle: genç kitleye ses ve müzik iş birliği planlarken yerli rap isimleri yılın en geniş tabanı. Marka gözüyle: nesiller arası düet tek parçada iki kitleyi buluşturuyor. Veri sıralamadır; kaç kişiye ulaşıldığını göstermez.",
+   "action": "2027 ilk çeyrek müzik ve influencer planlarında Wrapped ilk 10 listesini sanatçı uygunluk taramasının başlangıç listesi olarak kullanın.",
+   "counterView": "Spotify yalnız kendi kullanıcılarını ölçer; YouTube ve radyo dinlemesi ayrı tablo çizebilir. Yüzdeler şirket beyanıdır ve taban sayısı verilmedi.",
+   "sources": [
+    {
+     "name": "Teknoblog • Spotify 2026 özeti: Türkiye'de en çok dinlenenler",
+     "url": "https://www.teknoblog.com/spotify-2026-ozeti-turkiye-en-cok-dinlenenler",
+     "published": "3 Aralık 2026 13:30",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Diken • Spotify 2026 karnesi",
+     "url": "https://www.diken.com.tr/spotify-2026-karnesi-turkiyede-en-cok-dinlenen-sarkilar-ve-sanatcilar/",
+     "published": "2 Aralık 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Spotify Newsroom • Türkçe yazılar",
+     "url": "https://newsroom.spotify.com/tag/turkish",
+     "published": "2 Aralık 2026 (küresel duyurular)",
+     "country": "Global",
+     "language": "İngilizce"
+    }
+   ]
+  },
+  {
+   "id": "kasim-enflasyonu-1-11-yillik-30-08",
+   "title": "Kasım enflasyonu aylık %1,11, yıllık %30,08; gıdada aylık artış %2,24",
+   "region": "Türkiye",
+   "category": "Ölçüm & Araştırma",
+   "layer": "Tüketici ve ekonomi",
+   "market": "Türkiye",
+   "eventDate": "3 Aralık 2026 (TÜİK açıklaması)",
+   "label": "Haber kaynaklı",
+   "summary": "TÜİK'e göre tüketici fiyatları Kasım'da aylık %1,11, yıllık %30,08 arttı; en yüksek aylık artış gıda ve alkolsüz içeceklerde oldu.",
+   "body": [
+    "TÜFE Kasım'da aylık %1,11, yıllık %30,08 arttı (Forbes Türkiye, TÜİK verisi).",
+    "Aylık en yüksek artış %2,24 ile gıda ve alkolsüz içeceklerde görüldü.",
+    "Yİ-ÜFE aylık %1,31, yıllık %28 arttı.",
+    "AA Finans anketinin beklentisi aylık %1,13, yıllık %30,10'du; gerçekleşen beklentiye yakın (önceki sayı, 3 Aralık)."
+   ],
+   "impact": "Marka gözüyle: gıdada aylık artış genel endeksin iki katı; atıştırmalık ve çikolatada fiyat iletişimi Aralık'ta daha görünür olacak. Ajans gözüyle: 2027 medya fiyat pazarlıklarında yıllık %30 bandı referans kalıyor.",
+   "action": "Ocak 2027 medya enflasyon tahminlerini %30 yıllık TÜFE ile güncelleyip yayıncı zam teklifleriyle yan yana koyun.",
+   "counterView": "Medya fiyatları TÜFE ile birebir hareket etmez; TV ve dijital envanterde talep ve kur etkisi ayrı belirleyicidir. TÜİK sayfası doğrudan açılamadı; rakamlar haber aktarımından.",
+   "sources": [
+    {
+     "name": "Forbes Türkiye • Kasım ayı enflasyonu yüzde 1,11",
+     "url": "https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu",
+     "published": "3 Aralık 2026 12:43",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ],
+   "image": {
+    "url": "https://files.forbes.com.tr/host/Image/article/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu-2026-12-03-12-47-35.jpeg",
+    "alt": "Kasım enflasyonu haber görseli",
+    "credit": "Forbes Türkiye",
+    "sourceUrl": "https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu"
+   }
+  },
+  {
+   "id": "sok-150-urunde-gecen-yilin-fiyatlari",
+   "title": "ŞOK, Aralık boyunca 150 ürünü geçen yılın fiyatıyla satıyor",
+   "region": "Türkiye",
+   "category": "Ajans & Marka",
+   "layer": "Marka ve kampanya",
+   "market": "Türkiye",
+   "eventDate": "1-31 Aralık 2026 (kampanya); 2 Aralık 2026 (haber)",
+   "label": "Gecikmeli fakat önemli",
+   "summary": "ŞOK Marketler, 1-31 Aralık arasında 150 ürünü Aralık 2025 fiyatlarıyla satıyor; Şubat'taki 100 ürünlük kampanyanın genişletilmiş hâli.",
+   "body": [
+    "Kampanya 1-31 Aralık 2026 arasında 150 üründe Aralık 2025 fiyatlarını uyguluyor.",
+    "Şubat 2026'daki '100 Temel Üründe Geçen Senenin Fiyatları' kampanyasının genişlemesi.",
+    "Habere göre PwC Türkiye Efsane Cuma 2026 araştırmasında katılımcıların %54'ü ürünün geçmiş fiyatına bakıyor.",
+    "Ürün listesi ve kategoriler haberde yer almıyor; çikolata ve atıştırmalığın dahil olup olmadığı görülmedi."
+   ],
+   "impact": "Marka gözüyle: indirim marketlerinde 'eski fiyat' çıpası raf fiyatı rekabetini sertleştirir; liste dışı markalar pahalı görünebilir. Tüketici gözüyle: enflasyonda geçmiş fiyat karşılaştırması alışveriş kararının parçası olmuş durumda.",
+   "action": "Satış ekiplerinden ŞOK listesine giren atıştırmalık ve çikolata ürünlerini öğrenip Aralık raf içi iletişimini buna göre ayarlayın.",
+   "counterView": "Tek ikincil kaynak; ürün listesi ve indirim derinliği bilinmiyor. Kampanya trafik yaratabilir ama hangi kategoride fiyat baskısı yaratacağı belirsiz.",
+   "sources": [
+    {
+     "name": "Bisektör • ŞOK 150 üründe fiyatı bir yıl geri sarıyor",
+     "url": "https://www.bisektor.com/sok-150-urunde-fiyati-bir-yil-geri-sariyor/",
+     "published": "2 Aralık 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ]
+  },
+  {
+   "id": "sinema-esikleri-avengers-dune-rafadan-kazim",
+   "title": "Sinema: Avengers ve Dune 3 vizyona 2 hafta, Rafadan Tayfa 3 hafta, Kazım: Yarım Kalan 4 hafta",
+   "region": "Türkiye",
+   "category": "Sinema",
+   "layer": "Medya tüketimi ve izleyici",
+   "market": "Türkiye",
+   "eventDate": "18 Aralık, 25 Aralık 2026 ve 1 Ocak 2027 (planlanan vizyon)",
+   "label": "Vizyona 2/3/4 hafta",
+   "summary": "18 Aralık'ta Avengers: Doomsday ve Dune: Bölüm Üç aynı gün vizyona giriyor; yılbaşı haftasında Rafadan Tayfa: Gordion ve Bekle Bizi Brüksel var.",
+   "body": [
+    "2 hafta: Avengers: Doomsday ve Dune: Bölüm Üç, 18 Aralık; tarihler değişmedi (Beyazperde, Politikam, Haber Kenti).",
+    "Avengers dağıtımcısı çelişkili: Beyazperde UIP Türkiye, Politikam bilgiyi Disney Studios Türkiye'nin paylaştığını yazıyor.",
+    "3 hafta: Rafadan Tayfa: Gordion (TME Films, aile animasyonu) ve Bekle Bizi Brüksel (A90 Pictures, komedi), 25 Aralık.",
+    "4 hafta: Kazım Koyuncu biyografisi 'Kazım: Yarım Kalan', 1 Ocak 2027 (Haber Kenti); dağıtımcı bulunamadı.",
+    "Bugün vizyonda: Gülse Birsel senaryolu '2 Aile Arasında'; IMAX gösterimi var, sponsor Yemeksepeti (Politikam)."
+   ],
+   "impact": "Ajans gözüyle: 18 Aralık-1 Ocak arası salon trafiği yılın zirvesine çıkıyor; sinema reklam kuşakları erken doluyor. Marka gözüyle: aile animasyonu ve gişe filmleri genç ve aile kitlesine aynı haftada ulaşıyor.",
+   "action": "18 ve 25 Aralık haftaları için sinema reklamı rezervasyonunu ve film bazlı kopya yerleşimini bu hafta kesinleştirin.",
+   "counterView": "Box Office Türkiye ve dağıtımcı sayfaları açılamadı; tarihler ikincil kaynaklardan. Gişe potansiyeli beklentidir, ön satış verisi görülmedi.",
+   "sources": [
+    {
+     "name": "Beyazperde • Avengers: Doomsday",
+     "url": "https://www.beyazperde.com/filmler/film-269068/",
+     "published": "4 Aralık 2026'da okundu",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Politikam • Avengers: Doomsday Türkiye vizyon tarihi",
+     "url": "https://www.politikam.com/avengers-doomsday-turkiye-vizyon-tarihi-2026-film-ne-zaman-cikacak",
+     "published": "28 Kasım 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Haber Kenti • Dune 3, Avengers ve Aile Arasında aynı dönemde",
+     "url": "https://www.haberkenti.com/sinema-salonlarinda-gise-yarisi-kizisiyor-dune-3-avengers-ve-aile-arasinda-ayni-donemde-vizyona-giriyor",
+     "published": "30 Kasım 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Beyazperde • Rafadan Tayfa: Gordion",
+     "url": "https://www.beyazperde.com/filmler/film-1000029965/",
+     "published": "4 Aralık 2026'da okundu",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Beyazperde • Bekle Bizi Brüksel",
+     "url": "https://www.beyazperde.com/filmler/film-1000048393/",
+     "published": "4 Aralık 2026'da okundu",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "Politikam • 2 Aile Arasında fragmanı",
+     "url": "https://www.politikam.com/2-aile-arasinda-fragmani-yayinlandi-4-aralikta-imax-ve-sinema-salonlarinda-izleyiciyle-bulusacak",
+     "published": "6 Kasım 2026",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    }
+   ],
+   "image": {
+    "url": "https://tr.web.img4.acsta.net/img/6b/fe/6bfe068202fbf9385c70229998c12b7c.jpeg",
+    "alt": "Dune: Bölüm Üç film afişi",
+    "credit": "Beyazperde / TME Films",
+    "sourceUrl": "https://www.beyazperde.com/filmler/film-324508/"
+   }
+  },
+  {
+   "id": "ab-meta-dsa-dolandiricilik-reklamlari-on-bulgu",
+   "title": "AB Komisyonu: Meta, dolandırıcılık reklamlarına karşı DSA yükümlülüklerini ihlal ediyor (ön bulgu)",
+   "region": "Global",
+   "category": "Dijital & AI",
+   "layer": "Düzenleme ve sektör",
+   "market": "AB (Türkiye'ye doğrudan uygulanmaz)",
+   "eventDate": "3 Aralık 2026",
+   "label": "Ön bulgu",
+   "summary": "Avrupa Komisyonu, Facebook ve Instagram'daki dolandırıcılık reklamı riskini yeterince yönetmediği gerekçesiyle Meta'nın Dijital Hizmetler Yasası'nı ihlal ettiğini ön bulguyla bildirdi.",
+   "body": [
+    "Komisyon'a göre Meta, aldatıcı reklam riskini yeterince değerlendirmedi ve etkili önlem almadı.",
+    "Önerilen altı örnek önlemin ilki reklamveren doğrulaması (PPC Land aktarımı, Komisyon bildirisi IP/26/2670).",
+    "Bu bir ön bulgu; ceza ve kesin karar yok, Meta yazılı yanıt verebilir.",
+    "Kesinleşirse ceza üst sınırı küresel yıllık cironun %6'sı; soruşturma 30 Nisan 2024'te açılmıştı."
+   ],
+   "impact": "Ajans gözüyle: reklamveren doğrulaması zorunlu hâle gelirse hesap açma ve kampanya onay süreleri uzayabilir. Marka gözüyle: dolandırıcı reklamlarla aynı akışta görünme riski marka güvenliği gündemine geri dönüyor.",
+   "action": "Meta hesaplarında reklamveren doğrulama ve marka adının izinsiz kullanımını izleme süreçlerinin güncel olduğunu kontrol edin.",
+   "counterView": "Ön bulgu kesin karar değildir; Meta'nın savunmasıyla önlemler yumuşayabilir. AB kararı Türkiye'de doğrudan geçerli değil, ama Meta küresel politika değişikliğine gidebilir.",
+   "sources": [
+    {
+     "name": "PPC Land • Meta faces EU fine of up to 6% over scam ads",
+     "url": "https://ppc.land/meta-faces-eu-fine-of-up-to-6-over-scam-ads-on-facebook-and-instagram/",
+     "published": "3 Aralık 2026 21:55 UTC",
+     "country": "Global",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://ppc.land/content/images/2026/12/meta-eu-dsa-scam-ads-facebook-instagram-6-percent-fine-four-risk-reports-billboard-plaza-inspector.jpg",
+    "alt": "AB ve Meta dolandırıcılık reklamları illüstrasyonu",
+    "credit": "PPC Land",
+    "sourceUrl": "https://ppc.land/meta-faces-eu-fine-of-up-to-6-over-scam-ads-on-facebook-and-instagram/"
+   }
+  },
+  {
+   "id": "warc-price-of-performance-meta-reklam-fiyati-14",
+   "title": "WARC: Meta'da reklam başına fiyat yılda %14 arttı; maliyet artışı performans kampanyalarında",
+   "region": "Global",
+   "category": "Ölçüm & Araştırma",
+   "layer": "Reklam pazarı ve para",
+   "market": "Global (Türkiye verisi yok)",
+   "eventDate": "2026 3. çeyrek verisi; 3 Aralık 2026 (MediaCat aktarımı)",
+   "label": "Araştırma",
+   "summary": "WARC'ın 'Global Ad Trends: The Price of Performance' raporuna göre Meta'da ortalama reklam fiyatı 2026'nın üçüncü çeyreğinde yıllık %14 arttı.",
+   "body": [
+    "Meta'da ortalama reklam başına fiyat 2026 3. çeyrekte yıllık %14 arttı.",
+    "Bölgesel artış: ABD ve Kanada %23, Avrupa %10, Asya-Pasifik %1 (yıllık).",
+    "Maliyet artışı daha çok performans kampanyalarında; farkındalık maliyetleri çoğunlukla yatay.",
+    "Bazı reklamverenler Kasım-Aralık zirvesinden kaçınmak için kampanyaları Noel sonrasına kaydırıyor.",
+    "Rapora göre TikTok'ta dönüşüm odaklı CPM'ler Meta'dan belirgin biçimde düşük; sayı verilmedi."
+   ],
+   "impact": "Ajans gözüyle: sosyal medyada performans bütçesi aynı sonuç için daha pahalıya geliyor; farkındalık alımı görece ucuz kaldı. Marka gözüyle: yıl sonu zirvesinden sonra açılan pencere fiyat avantajı sağlayabilir.",
+   "action": "Ocak kampanya planlarında Meta performans ve farkındalık CPM'lerini ayrı izleyin, TikTok dönüşüm CPM'iyle aynı tabloda karşılaştırın.",
+   "counterView": "Veri küreseldir; Türkiye'de Meta fiyatları kur ve yerel talep nedeniyle farklı seyredebilir. Reklam başına fiyat Meta'nın kendi metriğidir, CPM ile aynı şey değildir.",
+   "sources": [
+    {
+     "name": "MediaCat • Dijital reklamda maliyet dengesi değişiyor",
+     "url": "https://mediacat.com/dijital-reklamda-maliyet-dengesi-degisiyor/",
+     "published": "3 Aralık 2026 15:21",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "exchange4media • Meta's ad prices rise 14% globally in Q3",
+     "url": "https://www.exchange4media.com/digital-news/metas-ad-prices-rise-14-globally-in-q3-just-1-in-apac-the-india-equation-159408.html",
+     "published": "Arama sonucunda görüldü; okunmadı",
+     "country": "Hindistan",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://cdn.mediacat.com/uploads/2026/12/PROJE.jpg",
+    "alt": "Dijital reklam maliyetleri haber görseli",
+    "credit": "MediaCat",
+    "sourceUrl": "https://mediacat.com/dijital-reklamda-maliyet-dengesi-degisiyor/"
+   }
+  },
+  {
+   "id": "zeta-global-tealium-725-milyon",
+   "title": "Zeta Global, veri platformu Tealium'u 725 milyon dolara kadar bedelle satın alıyor",
+   "region": "Global",
+   "category": "Dijital & AI",
+   "layer": "Reklam pazarı ve para",
+   "market": "ABD (küresel martech)",
+   "eventDate": "2 Aralık 2026 (duyuru); kapanış yıl sonu bekleniyor",
+   "label": "Şirket açıklaması",
+   "summary": "Pazarlama teknolojisi şirketi Zeta Global, müşteri verisi platformu Tealium'u 525 milyon dolar başlangıç bedeli ve 200 milyon dolara kadar performans bağlı hisseyle alıyor.",
+   "body": [
+    "Başlangıç satış bedeli 525 milyon dolar; SEC dosyasına dayanıyor (Digiday).",
+    "Tealium sahipleri performans hedeflerine bağlı olarak 200 milyon dolara kadar ek Zeta hissesi alabilir.",
+    "Toplam potansiyel bedel 725 milyon dolar; Zeta işlemi yıl sonuna kadar kapatmayı bekliyor.",
+    "Digiday işlemi yapay zekâ ajanlarının da gezindiği 'iki hatlı internet' döneminde veri altyapısı yarışı olarak okuyor."
+   ],
+   "impact": "Ajans gözüyle: müşteri verisi platformları reklam teknolojisi şirketlerinin içine çekiliyor; veri ve medya alımı aynı sağlayıcıda toplanıyor. Marka gözüyle: CDP seçimi artık medya ortağı seçimini de etkiliyor.",
+   "action": "Tealium kullanan markalarda sözleşme ve veri taşınabilirliği maddelerini kapanış öncesi gözden geçirin.",
+   "counterView": "Satın alma henüz kapanmadı; ek bedel hedeflere bağlı ve gerçekleşmeyebilir. Türkiye'de Tealium kullanımının yaygınlığı bilinmiyor; etki dolaylı.",
+   "sources": [
+    {
+     "name": "Digiday • What Zeta's record Tealium deal says about its M&A strategy",
+     "url": "https://digiday.com/marketing/what-zetas-record-tealium-deal-says-about-its-ma-strategy-and-martech-in-the-era-of-a-two-track-internet/",
+     "published": "3 Aralık 2026 14:30 UTC",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ]
+  },
+  {
+   "id": "yaratici-mecra-iucn-trojan-fax",
+   "title": "Yaratıcı Mecra: IUCN 'The Trojan Fax' – belediye başkanlarına faksla ulaşmak",
+   "region": "Global",
+   "category": "Yaratıcı Mecra",
+   "layer": "Marka ve kampanya",
+   "market": "Fransa",
+   "eventDate": "Fransa belediye seçimleri sonrası, 2026; Cannes Lions 2026 ödülleri",
+   "label": "Vaka",
+   "summary": "IUCN Fransa Komitesi ve Fujifilm, yeni seçilen belediye başkanlarına e-posta yerine klavye karakterleriyle çizilmiş posterleri faksla gönderdi; mecra fikrin kendisi oldu.",
+   "body": [
+    "Marka: IUCN Fransa Komitesi, ortak Fujifilm Print; ajans BETC Paris; ülke Fransa.",
+    "Fikir: spam filtrelerine takılan e-posta yerine belediyelerdeki çalışan faks makinelerine ASCII sanatı doğa posterleri gönderildi.",
+    "Fakslardaki QR kod, doğa alanlarını IUCN Yeşil Listesi'ne aday göstermek için sayfaya yönlendiriyordu.",
+    "Uygulama fizikseldi: çıktılar belediye binalarındaki faks cihazlarında basıldı, CGI değil.",
+    "Cannes Lions 2026'da Print & Publishing Altın ve Creative B2B Gümüş aldı (The Drum, CB News).",
+    "Ajans derlemesine göre 6.443 faks gönderildi, 765'i başkanların masasına ulaştı; bağımsız doğrulanmadı."
+   ],
+   "impact": "Ajans gözüyle: hedef kitle çok dar ve dijitalde ulaşılmazken eski bir mecra masaya kadar giden tek yol olabiliyor. Marka gözüyle: B2B ve kamu iletişiminde 'kanalın kendisi' mesajı taşıyabiliyor.",
+   "action": "Distribütör ve bayi iletişiminde e-posta dışı fiziksel bir kanalın (baskı, kargo, nokta materyali) test edilip edilemeyeceğini değerlendirin.",
+   "counterView": "Sonuç sayıları ajans beyanı ve ikincil derlemeden; '%26 dönüşüm'ün paydası belirsiz. Faks yalnız kurumların hâlâ kullandığı pazarlarda çalışır; ölçeklenmesi zor.",
+   "learning": "Mecra fikri: mesajın değil, ulaştırma kanalının seçiminin yaratıcı fikri taşıması. Tartışma: Bu fikir hangi markanın bayi veya distribütör iletişimine uyarlanabilir?",
+   "sources": [
+    {
+     "name": "CB News • The Trojan Fax",
+     "url": "https://www.cbnews.fr/hit-parade/the-trojan-fax-101468",
+     "published": "2026",
+     "country": "Fransa",
+     "language": "Fransızca"
+    },
+    {
+     "name": "The Drum • Cannes Lions 2026 awards",
+     "url": "https://www.thedrum.com/profile/proseonpixels/article/cannes-lions-2026-the-awards-celebrating-our-craft",
+     "published": "Haziran 2026",
+     "country": "BK",
+     "language": "İngilizce"
+    },
+    {
+     "name": "Selfstorming • The Trojan Fax",
+     "url": "https://www.selfstorming.com/tools/libraries/campaigns/the-trojan-fax",
+     "published": "Tarihsiz derleme",
+     "country": "Global",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://www.cbnews.fr/sites/cbnews.fr/files/styles/panoramic_w1200/public/2026-06/Visuel%20Cle%CC%81.png?itok=WHnFj6In",
+    "alt": "The Trojan Fax kampanya ana görseli",
+    "credit": "CB News / BETC Paris",
+    "sourceUrl": "https://www.cbnews.fr/hit-parade/the-trojan-fax-101468"
+   }
+  }
+ ],
+ "signals": [
+  {
+   "layer": "Medya tüketimi ve izleyici",
+   "region": "Türkiye",
+   "text": "Kulis: Engin Altan Düzyatan, Primo Film'in 'Aziz İstanbul' dizisiyle TRT 1'e dönüyor; TRT ve yapımcı açıklaması yok.",
+   "source": "Birsen Altuntaş",
+   "url": "https://www.birsenaltuntas.com/dizi/engin-altan-duzyatan-aziz-istanbul-dizisiyle-ekrana-donecek/79981/",
+   "published": "2026-12-03"
+  },
+  {
+   "layer": "Platform ve ürün",
+   "region": "Global",
+   "text": "OpenAI, yeni her zaman açık asistanı 'dots'ta reklam yerleşimini dışlamadı; şimdilik organik deneyime odaklandığını söyledi.",
+   "source": "Digiday",
+   "url": "https://digiday.com/marketing/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/",
+   "published": "2026-12-02"
+  },
+  {
+   "layer": "Düzenleme ve sektör",
+   "region": "Global",
+   "text": "UK CMA'nın Google'a getirdiği yayıncı yükümlülükleri 3 Aralık'ta yürürlüğe girdi; Google AI Overviews tıklamalarını 'googsrc=ai-uk' ile işaretliyor.",
+   "source": "PPC Land",
+   "url": "https://ppc.land/google-tags-uk-clicks-from-its-ai-answers-two-days-before-a-cma-deadline/",
+   "published": "2026-12-01"
+  },
+  {
+   "layer": "Medya tüketimi ve izleyici",
+   "region": "Global",
+   "text": "YouTube 2026 yıl özeti: The Backrooms videoları 15 milyardan, GTA VI adı geçen videolar 3,5 milyardan fazla izlendi.",
+   "source": "YouTube Blog",
+   "url": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/",
+   "published": "2026-12-01"
+  }
+ ],
+ "attitudeRadar": {
+  "note": "Günün haberlerinden okunan sinyaller; tek kaynaklı olanlar İşaret'tir, ölçüm değildir.",
+  "items": [
+   {
+    "tag": "sezon sonu boşlukları",
+    "text": "Başkalarının Hayatı ve Haysiyet için final haberleri geldi, ATV cuma kuşağı belirsiz; Aralık ortasında prime time'da yeni içerik ihtiyacı doğuyor.",
+    "basis": "İşaret",
+    "recurrence": "Tekrar ediyor",
+    "refs": [
+     "sezon-finalleri-baskalarinin-hayati-haysiyet-dehset-bey"
+    ]
+   },
+   {
+    "tag": "performans maliyeti",
+    "text": "WARC'a göre Meta'da reklam başına fiyat yıllık %14 arttı, artış performans kampanyalarında yoğun; farkındalık maliyetleri yatay.",
+    "basis": "Veri",
+    "recurrence": "Yeni",
+    "refs": [
+     "warc-price-of-performance-meta-reklam-fiyati-14"
+    ]
+   },
+   {
+    "tag": "fiyat çıpası",
+    "text": "Yıllık enflasyon %30, gıdada aylık %2,24; ŞOK 'geçen yılın fiyatı' kampanyasını 150 ürüne genişletti. Geçmiş fiyat karşılaştırması iletişimin merkezine geliyor.",
+    "basis": "İşaret",
+    "recurrence": "Yeni",
+    "refs": [
+     "kasim-enflasyonu-1-11-yillik-30-08",
+     "sok-150-urunde-gecen-yilin-fiyatlari"
+    ]
+   },
+   {
+    "tag": "platform güveni",
+    "text": "AB, Meta'dan dolandırıcı reklamlara karşı reklamveren doğrulaması gibi önlemler istiyor; marka güvenliği yeniden düzenleme gündeminde.",
+    "basis": "İşaret",
+    "recurrence": "Yeni",
+    "refs": [
+     "ab-meta-dsa-dolandiricilik-reklamlari-on-bulgu"
+    ]
+   }
+  ]
+ },
+ "social": {
+  "window": "1-4 Aralık 2026 (yıl sonu listeleri ve 3 Aralık günlük trendler)",
+  "note": "Spotify ve YouTube listeleri platform sıralamasıdır; erişim veya reklam etkisi ölçümü değildir. Google Trends doğrudan açılamadı; günlük trendler ikincil derlemeden. Netflix Türkiye haftalık listesi alınamadı.",
+  "items": [
+   {
+    "platform": "Spotify",
+    "type": "Yıl sonu listesi",
+    "rank": 1,
+    "title": "Spotify 2026 Türkiye: en çok dinlenen sanatçı Motive",
+    "market": "Türkiye",
+    "metric": "Spotify (Mark Abou Jaoude): yerli müzik dinlemesi %8, Türk sanatçıların yurt dışı dinlenmesi %11 arttı",
+    "whyItMatters": "Genç kitleye müzik ve ses iş birliği planlarında yerli rap isimleri en geniş tabanı gösteriyor.",
+    "url": "https://www.teknoblog.com/spotify-2026-ozeti-turkiye-en-cok-dinlenenler",
+    "source": "Teknoblog (Spotify'a atıfla)",
+    "published": "3 Aralık 2026"
+   },
+   {
+    "platform": "Spotify",
+    "type": "Yıl sonu listesi",
+    "rank": 1,
+    "title": "Türkiye'de yılın şarkısı: manifest ve Ajda Pekkan 'Hileli'",
+    "market": "Türkiye",
+    "whyItMatters": "Nesiller arası düet, tek içerikte iki yaş grubuna ulaşan müzik ortaklıklarına örnek.",
+    "url": "https://www.diken.com.tr/spotify-2026-karnesi-turkiyede-en-cok-dinlenen-sarkilar-ve-sanatcilar/",
+    "source": "Diken",
+    "published": "2 Aralık 2026"
+   },
+   {
+    "platform": "YouTube",
+    "type": "Yıl sonu listesi",
+    "title": "YouTube 2026 yıl özeti: oyun ve creator-spor içerikleri öne çıktı",
+    "market": "Global, Türkiye'de henüz yok",
+    "metric": "YouTube: The Backrooms videoları 15 milyardan fazla izlenme",
+    "whyItMatters": "Küresel içerik trendleri oyun ve creator ortaklıklarına kayıyor; Türkiye listesi henüz görülmedi.",
+    "url": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/",
+    "source": "YouTube Blog",
+    "published": "1 Aralık 2026"
+   },
+   {
+    "platform": "Google",
+    "type": "Arama trendi",
+    "title": "3 Aralık Türkiye trendleri: Susuz Yaz, Barcelona–Atletico Madrid, akaryakıt ve döviz fiyatları",
+    "market": "Türkiye",
+    "whyItMatters": "Dizi ve maç aramaları TV içeriğinin arama niyetine dönüştüğünü gösteriyor; arama kampanyası zamanlaması için bağlam.",
+    "url": "https://nukteler.com/3-aralik-gundem",
+    "source": "Nükteler (Google Trends derlemesi, ikincil)",
+    "published": "3 Aralık 2026"
+   }
+  ]
+ },
+ "gurus": {
+  "window": "20 Kasım – 4 Aralık 2026 (cuma konu odaklı tarama)",
+  "note": "Beş araştırmacı için pencere içi yeni yayın doğrulanamadı (kaynak sayfaları açılamadı; kontrol tamamlanamadı). Aşağıdaki öğe konu odaklı taramadan, kurum çalışmasıdır.",
+  "items": [
+   {
+    "person": "System1 ve Ebiquity (kurum)",
+    "title": "The Four New Habits of Highly Effective Advertising",
+    "evidence": "Kurum raporu",
+    "summary": "20 İngiliz markanın 320 kampanyasında aynı bütçe ve planla en zayıftan en güçlü kreatife geçiş etkililiği yaklaşık %29 artırıyor.",
+    "whyItMatters": "Bütçe artırmadan önce kreatif kalitesinin getirisi ölçülebilir büyüklükte; duygusal tepki açıklanan farkın en büyük parçası.",
+    "counterView": "Hakemli değil; iki şirket de kreatif test ve etkililik danışmanlığı satıyor. Yalnız İngiltere verisi, nedensellik kanıtlanmadı.",
+    "url": "https://ppc.land/best-ads-beat-the-weakest-by-29-on-the-same-spend-system1-and-ebiquity-find/",
+    "source": "PPC Land (System1 ve Ebiquity basın bülteni)",
+    "published": "30 Kasım 2026"
+   }
+  ]
+ },
+ "weekly": {
+  "window": "30 Kasım – 4 Aralık 2026",
+  "items": [
+   {
+    "title": "Süper Lig yayın hakları beIN'de: sezonluk 342 milyon dolar",
+    "text": "TFF ihalesini beIN 2027-28'den itibaren 5 sezon için kazandı; toplam 1,71 milyar dolar. Lig yayınlarında reklam ve sponsorluk fiyatlarının yukarı yönlü pazarlığı beklenebilir.",
+    "ref": "2026-12-02#tff-ihale-342-milyon-sezonluk"
+   },
+   {
+    "title": "Dentsu: küresel reklam harcaması 2027'de %6,3 büyüyecek",
+    "text": "Toplam 1,16 trilyon dolar, dijital pay %71,4. Lineer TV durgun, CTV ve dijital OOH büyüyor; Türkiye rakamı görülmedi.",
+    "ref": "2026-12-03#dentsu-2027-reklam-harcamasi-6-3"
+   },
+   {
+    "title": "Octopus ekranları Google Ad Manager'a açılıyor",
+    "text": "20 binden fazla asansör ve kafe ekranı programatik alıma geliyor; DOOH dijital bütçeyle aynı ekrandan planlanabilir hâle geliyor.",
+    "ref": "2026-12-03#octopus-google-ad-manager-dooh-programatik"
+   }
+  ],
+  "open": [
+   "TFF-beIN sözleşme imzası ve bedelin KDV dahil olup olmadığı.",
+   "Google Türkiye ek ücretinin 2027 oranı: %2,25 mi %2,5 mi.",
+   "Octopus envanterinin canlıya geçiş tarihi (bir ikincil kaynak 1 Aralık diyor, resmî teyit yok).",
+   "Başkalarının Hayatı ve Haysiyet finalleri, Hamal ve Dehşet Bey'in ATV yayın tarihleri."
+  ]
+ },
+ "matchesWindow": "4-13 Aralık 2026",
+ "matches": [
+  {
+   "date": "2026-12-04",
+   "time": "20:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 14. hafta",
+   "home": "Galatasaray",
+   "away": "Çaykur Rizespor",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.sporekrani.com/home/league/trendyol-super-lig",
+   "note": "Saat 3 Aralık panelinden (sporekrani, Haberci TV); TFF programı okunamadı. Kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:00",
+   "sport": "Basketbol",
+   "competition": "THY EuroLeague, 15. hafta",
+   "home": "Beşiktaş Fuzul",
+   "away": "Panathinaikos",
+   "broadcaster": "S Sport Plus / S Sport",
+   "source": "https://www.ssportplus.com/yayin-akisi/",
+   "note": "3 Aralık'ta S Sport Plus akışında görüldü; bugün yeniden açılmadı."
+  },
+  {
+   "date": "2026-12-05",
+   "time": "19:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 14. hafta",
+   "home": "İstanbul Başakşehir",
+   "away": "Fenerbahçe",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.sporekrani.com/home/match/497159/2026/12/05/istanbul-basaksehir-fenerbahce-trendyol-super-lig-hangi-kanalda",
+   "note": "Kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 14. hafta",
+   "home": "Beşiktaş",
+   "away": "Samsunspor",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.sporekrani.com/home/league/trendyol-super-lig",
+   "note": "Kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-06",
+   "time": "19:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 14. hafta",
+   "home": "Trabzonspor",
+   "away": "Arca Çorum FK",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.sporekrani.com/home/match/497163/2026/12/06/trabzonspor-corum-fk-trendyol-super-lig-hangi-kanalda",
+   "note": "Kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-08",
+   "time": "23:00",
+   "sport": "Futbol",
+   "competition": "UEFA Şampiyonlar Ligi, lig aşaması 6. hafta",
+   "home": "AEK",
+   "away": "Galatasaray",
+   "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+   "source": "https://www.aspor.com.tr/galatasaray/2026/12/01/aek-galatasaray-maci-ne-zaman-aek-galatasaray-tarihi-ve-saati",
+   "note": "A Spor TRT 1 diyor; saat Sportschau (21.00 CET) ile uyumlu. Kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-09",
+   "time": "23:00",
+   "sport": "Futbol",
+   "competition": "UEFA Şampiyonlar Ligi, lig aşaması 6. hafta",
+   "home": "LASK",
+   "away": "Fenerbahçe",
+   "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+   "source": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/ma12518010/lask_fenerbahce/spiel-spiele-und-ergebnisse",
+   "note": "Saat Sportschau 21.00 CET'ten çevrildi; Türkçe kaynakla teyit yok. Kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:00",
+   "sport": "Basketbol",
+   "competition": "EuroCup, C Grubu 9. hafta",
+   "home": "Tofaş",
+   "away": "JL Bourg",
+   "broadcaster": null,
+   "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/uleb-euro-cup/ma12322216/tofas-sk_jl-bourg/blitztabelle",
+   "note": "Saat Sportschau 18.00 CET'ten; yayıncı bulunamadı."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:45",
+   "sport": "Futbol",
+   "competition": "UEFA Konferans Ligi, lig aşaması 5. hafta",
+   "home": "Trabzonspor",
+   "away": "Jablonec",
+   "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+   "source": "https://www.milligazete.com.tr/trabzonsporun-konferans-liginde-kalan-maclari-ts-avrupa-fiksturu-ve-tur-atlama-ihtimalleri-2026-2027",
+   "note": "Milli Gazete 'TRT kanalları ve tabii' diyor; kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:45",
+   "sport": "Basketbol",
+   "competition": "THY EuroLeague, 16. hafta",
+   "home": "Fenerbahçe",
+   "away": "Anadolu Efes",
+   "broadcaster": "S Sport / S Sport Plus",
+   "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386021/fenerbahce_anadolu-efes/blitztabelle",
+   "note": "Saat Sportschau'dan (CET kabulüyle); kanal ayrımı maç bazında teyitsiz.",
+   "tags": [
+    "Derbi"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "time": "23:00",
+   "sport": "Futbol",
+   "competition": "UEFA Avrupa Ligi, lig aşaması 6. hafta",
+   "home": "Bayer Leverkusen",
+   "away": "Beşiktaş",
+   "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+   "source": "https://www.yeniasir.com.tr/spor/2026/11/28/besiktas-leverkusen-maci-ne-zaman-besiktas-leverkusen-maci-sifresiz-mi",
+   "note": "Yeni Asır TRT 1 şifresiz diyor (tek kaynak); kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-13",
+   "time": "19:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 15. hafta",
+   "home": "Fenerbahçe",
+   "away": "Trabzonspor",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.aa.com.tr/tr/spor/trendyol-super-ligde-7-16-haftalarin-programi-aciklandi/4057906",
+   "note": "Tarih AA (15 Eylül program duyurusu) ve Maçkolik; saat sonradan değişmiş olabilir. Kanal ayrımı maç bazında teyitsiz.",
+   "tags": [
+    "Derbi"
+   ]
+  }
+ ],
+ "highlights": [
+  "Başkalarının Hayatı ve Haysiyet için final haberleri; ATV'nin cuma 20.00 akışında Dehşet Bey görünmüyor.",
+  "Spotify 2026 Türkiye: Motive yılın sanatçısı, 'Hileli' yılın şarkısı; yerli dinleme %8 arttı (Spotify).",
+  "AB Komisyonu Meta'ya dolandırıcılık reklamları için DSA ön bulgusu gönderdi; ceza üst sınırı ciro %6."
+ ],
+ "watchlist": [
+  "Başkalarının Hayatı final tarihi (Star teyidi) ve Haysiyet 10 Aralık finali için Kanal D akışı.",
+  "Dehşet Bey'in ATV yayın tarihi; Hamal'ın 15 Aralık başlangıcı.",
+  "Meta'nın AB ön bulgusuna yanıtı ve reklamveren doğrulamasına ilişkin politika değişikliği.",
+  "WPP Media ve Magna yıl sonu reklam harcaması tahminleri (henüz çıkmadı).",
+  "Google Year in Search 2026 Türkiye ve Netflix Türkiye haftalık listesi.",
+  "Sultanlar Ligi'nde ertelenen VakıfBank–Fenerbahçe Medicana maçının yeni tarihi."
+ ],
+ "limitations": [
+  "Seçki: Resmî kaynakların çoğu doğrudan açılamadı (PROVENANCE_REQUIRED); bilgiler arama sonucundan açılan sayfalardan. TFF, TVF, VolleyStation, S Sport Plus, beIN, TRT Spor, Star TV, Box Office Türkiye, Google Trends, Netflix Tudum ve TÜİK okunamadı.",
+  "Spor: 4-6 Aralık Süper Lig ve EuroLeague satırları 3 Aralık panelinden taşındı, bugün yeniden teyit edilmedi. Yayıncılar hak sahibi tablosundan; alt kanal maç bazında teyitsiz. Sultanlar Ligi'nde dönem içinde derbi yok (VakıfBank–Fenerbahçe Medicana ertelendi, Voleybol Aktüel); CEV Şampiyonlar Ligi Aralık programı bulunamadı. A Millî Takım ve Türkiye Kupası kontrol edilmedi.",
+  "Rakip: marka adlarıyla arama Ülker, ETİ, Şölen, Nestlé, Ferrero, Torku, Mondelez/Milka için yapıldı, pencere içi gelişme görülmedi; Mars, Altınmarka, Fiskobirlik, Doğkar, Altınkılıçlar, Lider, Godiva ve Sagra/Tamek için arama yapılmadı, kontrol tamamlanamadı.",
+  "Türkiye sektör: MediaCat, Marketing Türkiye ve Campaign Türkiye ana sayfaları açılamadı; yalnız tekil makaleler okundu, 3-4 Aralık akışı için kontrol tamamlanamadı. Ajans-müşteri ve kampanya haberlerinde pencere içi güçlü gelişme bulunamadı.",
+  "TV: ATV akış sayfası günü etiketlemiyor, NOW ve TRT 1 akışları kısmi okundu; Star akışı açılamadı. Cumartesi-pazar akışları Show TV dışında okunamadı.",
+  "Sinema: Box Office Türkiye ve dağıtımcı sayfaları açılamadı; vizyon tarihleri ikincil kaynaklardan. 2 Aile Arasında dağıtımcısı (BKM Film / CJ ENM) bu hafta da netleşmedi; salon kampanyası taramasında yeni ulusal kampanya bulunamadı (Paribu Cineverse sayfası açılmadı, kontrol tamamlanamadı).",
+  "Media Guru: beş araştırmacının kaynak sayfaları açılamadı; yalnız arama yapıldı, kontrol tamamlanamadı.",
+  "Radar uyarıları: yayın yasağı ve mücbir durum araması yapıldı, pencere içi resmî kayıt görülmedi; RTÜK listesinin tamamı taranamadı.",
+  "Görsel: 9 ana haberin 3'ünde (Spotify, ŞOK, Zeta) uygun görsel eklenemedi."
+ ],
+ "corrections": [
+  "3 Aralık spor panelinde Sultanlar Ligi 12. haftası için VakıfBank, Fenerbahçe ve Eczacıbaşı'nın maç almadığı yazılmıştı; Voleybol Aktüel (3 Aralık) VakıfBank–Fenerbahçe Medicana ve Afyon–Eczacıbaşı maçlarının FIVB Dünya Kulüpler Şampiyonası nedeniyle ertelendiğini yazıyor."
+ ]
+}

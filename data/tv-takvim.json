@@ -1,7 +1,7 @@
 {
  "title": "Haftalık Dizi Takvimi",
- "updated": "2026-12-03",
- "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (son deneme 1 Aralık 2026; 7 kanalın resmî akışı açılamadı, checked tarihleri ilerletilmedi; yalnız teyitsiz notlar eklendi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
+ "updated": "2026-12-04",
+ "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (son kontrol 4 Aralık 2026; Show, Kanal D cuma, TV8 cuma ve ATV akışı açıldı, Star açılamadı; açılmayan kayıtların checked tarihi ilerletilmedi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
  "channels": [
   "ATV",
   "KANAL D",
@@ -101,8 +101,8 @@
    "title": "Beyaz'la Joker",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-03",
-   "source": "https://www.kanald.com.tr/yayin-akisi"
+   "checked": "2026-12-04",
+   "source": "https://www.kanald.com.tr/yayin-akisi/cuma"
   },
   {
    "channel": "KANAL D",
@@ -174,8 +174,8 @@
    "title": "Muhtemel Aşk",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-03",
-   "source": "https://www.showtv.com.tr/yayin-akisi"
+   "checked": "2026-12-04",
+   "source": "https://www.showtv.com.tr/yayin-akisi/persembe"
   },
   {
    "channel": "SHOW TV",
@@ -183,8 +183,8 @@
    "title": "Kızılcık Şerbeti",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-03",
-   "source": "https://www.showtv.com.tr/yayin-akisi"
+   "checked": "2026-12-04",
+   "source": "https://www.showtv.com.tr/yayin-akisi/cuma"
   },
   {
    "channel": "SHOW TV",
@@ -192,8 +192,8 @@
    "title": "Güldür Güldür Show",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-03",
-   "source": "https://www.showtv.com.tr/yayin-akisi"
+   "checked": "2026-12-04",
+   "source": "https://www.showtv.com.tr/yayin-akisi/cumartesi"
   },
   {
    "channel": "SHOW TV",
@@ -270,7 +270,8 @@
    "checked": "2026-11-25",
    "source": "https://www.trt1.com.tr/yayin-akisi",
    "time": "20.00",
-   "air": "tkr"
+   "air": "tkr",
+   "note": "Derlemelere göre 1 Aralık salı 93. bölüm yeni yayınlandı (Politikam); resmî akışta teyitsiz"
   },
   {
    "channel": "TRT 1",
@@ -341,8 +342,8 @@
    "title": "MasterChef Türkiye",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-11-04",
-   "source": "https://www.tv8.com.tr/yayin-akisi/06-11-2026"
+   "checked": "2026-12-04",
+   "source": "https://www.tv8.com.tr/yayin-akisi"
   },
   {
    "channel": "TV8",
@@ -368,9 +369,9 @@
    "title": "Dehşet Bey",
    "status": "kanal-teyitli",
    "time": "20.00",
-   "checked": "2026-12-03",
-   "source": "https://www.atv.com.tr/diger/dehset-bey-tvde-ilk-kez-cuma-2000de-atvde/ozelvideo/izle",
-   "note": "ATV duyurusu (1 Aralık): 'TV'de ilk kez Cuma 20.00'; 4 Aralık resmî akışta teyitsiz (televizyon.com.tr cuma akışı)"
+   "checked": "2026-12-04",
+   "source": "https://www.atv.com.tr/yayin-akisi",
+   "note": "ATV duyurusu (1 Aralık): 'TV'de ilk kez Cuma 20.00'; 4 Aralık'ta açılan resmî akışta (gün etiketsiz) 20.00'de 'Savaşçı Prenses' görüldü; Dehşet Bey film olabilir, teyitsiz"
   }
  ]
 }
