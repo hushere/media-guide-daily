@@ -6,7 +6,7 @@
  "window": "4 Aralık 2026 08:15 – 7 Aralık 2026 08:10 TSİ (Claude araştırması 07:45-08:10; 5 alt ajan + 3 sayfa okuma turu)",
  "status": "published",
  "review": {
-  "status": "approved",
+  "status": "approved_with_changes",
   "reviewer": "Claude",
   "reviewedAt": "2026-12-07T08:20+03:00",
   "summary": "Resmî kaynakla teyit edilen: WPP Media yıl sonu tahmini (wppmedia.com), TV8 7 Aralık akışı, Kanal D haftalık ve 11 Aralık cuma akışı (önbellek kopyası), NOW haftalık akışı (6 Aralık önbelleği), TFF 15. hafta eşleşmeleri (tarih/saat yok). İkincil kaynakla ve ikinci okuma turunda açılan: Meta konum ücreti (N24, Trakya Gazetesi), Effie Avrupa (MediaCat), Menekşe (Karar, Gazete Birlik), sponsorluklar (Fotomaç, Ajansspor), YouTube ve Google haberleri (PPC Land), maç saatleri (Milli Gazete, Sportschau, Evrensel). Açılamayan: Star TV akışı, Birsen Altuntaş, TVF/VolleyStation/TBF/S Sport/beIN/TRT Spor (denenmedi veya izin hatası), Marketing Türkiye, Google Trends TR, Netflix Tudum, EACA kitapçığı, Meta yardım sayfası. Çıkarılan: Cola Turka-Beşiktaş ve Ata Demirer reklam filmi (MediaCat sayfaları açılmadı), Kasımpaşa-Göztepe (düşük etki), RTÜK ATV cezası (tarih doğrulanamadı), Dentsu ayrı kart (3 Aralık'ta kullanıldı)."
@@ -270,7 +270,7 @@
    "layer": "Platform ve ürün",
    "market": "Global",
    "eventDate": "Google Ads Yardım güncellemesi (tarihsiz); haber 6 Aralık 2026",
-   "summary": "YouTube'un ana sayfa reklamı Masthead, TV ekranlarında ana videonun yanına ek ücretsiz 2-5 videoluk 'Custom Content Shelf' eklemeye izin veriyor.",
+   "summary": "YouTube'un ana sayfa reklamı Masthead, TV ekranlarında ana videonun yanına ek ücretsiz 2-5 videoluk 'Content Shelf' eklemeye izin veriyor.",
    "body": [
     "Rafta ana reklamla birlikte toplam 3-6 video; ek ücret yok, CPM ve CPH satışta geçerli (PPC Land).",
     "Yalnız TV ekranlarında, Immersive düzende; CPM'de yalnız ana video faturalanıyor.",
@@ -307,7 +307,7 @@
    "summary": "Google, ticari niyetli sorgularda exact ve phrase match anahtar kelimelerin de AI Overviews ve AI Mode içindeki reklamlara uygun olduğunu doğruladı.",
    "body": [
     "Uygunluk ticari niyetli sorgularla sınırlı; uzun keşif sorguları hariç (PPC Land, Google yardım sayfası aktarımı).",
-    "Önceden broad match, AI Max, Shopping ve PMax uygundu; raporlama AI yerleşimlerini ayrı göstermiyor.",
+    "Önceden broad match, AI Max, PMax ve Dinamik Arama Reklamları uygundu; raporlama AI yerleşimlerini ayrı göstermiyor.",
     "AI Mode reklamları 28 Ekim'de 10 ülkeye genişledi; yardım sayfası 12 İngilizce pazar listeliyor, Türkiye yok.",
     "Reach Planner 2027 başında 'YouTube' adını alacak; tahmin süresi en fazla 92 gün."
    ],
@@ -688,6 +688,8 @@
  "corrections": [
   "3 Aralık TV kartı Başkalarının Hayatı için 'Birsen: 10. bölümde veda' dedi; sonraki haberler (Haber Kenti 2 Aralık, Akşam Haberleri) 11. bölümle final diyor. Doğrusu 11. bölüm (haber kaynaklı).",
   "4 Aralık limitations'taki 'Sultanlar Ligi derbi yok' ifadesi VolleyStation kontrol edilmeden yazıldı; doğrusu 'kontrol tamamlanamadı'.",
-  "TV tablosundaki ATV cuma 'Dehşet Bey' kaydı kaldırıldı: 4 Aralık'ta yerine 'Savaşçı Prenses' filmi yayımlandı, Dehşet Bey'in dizi değil 'TV'de ilk' film kuşağındaki bir film olduğu görülüyor (haber kaynaklı)."
+  "TV tablosundaki ATV cuma 'Dehşet Bey' kaydı kaldırıldı: 4 Aralık'ta yerine 'Savaşçı Prenses' filmi yayımlandı, Dehşet Bey'in dizi değil 'TV'de ilk' film kuşağındaki bir film olduğu görülüyor (haber kaynaklı).",
+  "Yayın sonrası düzeltme (10:45): Google AI Overviews kartında daha önce uygun olan türler 'broad match, AI Max, Shopping ve PMax' yazılmıştı; PPC Land'in aktardığı eski Google yardım sayfası listesi broad match, Performance Max, AI Max for Search ve Dinamik Arama Reklamları (Shopping listede yok). Madde düzeltildi.",
+  "Yayın sonrası düzeltme (10:45): YouTube Masthead kartının özetindeki özellik adı 'Custom Content Shelf' değil, kaynakta (PPC Land, Google yardım metni) 'Content Shelf'. Düzeltildi."
  ]
 }
