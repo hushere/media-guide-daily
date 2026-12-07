@@ -43,9 +43,12 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 TR_BOXES = [("dizi", "TV Dizi Gündemi"), ("sinema", "Sinemada Yaklaşan Büyük Filmler"),
             ("medya-reklam", "Türkiye Medya ve Reklam Gündemi"), ("telekom", "Telekomünikasyon Gündemi"),
-            ("diger", "Türkiye Radarında Diğer Önemli Gelişmeler")]
+            ("diger", "Türkiye Radarında Diğer Önemli Gelişmeler"),
+            ("duzenleme", "Düzenleme ve Denetim"), ("ajans-marka", "Ajans ve Marka Hareketleri"),
+            ("dijital-yayin", "Dijital Platformlar ve Yayın Hakları"), ("spor-medya", "Spor Medyası")]
 TR_REQ = {"dizi": ("entity", "channel"), "sinema": ("entity", "release", "meaning"), "medya-reklam": ("meaning",),
-          "telekom": ("entity", "meaning"), "diger": ("meaning",)}
+          "telekom": ("entity", "meaning"), "diger": ("meaning",),
+          "duzenleme": ("meaning",), "ajans-marka": ("entity", "meaning"), "dijital-yayin": ("meaning",), "spor-medya": ("meaning",)}
 ISO_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
@@ -65,11 +68,15 @@ def trbox_checks(data, path, errs):
         print(f"UYARI {path.name}: Yaratıcı Mecra uygulaması {len(cre)} (hedef 1)")
     boxes = data.get("trBoxes")
     if boxes is None:
-        print(f"UYARI {path.name}: trBoxes yok (8 Aralık'tan itibaren 5 sabit kutu beklenir)")
+        print(f"UYARI {path.name}: trBoxes yok (8 Aralık'tan itibaren haberi olan kutular beklenir)")
         return
-    if not isinstance(boxes, list) or [b.get("id") if isinstance(b, dict) else None for b in boxes] != [i for i, _ in TR_BOXES]:
-        errs.append("trBoxes tam 5 kutu ve sırayla dizi, sinema, medya-reklam, telekom, diger olmalı")
+    order = [i for i, _ in TR_BOXES]
+    ids = [b.get("id") if isinstance(b, dict) else None for b in boxes] if isinstance(boxes, list) else None
+    if ids is None or any(i not in order for i in ids) or len(set(ids)) != len(ids) or ids != sorted(ids, key=lambda i: order.index(i)):
+        errs.append("trBoxes yalnız şu kimlikleri, tekrarsız ve bu sırayla içerebilir: " + ", ".join(order))
         return
+    if len(boxes) < 3:
+        print(f"UYARI {path.name}: yalnız {len(boxes)} Türkiye kutusu var (hedef en az 3); gerçek haberi olan yedek tema yoksa nedenini limitations içine yaz")
     prev_cinema = set()
     for f in sorted((ROOT / "bulletins").glob("20??-??-??.json")):
         if f.stem < d:
@@ -82,23 +89,18 @@ def trbox_checks(data, path, errs):
                     for it in bx.get("items") or []:
                         if isinstance(it, dict) and it.get("entity"):
                             prev_cinema.add(str(it["entity"]).strip().lower())
-    for bx, (bid, title) in zip(boxes, TR_BOXES):
+    titles = dict(TR_BOXES)
+    for bx in boxes:
+        bid = bx["id"]; title = titles[bid]
         tag = f"trBoxes[{bid}]"
         if bx.get("title") != title:
             errs.append(f"{tag}: title '{title}' olmalı")
         st = bx.get("status")
         items = bx.get("items")
-        if st not in ("ok", "none", "incomplete"):
-            errs.append(f"{tag}: status ok, none veya incomplete olmalı"); continue
-        if not isinstance(items, list):
-            errs.append(f"{tag}: items liste olmalı"); continue
-        if st == "ok" and not items:
-            errs.append(f"{tag}: status ok ama items boş")
         if st != "ok":
-            if items:
-                errs.append(f"{tag}: status {st} iken items boş olmalı")
-            if not nonempty_str(bx.get("note")):
-                errs.append(f"{tag}: status {st} için note zorunlu")
+            errs.append(f"{tag}: yalnız haberi olan kutu yazılır (status ok); haberi olmayan kutuyu trBoxes içine ekleme"); continue
+        if not isinstance(items, list) or not items:
+            errs.append(f"{tag}: items en az bir doğrulanmış madde içermeli; haberi olmayan kutuyu yazma"); continue
         if len(items) > 5:
             print(f"UYARI {path.name}: {tag} {len(items)} madde (hedef 1-5)")
         for i, it in enumerate(items):

@@ -341,8 +341,9 @@
 .trb-head .eyebrow{font-size:10px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
 .trb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .trb-box{--bx:#7d8590;border:1px solid var(--line);border-top:3px solid var(--bx);border-radius:10px;background:var(--surface);padding:16px 18px 6px}
-.trb-box:last-child{grid-column:1/-1}
+.trb-box:last-child:nth-child(odd){grid-column:1/-1}
 .trb-dizi{--bx:#7d5fb5}.trb-sinema{--bx:#c78a1d}.trb-medya-reklam{--bx:#2f6f8f}.trb-telekom{--bx:#2e8b57}.trb-diger{--bx:#b3412f}
+.trb-duzenleme{--bx:#667085}.trb-ajans-marka{--bx:#b0527a}.trb-dijital-yayin{--bx:#5a67c9}.trb-spor-medya{--bx:#8a7a1a}
 .trb-box header{display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .trb-box h3{margin:0;font-size:16px;line-height:1.3}
 .trb-num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--bx);color:#fff;font-size:12px;font-weight:700;flex:none}

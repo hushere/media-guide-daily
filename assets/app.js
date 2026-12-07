@@ -519,7 +519,7 @@
   }
 
   /* Türkiye bölümü: beş sabit tematik kutu (7 Aralık 2026, PROMPT 5.9). Yalnız b.trBoxes varsa çizilir. */
-  var TRB_MEANING = { sinema: "Neden önemli", "medya-reklam": "Sektör açısından", telekom: "Anlamı", diger: "Neden bu bültende" };
+  var TRB_MEANING = { sinema: "Neden önemli", "medya-reklam": "Sektör açısından", telekom: "Anlamı", diger: "Neden bu bültende", duzenleme: "Sektör açısından", "ajans-marka": "Anlamı", "dijital-yayin": "Sektör açısından", "spor-medya": "Sektör açısından" };
   function trbCountdown(release, today) {
     var r = release.split("-").map(Number), t = today.split("-").map(Number);
     var days = Math.round((Date.UTC(r[0], r[1] - 1, r[2]) - Date.UTC(t[0], t[1] - 1, t[2])) / 864e5);
@@ -530,11 +530,11 @@
     return "Vizyona " + w + " hafta" + (rem ? " " + rem + " gün" : "");
   }
   function trItemsCount(b) {
-    return (b.trBoxes || []).reduce(function (n, x) { return n + ((x.items || []).length); }, 0);
+    return (b.trBoxes || []).reduce(function (n, x) { return n + (x && x.status === "ok" ? (x.items || []).length : 0); }, 0);
   }
   function trBoxesHTML(b) {
-    var boxes = b.trBoxes;
-    if (!boxes || !boxes.length) return "";
+    var boxes = (b.trBoxes || []).filter(function (x) { return x && x.status === "ok" && x.items && x.items.length; });
+    if (!boxes.length) return "";
     var cards = boxes.map(function (bx, i) {
       var body;
       if (bx.status === "ok" && bx.items && bx.items.length) {
@@ -554,7 +554,7 @@
       }
       return '<article class="trb-box trb-' + esc(bx.id) + '" aria-labelledby="trb-' + esc(bx.id) + '"><header><span class="trb-num" aria-hidden="true">' + (i + 1) + '</span><h3 id="trb-' + esc(bx.id) + '">' + esc(bx.title) + '</h3></header>' + body + '</article>';
     }).join("");
-    return '<section class="trboxes" id="turkiyeKutulari" aria-label="Türkiye gündemi"><div class="trb-head"><span class="eyebrow">Türkiye</span><h2>Türkiye gündemi</h2><p>Beş başlıkta kısa, kaynaklı gelişmeler. Her maddenin kaynağı ve tarihi ayrı gösterilir.</p></div><div class="trb-grid">' + cards + '</div></section>';
+    return '<section class="trboxes" id="turkiyeKutulari" aria-label="Türkiye gündemi"><div class="trb-head"><span class="eyebrow">Türkiye</span><h2>Türkiye gündemi</h2><p>Bugün haber çıkan başlıklarda kısa, kaynaklı gelişmeler. Her maddenin kaynağı ve tarihi ayrı gösterilir.</p></div><div class="trb-grid">' + cards + '</div></section>';
   }
 
   function renderBulletin(b) {

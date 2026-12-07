@@ -80,7 +80,7 @@ Okunan: N ana haber, M kısa sinyal. Kaynak açılamayan: ...
 - [haber id] Bulgu. Kartta yazan (kısa alıntı). Kaynakta görülen + https bağlantı. Önerim.
 ## İyileştirme önerileri (zayıf yorum, dil, counterView, eksik bağlam)
 - [haber id] Bulgu. Önerim.
-## Bülten bütünü (Radar, katman dengesi, kaçırılan gelişmeler; 8 Aralık'tan itibaren `trBoxes`: beş kutu, tek kutu kuralı, sinema tekrarı, kulis etiketi, `none` ve `incomplete` doğruluğu)
+## Bülten bütünü (Radar, katman dengesi, kaçırılan gelişmeler; 8 Aralık'tan itibaren `trBoxes`: beş kutu, tek kutu kuralı, sinema tekrarı, kulis etiketi, yalnız haberi olan kutular, yedek kutu doğruluğu, eksik kutunun `limitations` kaydı)
 ## Sorun görmediğim haberler (id listesi)
 ```
 - Her bulgu: hangi haber, neyi gördün, hangi kaynakta (https bağlantı) ve önerin. Kaynağı açamadığın iddiayı "doğru" veya "yanlış" sayma; "doğrulanamadı" yaz.
@@ -136,7 +136,7 @@ Türkiye haberleri artık `trBoxes` içindeki beş sabit kutuya yazılır; kutu 
 - **Medya ve reklam:** MediaCat, Marketing Türkiye, Campaign Türkiye, Pazarlamasyon, Webrazzi ve `data/sources.json` içindeki ilgili yayınlar; özgün açıklama veya araştırmaya ulaşılır.
 - **Telekom:** günlük arama `telekom-arama` (Turkcell, Türk Telekom, Vodafone Türkiye); her Çarşamba şirket haber merkezleri, KAP ve BTK. URL'si kayıtta `null` olan şirket sayfası ilk Çarşamba arama ile bulunur ve kayda yazılır.
 - **Diğer:** perakende ve e-ticaret, tüketici ve kültürel eğilimler, çikolata ve atıştırmalık izleme evreni, beklenmedik iş birlikleri. Genel haber akışına dönüşmez.
-- Durum: araştırma tamamlandı ve gelişme yoksa kutu `none`; eksikse veya erişilemediyse `incomplete` ve nedeni yazılır. "Gelişme yok" denmez.
+- Görünürlük (7 Aralık, ikinci karar): haberi olmayan kutu `trBoxes` içine yazılmaz ve sayfada not gösterilmez. Çekirdek kutulardan 3'ten azı doluysa yedek temaları (`duzenleme`, `ajans-marka`, `dijital-yayin`, `spor-medya`, PROMPT 5.9) tara; yalnız doğrulanmış gerçek haber varsa kutu aç. 5'in üzerinde önemli haber varsa kutu eklemeye devam et. Kaynağı açılamayan çekirdek kutuyu `limitations` ve kapsam günlüğünde "kontrol tamamlanamadı" diye yaz, "gelişme yok" deme.
 - Yayın sonrası değerlendirmede (aşağıda) bu kutuların seçimi, tekrarı ve durumları da denetlenir.
 
 ## Haftalık offline mecra taraması (27 Kasım 2026, kullanıcı onaylı; her Çarşamba)
