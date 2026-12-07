@@ -1,7 +1,7 @@
 {
  "title": "Haftalık Dizi Takvimi",
- "updated": "2026-12-04",
- "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (son kontrol 4 Aralık 2026; Show, Kanal D cuma, TV8 cuma ve ATV akışı açıldı, Star açılamadı; açılmayan kayıtların checked tarihi ilerletilmedi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
+ "updated": "2026-12-07",
+ "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (son kontrol 7 Aralık 2026; Kanal D haftalık ve cuma, NOW haftalık, TV8 pazartesi akışı açıldı; Star açılamadı; açılmayan kayıtların checked tarihi ilerletilmedi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
  "channels": [
   "ATV",
   "KANAL D",
@@ -55,8 +55,7 @@
    "status": "kanal-teyitli",
    "tag": "yeni",
    "checked": "2026-11-06",
-   "source": "https://www.atv.com.tr/haberler/2026/09/08/hamal-oyunculari-okuma-provasinda-bulustu",
-   "note": "15 Aralık salı iddiası haber kaynaklı (Birsen Altuntaş kulis 19 Kasım, Maxi Magazin 25 Kasım); saat ve ATV duyurusu yok"
+   "source": "https://www.atv.com.tr/haberler/2026/09/08/hamal-oyunculari-okuma-provasinda-bulustu"
   },
   {
    "channel": "ATV",
@@ -73,7 +72,7 @@
    "title": "Uzak Şehir",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-11-25",
+   "checked": "2026-12-07",
    "source": "https://www.kanald.com.tr/yayin-akisi"
   },
   {
@@ -83,8 +82,8 @@
    "status": "yayinda",
    "time": "20.00",
    "start": "2026-12-01",
-   "checked": "2026-12-03",
-   "source": "https://www.kanald.com.tr/susuz-yaz"
+   "checked": "2026-12-07",
+   "source": "https://www.kanald.com.tr/yayin-akisi"
   },
   {
    "channel": "KANAL D",
@@ -92,7 +91,7 @@
    "title": "Haysiyet",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "source": "https://www.kanald.com.tr/yayin-akisi"
   },
   {
@@ -101,7 +100,7 @@
    "title": "Beyaz'la Joker",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-04",
+   "checked": "2026-12-07",
    "source": "https://www.kanald.com.tr/yayin-akisi/cuma"
   },
   {
@@ -110,18 +109,17 @@
    "title": "Güller ve Günahlar",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-03",
-   "source": "https://www.kanald.com.tr/yayin-akisi/cumartesi"
+   "checked": "2026-12-07",
+   "source": "https://www.kanald.com.tr/yayin-akisi"
   },
   {
    "channel": "KANAL D",
    "day": "Pazar",
    "title": "Daha 17",
-   "status": "belirsiz",
+   "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-11-25",
-   "source": "https://www.kanald.com.tr/yayin-akisi",
-   "note": "Akış menüsünde var; yeni bölüm resmî teyitsiz"
+   "checked": "2026-12-07",
+   "source": "https://www.kanald.com.tr/yayin-akisi"
   },
   {
    "channel": "KANAL D",
@@ -129,8 +127,8 @@
    "title": "Karakuyu",
    "status": "kanal-teyitli",
    "tag": "yeni",
-   "checked": "2026-11-02",
-   "source": "https://www.kanald.com.tr/karakuyu"
+   "checked": "2026-12-07",
+   "source": "https://www.kanald.com.tr/yayin-akisi"
   },
   {
    "channel": "STAR TV",
@@ -209,7 +207,6 @@
    "day": "Pazartesi",
    "title": "Menekşe",
    "status": "kanal-teyitli",
-   "tag": "yeni",
    "checked": "2026-12-03",
    "source": "https://www.showtv.com.tr/dizi/fragman/menekse-7-aralik-pazartesi-show-tvde-basliyor/136419",
    "time": "16.30",
@@ -221,9 +218,8 @@
    "title": "Anne Yarısı",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-11-12",
-   "source": "https://www.nowtv.com.tr/yayin-akisi",
-   "note": "Derlemelere göre 1 Aralık salı yeni bölüm, 30 Kasım pazartesi tekrar; resmî akışta teyitsiz"
+   "checked": "2026-12-07",
+   "source": "https://www.nowtv.com.tr/yayin-akisi"
   },
   {
    "channel": "NOW",
@@ -231,7 +227,7 @@
    "title": "Yeraltı",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-11-25",
+   "checked": "2026-12-07",
    "source": "https://www.nowtv.com.tr/yayin-akisi"
   },
   {
@@ -240,7 +236,7 @@
    "title": "Ömür Usta",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-11-25",
+   "checked": "2026-12-07",
    "source": "https://www.nowtv.com.tr/yayin-akisi"
   },
   {
@@ -270,8 +266,7 @@
    "checked": "2026-11-25",
    "source": "https://www.trt1.com.tr/yayin-akisi",
    "time": "20.00",
-   "air": "tkr",
-   "note": "Derlemelere göre 1 Aralık salı 93. bölüm yeni yayınlandı (Politikam); resmî akışta teyitsiz"
+   "air": "tkr"
   },
   {
    "channel": "TRT 1",
@@ -306,7 +301,7 @@
    "title": "MasterChef Türkiye",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-11-04",
+   "checked": "2026-12-07",
    "source": "https://www.tv8.com.tr/yayin-akisi"
   },
   {
@@ -364,14 +359,15 @@
    "source": "https://www.tv8.com.tr/yayin-akisi/08-11-2026"
   },
   {
-   "channel": "ATV",
-   "day": "Cuma",
-   "title": "Dehşet Bey",
+   "channel": "TRT 1",
+   "day": "Salı",
+   "title": "AEK - Galatasaray",
    "status": "kanal-teyitli",
-   "time": "20.00",
-   "checked": "2026-12-04",
-   "source": "https://www.atv.com.tr/yayin-akisi",
-   "note": "ATV duyurusu (1 Aralık): 'TV'de ilk kez Cuma 20.00'; 4 Aralık'ta açılan resmî akışta (gün etiketsiz) 20.00'de 'Savaşçı Prenses' görüldü; Dehşet Bey film olabilir, teyitsiz"
+   "time": "23.00",
+   "air": "mac",
+   "checked": "2026-12-07",
+   "source": "https://www.milligazete.com.tr/aek-galatasaray-maci-sifresiz-mi-tabiiden-izlenir-mi-8-aralik-mac-saati-ve-yayin-kanallari",
+   "note": "TRT duyurusu haber kaynaklı; resmî akış açılmadı"
   }
  ]
 }

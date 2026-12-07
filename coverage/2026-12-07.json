@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-07",
+ "sources": {
+  "tv-atv": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Akış açıldı (önbellek, tek gün, tarih belirsiz); 4 Ara gerçekleşen ikincil derlemeden"
+  },
+  "tv-now": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Haftalık akış 6 Ara önbelleği; yeni/tekrar ayrımı yok"
+  },
+  "tv-show": {
+   "status": "partial",
+   "relevant": true,
+   "note": "/yayin-akisi/sali (8 Ara) açıldı; pazartesi sayfası 30 Kas'ta bayat"
+  },
+  "tv-kanald": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Haftalık özet ve 11 Ara cuma açıldı (önbellek)"
+  },
+  "tv-star": {
+   "status": "inaccessible",
+   "error": "site_error",
+   "note": "client_error; yalnız ikincil derlemeler"
+  },
+  "tv-trt1": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Tek gün, tarih belirsiz; trthaber 3 Ara akışı"
+  },
+  "tv-tv8": {
+   "status": "opened",
+   "relevant": false,
+   "note": "7 Aralık pazartesi akışı okundu: MasterChef 20.00 yeni bölüm"
+  },
+  "tv-birsen": {
+   "status": "inaccessible",
+   "error": "other",
+   "note": "Aramada bulunamadı/açılamadı; Birsen aktarımları ikincil sitelerden"
+  },
+  "spor-tff": {
+   "status": "partial",
+   "relevant": true,
+   "note": "pageId=198 eşleşmeler açıldı; tarih/saat yok"
+  },
+  "spor-tbf": {
+   "status": "not_checked",
+   "note": "Denenmedi (zaman/arama bütçesi)"
+  },
+  "spor-tvf": {
+   "status": "not_checked",
+   "note": "Denenmedi"
+  },
+  "spor-volleystation": {
+   "status": "not_checked",
+   "note": "Denenmedi"
+  },
+  "spor-ssportplus": {
+   "status": "not_checked",
+   "note": "Denenmedi; EuroLeague saatleri Sportschau'dan"
+  },
+  "spor-bein": {
+   "status": "search_only",
+   "note": "Yalnız arama sonucu"
+  },
+  "spor-trtspor": {
+   "status": "not_checked",
+   "note": "TRT yayın bilgisi ikincil sitelerden"
+  },
+  "sektor-mediacat": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Ana sayfa, kategori/etiket ve Effie, WARC makaleleri; 3 makale izin hatası"
+  },
+  "sektor-marketingturkiye": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Ana sayfa ve /haberler PROVENANCE_REQUIRED"
+  },
+  "sektor-campaigntr": {
+   "status": "partial",
+   "relevant": false,
+   "note": "COMvergence bağımsız ajans makalesi (3 Ara) açıldı; ana sayfa izin hatası"
+  },
+  "sektor-rtuk-reklamkurulu": {
+   "status": "search_only",
+   "note": "rtuk.gov.tr açılmadı; yalnız arama"
+  },
+  "rakip-marka-arama": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Marka aramaları yapıldı, kapsam sınırlı; pencere içi bulgu yok"
+  },
+  "dijital-trends-tr": {
+   "status": "partial",
+   "relevant": false,
+   "note": "27 Ekim tarihli önbellek kopyası döndü; kullanılmadı"
+  },
+  "dijital-netflix-tr": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Tudum PROVENANCE_REQUIRED"
+  },
+  "global-ppcland": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Ana sayfa (6 Ara önbellek) ve 7 makale"
+  },
+  "guru-byron-sharp": {
+   "status": "partial",
+   "relevant": false,
+   "note": "marketingscience.info açık erişim sayfası; yeni kayıt yok"
+  },
+  "guru-steven-bellman": {
+   "status": "partial",
+   "relevant": false,
+   "note": "marketingscience.info; yeni kayıt yok"
+  },
+  "guru-virginia-beal": {
+   "status": "partial",
+   "relevant": false,
+   "note": "marketingscience.info; yeni kayıt yok"
+  },
+  "guru-erica-riebe": {
+   "status": "search_only",
+   "note": "Listede yok; yalnız arama"
+  },
+  "guru-karen-nelson-field": {
+   "status": "search_only",
+   "note": "amplified.co, LinkedIn, WARC açılmadı"
+  },
+  "haber-pazarlamasyon": {
+   "status": "partial",
+   "relevant": false,
+   "note": "İki eski makale okundu"
+  },
+  "haber-webrazzi": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Ana sayfa 4 Aralık'a kadar; Apple ödülleri"
+  },
+  "haber-aa": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED"
+  },
+  "haber-ekonomim": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED"
+  },
+  "haber-dunya": {
+   "status": "inaccessible",
+   "error": "site_error",
+   "note": "client_error (Turkcell Effie haberi dahil)"
+  },
+  "haber-cnbce": {
+   "status": "partial",
+   "relevant": false,
+   "note": "3 makale, pencere öncesi"
+  },
+  "haber-perakendeorg": {
+   "status": "partial",
+   "relevant": false,
+   "note": "ŞOK makalesi, yeni bilgi yok"
+  }
+ }
+}
