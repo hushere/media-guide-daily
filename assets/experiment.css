@@ -333,3 +333,30 @@
   :root:not([data-theme="light"]) .mag-entry a[href="#medya-radar-2026"]{--lnk:#f08a78}
 }
 .mag-entry{flex-wrap:wrap}
+
+/* Türkiye bölümü: beş sabit tematik kutu (7 Aralık 2026). Yalnız trBoxes varsa çizilir. */
+.trboxes{max-width:1180px;margin:44px auto;padding:0 24px}
+.trb-head h2{font-family:'Source Serif 4',Georgia,serif;font-size:30px;line-height:1.15;margin:4px 0 6px}
+.trb-head p{margin:0 0 18px;color:var(--muted);max-width:64ch;line-height:1.55}
+.trb-head .eyebrow{font-size:10px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.trb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.trb-box{--bx:#7d8590;border:1px solid var(--line);border-top:3px solid var(--bx);border-radius:10px;background:var(--surface);padding:16px 18px 6px}
+.trb-box:last-child{grid-column:1/-1}
+.trb-dizi{--bx:#7d5fb5}.trb-sinema{--bx:#c78a1d}.trb-medya-reklam{--bx:#2f6f8f}.trb-telekom{--bx:#2e8b57}.trb-diger{--bx:#b3412f}
+.trb-box header{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.trb-box h3{margin:0;font-size:16px;line-height:1.3}
+.trb-num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--bx);color:#fff;font-size:12px;font-weight:700;flex:none}
+.trb-list{list-style:none;margin:0;padding:0}
+.trb-item{padding:12px 0;border-top:1px solid var(--line)}
+.trb-item:first-child{border-top:0;padding-top:2px}
+.trb-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-bottom:3px}
+.trb-item p{margin:3px 0;font-size:14px;line-height:1.55}
+.trb-pill{font-size:10px;letter-spacing:.03em}
+.trb-label{border-color:var(--bx);color:var(--bx)}
+.trb-rel,.trb-change,.trb-meaning{font-size:13px!important;color:var(--muted)}
+.trb-item b{color:var(--text)}
+.trb-foot{margin-top:4px;font-size:12px;color:var(--muted)}
+.trb-foot a{color:var(--muted)}
+.trb-empty{margin:4px 0 14px;font-size:14px;color:var(--muted);line-height:1.55}
+.trb-incomplete{padding:10px 12px;border:1px dashed #c78a1d;border-radius:8px}
+@media (max-width:760px){.trboxes{padding:0 16px;margin:32px auto}.trb-grid{grid-template-columns:1fr}.trb-head h2{font-size:26px}}

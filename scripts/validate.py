@@ -41,6 +41,88 @@ SOURCE_REQUIRED = ["name", "url", "published", "country", "language"]
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
+TR_BOXES = [("dizi", "TV Dizi Gündemi"), ("sinema", "Sinemada Yaklaşan Büyük Filmler"),
+            ("medya-reklam", "Türkiye Medya ve Reklam Gündemi"), ("telekom", "Telekomünikasyon Gündemi"),
+            ("diger", "Türkiye Radarında Diğer Önemli Gelişmeler")]
+TR_REQ = {"dizi": ("entity", "channel"), "sinema": ("entity", "release", "meaning"), "medya-reklam": ("meaning",),
+          "telekom": ("entity", "meaning"), "diger": ("meaning",)}
+ISO_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def trbox_checks(data, path, errs):
+    """8 Aralık 2026'dan itibaren Türkiye bölümü: trBoxes (PROMPT 5.9). Yapı hatası ERROR, kalite sapması UYARI."""
+    d = str(data.get("date", ""))
+    today = _date.fromisoformat(d)
+    arts = [a for a in data.get("articles", []) if isinstance(a, dict)]
+    cre = [a for a in arts if a.get("category") == "Yaratıcı Mecra"]
+    tr_a = [a for a in arts if a.get("market") == "Türkiye"]
+    gl_n = sum(1 for a in arts if a.get("market") != "Türkiye" and a.get("category") != "Yaratıcı Mecra")
+    if tr_a:
+        print(f"UYARI {path.name}: articles içinde {len(tr_a)} Türkiye haberi var; 8 Aralık'tan itibaren Türkiye öğeleri trBoxes içine yazılır")
+    if not 2 <= gl_n <= 4:
+        print(f"UYARI {path.name}: global ana haber {gl_n} (hedef 2-4)")
+    if len(cre) != 1:
+        print(f"UYARI {path.name}: Yaratıcı Mecra uygulaması {len(cre)} (hedef 1)")
+    boxes = data.get("trBoxes")
+    if boxes is None:
+        print(f"UYARI {path.name}: trBoxes yok (8 Aralık'tan itibaren 5 sabit kutu beklenir)")
+        return
+    if not isinstance(boxes, list) or [b.get("id") if isinstance(b, dict) else None for b in boxes] != [i for i, _ in TR_BOXES]:
+        errs.append("trBoxes tam 5 kutu ve sırayla dizi, sinema, medya-reklam, telekom, diger olmalı")
+        return
+    prev_cinema = set()
+    for f in sorted((ROOT / "bulletins").glob("20??-??-??.json")):
+        if f.stem < d:
+            try:
+                pb = json.load(open(f, encoding="utf-8"))
+            except Exception:
+                continue
+            for bx in pb.get("trBoxes") or []:
+                if isinstance(bx, dict) and bx.get("id") == "sinema":
+                    for it in bx.get("items") or []:
+                        if isinstance(it, dict) and it.get("entity"):
+                            prev_cinema.add(str(it["entity"]).strip().lower())
+    for bx, (bid, title) in zip(boxes, TR_BOXES):
+        tag = f"trBoxes[{bid}]"
+        if bx.get("title") != title:
+            errs.append(f"{tag}: title '{title}' olmalı")
+        st = bx.get("status")
+        items = bx.get("items")
+        if st not in ("ok", "none", "incomplete"):
+            errs.append(f"{tag}: status ok, none veya incomplete olmalı"); continue
+        if not isinstance(items, list):
+            errs.append(f"{tag}: items liste olmalı"); continue
+        if st == "ok" and not items:
+            errs.append(f"{tag}: status ok ama items boş")
+        if st != "ok":
+            if items:
+                errs.append(f"{tag}: status {st} iken items boş olmalı")
+            if not nonempty_str(bx.get("note")):
+                errs.append(f"{tag}: status {st} için note zorunlu")
+        if len(items) > 5:
+            print(f"UYARI {path.name}: {tag} {len(items)} madde (hedef 1-5)")
+        for i, it in enumerate(items):
+            t2 = f"{tag}.items[{i}]"
+            if not isinstance(it, dict):
+                errs.append(f"{t2}: nesne olmalı"); continue
+            for k in ("text", "date", "published", "source", "url") + TR_REQ[bid]:
+                if not nonempty_str(it.get(k)):
+                    errs.append(f"{t2}: {k} eksik")
+            for k in ("date", "published", "release"):
+                if nonempty_str(it.get(k)) and not ISO_RE.match(it[k]):
+                    errs.append(f"{t2}: {k} YYYY-AA-GG olmalı")
+            if nonempty_str(it.get("url")) and not it["url"].startswith("https://"):
+                errs.append(f"{t2}: url https:// ile başlamalı")
+            if len(str(it.get("text", "")).split()) > 45:
+                print(f"UYARI {path.name}: {t2} text 45 kelimeyi aşıyor (kısa madde)")
+            if bid == "sinema" and nonempty_str(it.get("release")) and ISO_RE.match(it["release"]):
+                days = (_date.fromisoformat(it["release"]) - today).days
+                if not 14 <= days <= 35 and not nonempty_str(it.get("change")):
+                    print(f"UYARI {path.name}: {t2} vizyona {days} gün var (pencere 14-35 gün); anlamlı değişiklik yoksa alma")
+                if str(it.get("entity", "")).strip().lower() in prev_cinema and not nonempty_str(it.get("change")):
+                    print(f"UYARI {path.name}: {t2} '{it.get('entity')}' önceki bültende vardı; tarih değişikliği veya yeni gelişme için change yaz, yoksa tekrar etme")
+
+
 def nonempty_str(v):
     return isinstance(v, str) and v.strip() != ""
 
@@ -199,7 +281,9 @@ def validate(path: Path, data: dict) -> list:
         if len(layers_seen & LAYERS) < 4:
             print(f"UYARI {path.name}: yalnız {len(layers_seen & LAYERS)} katman var (hedef en az 4); limitations içinde açıkla")
 
-    if str(data.get("date", "")) >= "2026-12-03":  # Bugün ne var? dağılımı (PROMPT 5.8); yalnız UYARI
+    if str(data.get("date", "")) >= "2026-12-08":  # Türkiye bölümü: beş sabit kutu (PROMPT 5.9)
+        trbox_checks(data, path, errs)
+    if "2026-12-03" <= str(data.get("date", "")) < "2026-12-08":  # Bugün ne var? dağılımı (PROMPT 5.8); yalnız UYARI
         arts = [a for a in data.get("articles", []) if isinstance(a, dict)]
         cre = [a for a in arts if a.get("category") == "Yaratıcı Mecra"]
         tr_n = sum(1 for a in arts if a.get("market") == "Türkiye")

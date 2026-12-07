@@ -84,7 +84,7 @@ Türkiye tarafı güçlendirilir; kapsam ve bülten düzeni değişmez. Kaynak l
 
 - **Kaynak katmanları.** Günlük haber siteleri (Pazarlamasyon, Webrazzi, AA, Ekonomim, Dünya, CNBC-e, Perakende.org) keşif ve ikincil kaynaktır: kampanya, ajans, yatırım, reklam teknolojisi, perakende medyası ve ölçüm haberlerini bulur. Önemli bilgi mümkünse markanın veya kuruluşun kendi açıklamasından teyit edilir. Araştırma kuruluşları (Ipsos, Gemius, RİAK, Twentify, FutureBright, KONDA Hayat Tarzları, PwC Türkiye, TÜAD, ARVAK) haftalık, Çarşamba taranır. Resmî ve dernek kaynakları (IAB Türkiye, MMA Türkiye, Reklamcılar Derneği, TÜİK, BTK) haftalıktır; Ticaret Bakanlığı, ETBİS ve DataReportal Türkiye aylıktır (ayın ilk Çarşambası). Hiçbiri kritik değildir, yani erişilemezse doğrulayıcı hata vermez; durumu yine 4.2'ye göre günlüğe yazılır.
 - **Adres.** URL'si kayıtta `null` olan kuruluş için adres uydurulmaz; ilk Çarşamba WebSearch ile bulunur, sayfa açılır ve doğrulanan adres `data/sources.json` içine yazılır.
-- **Hacim.** Türkiye ağırlığı 3 Aralık 2026'dan itibaren ana haber dağılımıyla (5.8, "Bugün ne var? dağılımı": Türkiye 4-5) ve kısa sinyallerle artırılır. Tek kaynağın duyurusu tek haber olur; aynı araştırmayı veren birden çok yayın birleştirilir.
+- **Hacim.** (8 Aralık 2026'dan itibaren Türkiye öğeleri 5.9'daki beş kutuya yazılır.) Türkiye ağırlığı 3 Aralık 2026'dan itibaren ana haber dağılımıyla (5.8, "Bugün ne var? dağılımı": Türkiye 4-5) ve kısa sinyallerle artırılır. Tek kaynağın duyurusu tek haber olur; aynı araştırmayı veren birden çok yayın birleştirilir.
 - **Konu evreni.** Ajans ve müşteri değişimleri, kampanyalar, OOH, radyo, basın ve sinema reklamcılığı, sponsorluk ve markalı içerik, reklam teknolojisi, perakende medyası ve ölçüm. Çikolata, bisküvi, atıştırmalık ve FMCG izleme evreni öncelikli. Genel ekonomi haberi yalnız somut bir medya, marka veya tüketici bağlantısı varsa girer.
 - **Araştırma okuma kuralları.** Duyuru tarihini (yayın) saha dönemiyle karıştırma; ikisini ayrı yaz. Global araştırmayı Türkiye verisi gibi sunma; örneklemde Türkiye yoksa "global" etiketle. Örneklemi, ülkeyi, yöntemi ve finansman sağlayan kuruluşu kontrol et; yalnız özet açıksa özete dayan, ücretli raporun içeriğini tahmin etme. Araştırma kuruluşu kendi ürününü tanıtıyorsa bunu belirt.
 - **Metrik ayrımı.** Erişim, kullanıcı sayısı, izlenme, satış ve etkililik farklı şeylerdir. Biri açıklanmışsa diğerinin yerine yazılmaz, açıklanmayan sayı üretilmez.
@@ -92,6 +92,8 @@ Türkiye tarafı güçlendirilir; kapsam ve bülten düzeni değişmez. Kaynak l
 - **Durum ayrımı.** "Kontrol edildi, haber yok" (`opened`, `relevant: false`), "erişilemedi" (`inaccessible`) ve "kontrol edilmedi" (`not_checked`) ayrı yazılır; üçü birbirinin yerine kullanılmaz (4.2).
 
 ### 5.1 TV & Entertainment Türkiye
+
+**8 Aralık 2026'dan itibaren bu bölümün haber özeti `trBoxes` kutu 1'e (`dizi`) yazılır (5.9). Takvim karşılaştırması (a) ve Haftalık Dizi Takvimi kuralları aynen sürer.**
 
 **a) Yayın takvimi karşılaştırması (öncelikli kural)**
 - TV bölümünü yalnız yeni haber ve oyuncu/kadro haberleriyle oluşturma. Her bülten öncesinde arşivdeki önceki bültenlerden takip edilen dizi ve programların planlanan başlangıç/sezon dönüş tarihlerini, yayın gün-saatlerini ve durumlarını gerçekleşen yayınlarla karşılaştır.
@@ -112,6 +114,8 @@ Türkiye tarafı güçlendirilir; kapsam ve bülten düzeni değişmez. Kaynak l
 **c) Diğer TV/entertainment başlıkları:** Yeni diziler, final kararları, yeni programlar, cast ve yapım gelişmeleri, platform içerikleri, sponsorluk ve branded content fırsatları.
 
 ### 5.2 Türkiye Rakip Marka Gelişmeleri
+
+**8 Aralık 2026'dan itibaren bu bölümün bulguları ayrı kart değil, `trBoxes` kutu 5'e (`diger`) yazılır (5.9). Aşağıdaki izleme evreni ve kontrol kuralları aynen geçerlidir.**
 
 - Kayıtlı şirket izleme evreni: ALTINMARKA, ETİ, FİSKOBİRLİK, ÜLKER, MONDELEZ, NESTLÉ, DOĞKAR, FERRERO, SAGRA, MARS, ŞÖLEN, TORKU, ALTINKILIÇLAR, LİDER ÇİKOLATA.
 - İzleme evrenindeki şirketlerden biri kullanıcının kendi tarafıdır; paketlerde ve bültenlerde hangisi olduğu belirtilmez, hiçbir şirket "bizim taraf" diye etiketlenmez. Tüm şirketler eşit, tarafsız izlenir.
@@ -145,6 +149,8 @@ Türkiye tarafı güçlendirilir; kapsam ve bülten düzeni değişmez. Kaynak l
 - Medya etkisi yorumunu panelde değil, gerekiyorsa ilgili haber kartında veya `watchlist` içinde yaz; tahmini etkiyi ölçülmüş sonuç gibi sunma.
 
 ### 5.4 Yaklaşan Sinema Filmleri ve sinema kampanyaları
+
+**8 Aralık 2026'dan itibaren Türkiye sinema film erken uyarısı 5.9 kutu 2 kurallarıyla yürür (yaklaşık 3-4 hafta penceresi, ilk uyarı tek kez, sonra yalnız değişiklik). Aşağıdaki 4/3/2 hafta eşikleri eski düzendir; salon trafiği kampanyaları (b) için 5.9'daki yönlendirme geçerlidir.**
 
 **a) Erken uyarı eşikleri**
 - Türkiye'de vizyona girecek ve geniş izleyici ilgisi, gişe potansiyeli, kültürel konuşulma veya marka iletişimi açısından ses getirmesi beklenen filmleri vizyondan 4, 3 ve 2 hafta önce ayrı eşiklerle takip et.
@@ -214,11 +220,54 @@ Türkiye tarafı güçlendirilir; kapsam ve bülten düzeni değişmez. Kaynak l
 
 **Radar (eski adı Tutum Radarı; `attitudeRadar`, her gün, 2-4 öğe):** Sitede Spor Takvimi ile yan yana gösterilir. JSON alan adı değişmedi. Günün haberlerinden okunan medya tutumu sinyalleri. Her öğe: `tag` (kısa etiket: ör. kısa video, ikinci ekran, platform güveni, fiyat duyarlılığı), `text` (en fazla 35 kelime, ne görüyoruz), `basis` (`Veri` yalnız sayısal veya ölçülmüş kaynağa dayanıyorsa; tek haber veya kulis ise `İşaret`), `recurrence` (`Yeni`, `Tekrar ediyor` önceki bültenlerde aynı etiket görüldüyse, `Tek günlük olabilir`), isteğe bağlı `refs` (ilgili haber `id`leri). Claude yazar; yazmadan önce son 5 bültenin `attitudeRadar` etiketlerine bakar. Tek haberden trend çıkarma: tek kaynaklı sinyal `İşaret` olarak etiketlenir ve kanıt gibi sunulmaz. Korelasyonu nedensellik gibi yazma.
 
-**Bugün ne var? dağılımı (2 Aralık 2026, kullanıcı kararı; 3 Aralık bülteninden itibaren):** Sitedeki "Bugün ne var?" kapak dizini `articles` alanından gelir. Hedef dağılım: **Türkiye 4-5**, **global 2-4**, **1 Yaratıcı Mecra uygulaması** (5.5; kategori `Yaratıcı Mecra`, global sayıya dahil değildir). Toplam 7-10 ana haber. Adetler haberin önemine göre kayar: gün Türkiye'de yoğunsa Türkiye 5, global 2; global gelişme çok önemliyse global 4, Türkiye 4. Sayı doldurmak için zayıf haber ekleme; Türkiye doğrulanmış 4'ten azsa `limitations` içine "Türkiye ana haber: N (pencerede yeterli doğrulanmış gelişme yok; kontrol edilen kaynaklar: ...)" yaz. Türkiye ana haberi `market: "Türkiye"` olandır. Türkiye keşfi 4.3 ve `data/sources.json` ile yürür; erişilemeyen siteler yerine Türkçe arama sorguları kullanılır (günlük sabit 8-10 sorgu: ajans ve müşteri değişimi, kampanya, OOH, TV reklamı, sponsorluk, perakende medyası, ölçüm, çikolata/bisküvi/FMCG).
+**Bugün ne var? dağılımı (2 Aralık 2026, kullanıcı kararı; 3 Aralık bülteninden itibaren). Güncelleme (7 Aralık 2026):** 8 Aralık bülteninden itibaren Türkiye öğeleri `articles` yerine `trBoxes` içindeki beş kutuya yazılır (5.9); `articles` yalnız Global 2-4 ve 1 Yaratıcı Mecra içerir (toplam 3-5). Aşağıdaki "Türkiye 4-5" hedefi 3-7 Aralık arasındaki bültenler için geçerliydi; Türkiye hacmi artık kutu maddeleriyle ölçülür. Sitedeki "Bugün ne var?" kapak dizini `articles` alanından gelir. Hedef dağılım: **Türkiye 4-5**, **global 2-4**, **1 Yaratıcı Mecra uygulaması** (5.5; kategori `Yaratıcı Mecra`, global sayıya dahil değildir). Toplam 7-10 ana haber. Adetler haberin önemine göre kayar: gün Türkiye'de yoğunsa Türkiye 5, global 2; global gelişme çok önemliyse global 4, Türkiye 4. Sayı doldurmak için zayıf haber ekleme; Türkiye doğrulanmış 4'ten azsa `limitations` içine "Türkiye ana haber: N (pencerede yeterli doğrulanmış gelişme yok; kontrol edilen kaynaklar: ...)" yaz. Türkiye ana haberi `market: "Türkiye"` olandır. Türkiye keşfi 4.3 ve `data/sources.json` ile yürür; erişilemeyen siteler yerine Türkçe arama sorguları kullanılır (günlük sabit 8-10 sorgu: ajans ve müşteri değişimi, kampanya, OOH, TV reklamı, sponsorluk, perakende medyası, ölçüm, çikolata/bisküvi/FMCG).
 
 **Radar: yayın yasakları ve mücbir durumlar (2 Aralık 2026, kullanıcı kararı):** Her çalışmada şunları ara: yayın yasağı (mahkeme, RTÜK, resmî makam kararı), milli yas veya afet nedeniyle yayın akışı ve reklam değişikliği, seçim dönemi yayın ve reklam kısıtları, mücbir sebeple iptal edilen yayın veya organizasyon. Bulgu varsa `attitudeRadar.alerts` alanına ayrı öğe olarak yaz (sitede Radar'ın en üstünde, `items` öğelerinden ayrı gösterilir). Öğe: `kind` (`Yayın yasağı` veya `Mücbir durum`), `text` (en fazla 40 kelime: ne, kapsam, süre; yorum yok), `authority` (kararı veren makam), `date` (karar veya yayın tarihi), `source`, `url` (https). Yalnız resmî kaynak (RTÜK, Resmî Gazete, Cumhurbaşkanlığı, mahkeme açıklaması) veya iki bağımsız haber kaynağı ile yaz; tek kulis ile yazma. Bulgu yoksa alan hiç eklenmez, "yasak yok" yazılmaz. Süresi dolan veya kalkan yasak ilk bültende "kalktı" olarak bir kez yazılır. Yasaklar `items` sayısına (2-4) dahil değildir. Konu siyasi olabilir: dil nötr kalır, yorum ve değerlendirme eklenmez.
 
 **Araştırma tarafı:** Katmanlı araştırma kontrol listesi `RESEARCH.md` içindedir (11 Kasım 2026'dan itibaren Claude uygular). Katman kaynak listeleri `state/handoff.md` bölüm 9'da güncellenir.
+
+### 5.9 Türkiye bölümü: beş sabit tematik kutu (7 Aralık 2026, kullanıcı kararı; 8 Aralık 2026 bülteninden itibaren)
+
+Yalnız Türkiye haberlerinin içerik düzeni değişir. Türkiye öğeleri `articles` içine tam kart olarak yazılmaz; `trBoxes` alanına, beş sabit kutuda kısa maddeler olarak yazılır. Kutular her bültende aynı sırada ve aynı adlarla görünür. Her kutu kendi alanındaki birden fazla gelişmeyi kısa maddelerle toplayabilir; her maddenin kaynağı, tarihi ve teyit durumu ayrı yazılır, farklı haberlerin tarihleri, kaynakları ve teyit durumları birbirine karıştırılmaz. Kutuyu doldurmak için eski, önemsiz veya doğrulanmamış haber eklenmez. Bir gelişme en uygun tek kutuya yazılır, başka kutuda tekrar edilmez. `articles` yalnız Global (2-4) ve 1 Yaratıcı Mecra uygulaması içerir.
+
+**Kutu 1, `dizi`, "TV Dizi Gündemi".** Türkiye'deki dizilere ilişkin önemli gelişmeler, kanal ayrımı yapmadan tek kutuda.
+- Takip: yeni diziler ve doğrulanmış başlangıç tarihleri; final yapan, yayından kaldırılan veya ertelenen diziler; sezon başlangıcı, sezon finali ve ara verme kararları; yayın günü, saati, kanal veya platform değişiklikleri; dizinin devamını, yayın planını veya izleyici ilgisini etkileyebilecek önemli yapım ve kadro gelişmeleri.
+- Her madde: dizi adı (`entity`), kanal veya platform (`channel`), gelişme (`text`), ilgili tarih (`date`), kaynak.
+- Rutin oyuncu magazinine yer verilmez. Kanal ve yapımcı açıklamaları önceliklidir; kulis bilgisi `label: "Kulis"` ile açıkça etiketlenir. Eski bir duyuru yeni gelişme gibi sunulmaz (duyuru tarihini `published` ile ayır).
+- Bu kutu haber özetidir. Haftalık Dizi Takvimi'nin yapısı ve güncelleme kuralları (RESEARCH "TV dizi takvimi güncellemesi", `data/tv-takvim.json`) değişmez; 5.1'deki takvim karşılaştırması aynen sürer.
+
+**Kutu 2, `sinema`, "Sinemada Yaklaşan Büyük Filmler".** Türkiye'de vizyona girecek, yüksek izleyici ilgisi ve gişe potansiyeli taşıyan yerli ve yabancı filmler. Amaç, önemli filmleri Türkiye vizyon tarihinden yaklaşık 3-4 hafta önce öğrenmek.
+- Seçim göstergeleri: önceki filmlerin veya serinin Türkiye gişe performansı; güçlü yerli yapım, tanınmış oyuncu veya yönetmen etkisi; doğrulanabilir fragman ilgisi, ön satış veya geniş dağıtım bilgisi; aile, gençlik veya geniş kitlelerde belirgin ilgi yaratma potansiyeli.
+- Her film: adı (`entity`), Türkiye vizyon tarihi (`release`, ISO), vizyona kalan süre (sitede bülten tarihinden hesaplanır, elle yazılmaz), neden önemli görüldüğü (`meaning`), kaynak. Gişe beklentisi gerçekleşmiş sonuç gibi yazılmaz; dayanağı olmadan rakamsal tahmin üretilmez.
+- Tüm vizyon listesi aktarılmaz. Aynı film her gün tekrar edilmez: ilk erken uyarıdan sonra yalnız vizyon tarihi değişirse veya anlamlı yeni gelişme olursa güncellenir; bu durumda `change` alanına değişikliği yaz (ör. "Vizyon tarihi 18 Aralık'tan 25 Aralık'a alındı"). Tekrar kontrolü için önceki bültenlerin `trBoxes` sinema kutularını oku.
+- Teyit: Box Office Türkiye, dağıtımcı, yapımcı ve sinema zinciri duyuruları. Vizyon tarihi kesin değilse `label: "Planlanan tarih"`.
+- Seçilecek pencere: vizyonu bülten tarihinden yaklaşık 14-35 gün sonra olan filmler. Pencere dışındaki film, tarih değişikliği gibi anlamlı bir gelişme yoksa alınmaz.
+- Dune 3, Aile Arasında ve Pervaneler kullanıcının verdiği araştırılacak adaylardır. Vizyon tarihleri ve gişe potansiyelleri doğrulanmış sayılmaz; kaynakla doğrulanmadan yazılmaz.
+- Salon trafiğini etkileyen sinema kampanyaları ve etkinlikleri (eski 5.4b) bu kutuya girmez; reklam ve medya sonucu baskınsa kutu 3'e, değilse kutu 5'e yazılır.
+
+**Kutu 3, `medya-reklam`, "Türkiye Medya ve Reklam Gündemi".** Türkiye'de medya, reklam ve pazarlama sektörünü etkileyen önemli gelişmeler.
+- Taranacak: MediaCat, Marketing Türkiye, Campaign Türkiye, Pazarlamasyon, Webrazzi ve kaynak havuzundaki (`data/sources.json`) ilgili yayınlar. Mümkün olduğunda haberin özgün açıklamasına veya araştırmasına ulaş (4.3).
+- Öncelikli konular: medya planlama ve satın alma; ajans konkürleri ve müşteri kazanım ve kayıpları; reklam yatırımları, mecra ve izleyici araştırmaları; TV, dijital, OOH, radyo, basın ve sinema reklamcılığı; ölçümleme, reklam teknolojileri, retail media ve CTV; önemli kampanyalar, sponsorluklar ve branded content iş birlikleri; sektörü doğrudan etkileyen düzenlemeler.
+- Her madde: ne olduğu (`text`) ve medya sektörü açısından neden önemli olduğu (`meaning`), kısa. Sıradan şirket tanıtımı ve haber değeri taşımayan basın bülteni alınmaz.
+
+**Kutu 4, `telekom`, "Telekomünikasyon Gündemi".** Türk Telekom, Turkcell ve Vodafone Türkiye odaklı gelişmeler ve bu şirketleri etkileyen Türkiye telekomünikasyon sektörü gelişmeleri.
+- Takip: marka kampanyaları, lansmanlar ve konumlandırma değişiklikleri; medya ajansı, kreatif ajans ve iletişim ortaklıkları; sponsorluklar, spor, müzik, oyun ve kültür iş birlikleri; dijital servisler, TV ve içerik platformları; önemli tarife, ürün ve müşteri deneyimi yenilikleri; 5G, fiber ve altyapı gelişmelerinin tüketiciye veya rekabete yansıması; abone, gelir ve pazar verileri ile önemli BTK kararları.
+- Kontrol: şirketlerin resmî haber merkezleri, yatırımcı ilişkileri açıklamaları, gerektiğinde KAP ve BTK; sektör yayınlarıyla birlikte. Günlük keşif `telekom-arama`, şirket sayfaları her Çarşamba (`data/sources.json`).
+- Her madde: şirket (`entity`), gelişme (`text`) ve marka, medya veya rekabet açısından anlamı (`meaning`). Türkiye faaliyetiyle bağlantısı kurulmadan global şirket haberi alınmaz. Üç şirkete eşit sayıda haber ayırmak için dolgu yapılmaz.
+
+**Kutu 5, `diger`, "Türkiye Radarında Diğer Önemli Gelişmeler".** İlk dört kutuya girmeyen ama medya profesyonelinin bilmesi gereken önemli Türkiye gelişmeleri için esnek kutu.
+- Örnek konular: tüketici davranışı ve kültürel eğilim değişimleri; perakende ve e-ticaret; izleme evrenindeki çikolata ve atıştırmalık markaları (5.2: rakip marka gelişmeleri 8 Aralık'tan itibaren bu kutuya yazılır); yeni iletişim fırsatları, etkinlikler ve beklenmedik iş birlikleri; medya ve reklam açısından sonuç doğuran teknoloji veya ekonomi gelişmeleri.
+- Genel haber akışına dönüşmez. Her maddede neden bu bültene alındığı `meaning` alanında anlaşılır olur. Diğer dört kutudaki haber burada tekrar edilmez.
+
+**Ortak kurallar.**
+- `trBoxes` her bültende tam 5 kutu içerir, sabit sırayla: `dizi`, `sinema`, `medya-reklam`, `telekom`, `diger`. Her kutuda `id`, `title` (yukarıdaki adlar), `status` (`ok`, `none`, `incomplete`), `items`, gerekirse `note`.
+- `ok`: en az bir doğrulanmış madde. Madde: `entity` (dizi, film, şirket veya konu; kutu 3 ve 5'te isteğe bağlı), `text`, `date` (gelişmenin tarihi, ISO), `published` (kaynağın yayın tarihi, ISO), `source`, `url` (https), isteğe bağlı `channel`, `release`, `meaning`, `label` (ör. "Kanal açıklaması", "Kulis", "Planlanan tarih"), `change`.
+- `none`: ilgili araştırma tamamlandı ve yeni gelişme yok. `note`: "Bu tarama döneminde önemli yeni gelişme bulunamadı." `items` boş. Yalnız ilgili kaynaklar 4.2 kapsam günlüğünde gerçekten `opened` veya arama sonucu okunmuş ise kullan.
+- `incomplete`: araştırma eksik veya kaynaklara erişilemedi. `note` bunu ve hangi kaynakların eksik olduğunu açıkça yazar. "Gelişme yok" denmez; `limitations` ile çelişmez.
+- Bir kutuda 1-5 madde hedeflenir; dolgu için eklenmez.
+- Mevcut tarama penceresi, kaynak doğrulama (4.1, 4.2, 4.3) ve tekrar önleme kuralları aynen geçerlidir. Sinema erken uyarıları gelecekteki 3-4 haftalık vizyon penceresine göre seçilir.
+- Türkçe sorgu paketi (5.8, "Bugün ne var? dağılımı") bu kutuları besler. Ek günlük sorgular: dizi (yeni dizi, final, ertelendi, sezon, ara verdi), sinema (vizyon takvimi, vizyona giriyor, fragman) ve telekom (Turkcell, Türk Telekom, Vodafone Türkiye). Kapsam günlüğünde `dizi-arama`, `sinema-vizyon-arama` ve `telekom-arama` olarak işlenir.
+- Değişmeyenler: Global ve Yaratıcı Mecra bölümleri, spor takvimi ve izlenen lig ile branşlar, maç tarih aralıkları, yayıncı teyit kuralları, Haftalık Dizi Takvimi, 2026 Medya Radar, yayın saati, otomasyon düzeni ve sitenin genel görsel tasarımı.
 
 ## 6. Haber yapısı ve editoryal standart
 
@@ -263,7 +312,7 @@ Uygun olduğunda şu bölümleri kullan; anlamlı doğrulanmış içerik yoksa k
 1. Başlık (günün gündemine göre), özet, tarama penceresi, sürüm (tam/seçki)
 1b. Radar (`attitudeRadar`)
 2. Dijital gündem şeridi (`social`, bölüm 5.6) ve Media Guru'larından Notlar paneli (`gurus`, bölüm 5.7)
-3. Türkiye: TV & Entertainment, Rakip Marka Gelişmeleri, Ajans & Marka, diğer yerel gelişmeler
+3. Türkiye (8 Aralık 2026'dan itibaren `trBoxes`, 5.9): TV Dizi Gündemi, Sinemada Yaklaşan Büyük Filmler, Türkiye Medya ve Reklam Gündemi, Telekomünikasyon Gündemi, Türkiye Radarında Diğer Önemli Gelişmeler
 3. Global
 4. Research & Reports
 5. Campaign / Case Study
@@ -279,7 +328,7 @@ Her ana haberde (22 Ekim'den itibaren) `layer` yalnız bölüm 5.8'deki 6 değer
 
 Sürüm: tam günlük kapsam araştırıldıysa `edition: "daily"`; gerçekten kısmi taramaysa `edition: "selection"` ve eksikleri `limitations` içinde açıkça yaz.
 
-JSON alan eşleşmesi: Radar `attitudeRadar` {note, items[{tag,text,basis,recurrence,refs}], alerts[{kind,text,authority,date,source,url}] (isteğe bağlı)}, kısa sinyaller `signals` [{layer,region,text,source,url,published}], ana haberde `layer`; öne çıkanlar `highlights`, Watchlist `watchlist`, eksikler `limitations`, düzeltmeler `corrections`, "Öneri:" satırı `proposal` (anlamlı öneri yoksa alanı hiç ekleme), etiketler (Kulis, Gecikmeli fakat önemli, Kanal teyitli vb.) `label`, öğrenme notu `learning`.
+JSON alan eşleşmesi: Radar `attitudeRadar` {note, items[{tag,text,basis,recurrence,refs}], alerts[{kind,text,authority,date,source,url}] (isteğe bağlı)}, kısa sinyaller `signals` [{layer,region,text,source,url,published}], Türkiye bölümü `trBoxes` [{id,title,status,note,items[{entity,channel,release,text,meaning,date,published,label,change,source,url}]}] (5 sabit kutu, 8 Aralık'tan itibaren zorunlu), ana haberde `layer`; öne çıkanlar `highlights`, Watchlist `watchlist`, eksikler `limitations`, düzeltmeler `corrections`, "Öneri:" satırı `proposal` (anlamlı öneri yoksa alanı hiç ekleme), etiketler (Kulis, Gecikmeli fakat önemli, Kanal teyitli vb.) `label`, öğrenme notu `learning`.
 
 ## 8. Yayın öncesi kalite kontrolü
 
@@ -296,6 +345,7 @@ Yayımlamadan önce kontrol et:
 - Her ana haberde somut etki (ajans, marka ve tüketici gözü), jargonsuz
 - 22 Ekim'den itibaren: her ana haberde `layer`; en az 4 katman, tek katman en fazla %40; `signals` 4-6 adet; 3 Aralık'tan itibaren ana haber dağılımı (Türkiye 4-5, global 2-4, 1 Yaratıcı Mecra); `attitudeRadar` var (`dayRead` yazılmaz); Radar'da `basis` ve `recurrence` dürüst
 - Biçim: `summary` tek cümle, `body` maddeleri en fazla 22 kelime, `action` tek somut cümle
+- Bölüm 5.9 (8 Aralık'tan itibaren): `trBoxes` 5 kutu ve sabit sırada mı; her kutunun `status` değeri kapsam günlüğüyle uyumlu mu (`none` yalnız okunmuş kaynakla); her maddede kaynak, tarih ve teyit etiketi var mı; bir gelişme tek kutuda mı; sinema maddelerinde vizyon tarihi doğrulandı mı, pencere 14-35 gün mü, tekrar var mı; dizi kutusunda kulis etiketli mi, eski duyuru yeni gibi sunulmuyor mu; `articles` içinde Türkiye haberi yok mu
 - Bölüm 4.1: TV durumu resmî kaynakla mı, maç yayıncısı resmî/iki bağımsız kaynakla mı, rakip şirket sayfaları kontrol edildi mi
 - Bölüm 4.2: `coverage/<bugün>.json` yazıldı mı; "gelişme yok" denen her yerde kaynağın durumu `opened` mı; limitations kapsam günlüğüyle çelişmiyor mu
 - Sayı kontrolü (27 Kasım 2026): başlık, `summary`, `impact`, `action`, Radar, sinyal ve `weekly` içindeki her rakam için şunları denetle: (1) kaynakta aynen geçiyor mu ve hangi cümlede; (2) tahmin/öngörü mü gerçekleşen mi (ayrı yaz, karıştırma); (3) birim, para birimi, dönem, pazar; (4) yüzde mi puan mı, yıllık mı çeyreklik mi; (5) tek ikincil kaynaksa "X'e göre" ile atfet; (6) iki kaynakta farklıysa farkı yaz. Bu kapsamın dışındaki gövde (`body`) rakamları için kaynak uyumu yeterlidir.

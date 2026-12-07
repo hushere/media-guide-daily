@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "note": "Kaynak kaydı. critical=true: o gün kapsam günlüğünde durumu zorunlu. cadence: daily (hafta içi), wed, fri. url null: doğrulanmış tam adres yok, uydurulmaz. cadence: daily, wed, fri, monthly (ayın ilk Çarşambası). tier: official, secondary, research (özgün araştırma yayıncısı), compilation (derleme), search.",
  "sources": [
   {
@@ -756,6 +756,80 @@
    "critical": false,
    "cadence": "monthly",
    "note": "E-ticaret bilgi sistemi verileri. Kullanıcı verdi (30 Kasım 2026); erişim ve ilgili bölüm ilk kullanımda arama yoluyla doğrulanacak."
+  },
+  {
+   "id": "dizi-arama",
+   "name": "Dizi gündemi aramaları",
+   "group": "dizi",
+   "url": null,
+   "tier": "search",
+   "cadence": "daily",
+   "note": "'opened' aramaların yapıldığı ve sonuç sayfalarının okunduğu anlamına gelir. Kutu 1 (PROMPT 5.9). 7 Aralık 2026.",
+   "critical": false
+  },
+  {
+   "id": "sinema-vizyon-arama",
+   "name": "Sinema vizyon aramaları",
+   "group": "sinema",
+   "url": null,
+   "tier": "search",
+   "cadence": "daily",
+   "note": "Vizyonu 14-35 gün sonra olan filmler; Box Office Türkiye, dağıtımcı ve sinema zinciri duyurularıyla teyit. Kutu 2. 7 Aralık 2026.",
+   "alternates": [
+    "sinema-boxoffice",
+    "sinema-paribu"
+   ],
+   "critical": false
+  },
+  {
+   "id": "telekom-arama",
+   "name": "Telekom şirketleri aramaları (Turkcell, Türk Telekom, Vodafone Türkiye)",
+   "group": "telekom",
+   "url": null,
+   "tier": "search",
+   "cadence": "daily",
+   "note": "'opened' aramaların yapıldığı anlamına gelir; şirket sayfası okunduğu anlamına gelmez. Kutu 4. 7 Aralık 2026.",
+   "critical": false
+  },
+  {
+   "id": "telekom-turkcell",
+   "name": "Turkcell haber merkezi",
+   "group": "telekom",
+   "url": null,
+   "tier": "official",
+   "cadence": "wed",
+   "note": "Doğrulanmış URL yok; ilk Çarşamba WebSearch ile resmî sayfa bulunup yazılır, adres uydurulmaz. 7 Aralık 2026.",
+   "critical": false
+  },
+  {
+   "id": "telekom-turktelekom",
+   "name": "Türk Telekom haber merkezi",
+   "group": "telekom",
+   "url": null,
+   "tier": "official",
+   "cadence": "wed",
+   "note": "Doğrulanmış URL yok; ilk Çarşamba WebSearch ile resmî sayfa bulunup yazılır, adres uydurulmaz. 7 Aralık 2026.",
+   "critical": false
+  },
+  {
+   "id": "telekom-vodafone",
+   "name": "Vodafone Türkiye haber merkezi",
+   "group": "telekom",
+   "url": null,
+   "tier": "official",
+   "cadence": "wed",
+   "note": "Doğrulanmış URL yok; ilk Çarşamba WebSearch ile resmî sayfa bulunup yazılır, adres uydurulmaz. 7 Aralık 2026.",
+   "critical": false
+  },
+  {
+   "id": "telekom-kap",
+   "name": "KAP (telekom şirketleri açıklamaları)",
+   "group": "telekom",
+   "url": "https://www.kap.org.tr",
+   "tier": "official",
+   "cadence": "wed",
+   "note": "Yatırımcı ilişkileri ve özel durum açıklamaları. Erişim ilk kullanımda doğrulanacak. 7 Aralık 2026.",
+   "critical": false
   }
  ]
 }

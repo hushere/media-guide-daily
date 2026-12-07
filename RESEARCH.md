@@ -80,7 +80,7 @@ Okunan: N ana haber, M kısa sinyal. Kaynak açılamayan: ...
 - [haber id] Bulgu. Kartta yazan (kısa alıntı). Kaynakta görülen + https bağlantı. Önerim.
 ## İyileştirme önerileri (zayıf yorum, dil, counterView, eksik bağlam)
 - [haber id] Bulgu. Önerim.
-## Bülten bütünü (Radar, katman dengesi, kaçırılan gelişmeler)
+## Bülten bütünü (Radar, katman dengesi, kaçırılan gelişmeler; 8 Aralık'tan itibaren `trBoxes`: beş kutu, tek kutu kuralı, sinema tekrarı, kulis etiketi, `none` ve `incomplete` doğruluğu)
 ## Sorun görmediğim haberler (id listesi)
 ```
 - Her bulgu: hangi haber, neyi gördün, hangi kaynakta (https bağlantı) ve önerin. Kaynağı açamadığın iddiayı "doğru" veya "yanlış" sayma; "doğrulanamadı" yaz.
@@ -127,6 +127,17 @@ Hafta sonu: Cumartesi ve Pazar bülten çıkmıyorsa bakılmaz; Pazartesi sabah�
 - Günü belirsiz ise `day: "Günü belirsiz"`, `tag: "yeni"` ile ilgili kanalın satırına konur.
 - Dizi yayına başlayınca `tag` alanını boş bırakarak `update` öner (Yeni Dizi notu kalkar), `status` değerini `yayinda` yap.
 - Tarih ve saati tahminle doldurma. Teyitsiz bilgiyi `belirsiz` bırak.
+
+## Türkiye beş kutu araştırması (7 Aralık 2026, kullanıcı kararı; 8 Aralık bülteninden itibaren)
+
+Türkiye haberleri artık `trBoxes` içindeki beş sabit kutuya yazılır; kutu tanımları, madde alanları ve durum kuralları PROMPT 5.9'dadır. Araştırma kutu kutu yürür:
+- **Dizi:** yeni dizi, final, erteleme, sezon, ara, gün-saat-kanal değişikliği, yapım ve kadro gelişmeleri. Günlük arama `dizi-arama`; kanal ve yapımcı açıklaması öncelikli, kulis etiketli. Haftalık Dizi Takvimi güncellemesi ayrı ve aynen sürer (aşağıdaki "TV dizi takvimi güncellemesi").
+- **Sinema:** vizyonu yaklaşık 14-35 gün sonra olan, yüksek ilgi taşıyan yerli ve yabancı filmler. Günlük arama `sinema-vizyon-arama`; Box Office Türkiye, dağıtımcı, yapımcı ve sinema zinciri duyurularıyla teyit. Önceki bültenlerin sinema kutuları okunarak tekrar önlenir. Dune 3, Aile Arasında ve Pervaneler araştırılacak adaylardır, doğrulanmış sayılmaz.
+- **Medya ve reklam:** MediaCat, Marketing Türkiye, Campaign Türkiye, Pazarlamasyon, Webrazzi ve `data/sources.json` içindeki ilgili yayınlar; özgün açıklama veya araştırmaya ulaşılır.
+- **Telekom:** günlük arama `telekom-arama` (Turkcell, Türk Telekom, Vodafone Türkiye); her Çarşamba şirket haber merkezleri, KAP ve BTK. URL'si kayıtta `null` olan şirket sayfası ilk Çarşamba arama ile bulunur ve kayda yazılır.
+- **Diğer:** perakende ve e-ticaret, tüketici ve kültürel eğilimler, çikolata ve atıştırmalık izleme evreni, beklenmedik iş birlikleri. Genel haber akışına dönüşmez.
+- Durum: araştırma tamamlandı ve gelişme yoksa kutu `none`; eksikse veya erişilemediyse `incomplete` ve nedeni yazılır. "Gelişme yok" denmez.
+- Yayın sonrası değerlendirmede (aşağıda) bu kutuların seçimi, tekrarı ve durumları da denetlenir.
 
 ## Haftalık offline mecra taraması (27 Kasım 2026, kullanıcı onaylı; her Çarşamba)
 

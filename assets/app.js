@@ -518,6 +518,45 @@
       '</section>';
   }
 
+  /* Türkiye bölümü: beş sabit tematik kutu (7 Aralık 2026, PROMPT 5.9). Yalnız b.trBoxes varsa çizilir. */
+  var TRB_MEANING = { sinema: "Neden önemli", "medya-reklam": "Sektör açısından", telekom: "Anlamı", diger: "Neden bu bültende" };
+  function trbCountdown(release, today) {
+    var r = release.split("-").map(Number), t = today.split("-").map(Number);
+    var days = Math.round((Date.UTC(r[0], r[1] - 1, r[2]) - Date.UTC(t[0], t[1] - 1, t[2])) / 864e5);
+    if (days < 0) return "Vizyona girdi";
+    if (days === 0) return "Bugün vizyonda";
+    if (days < 7) return "Vizyona " + days + " gün";
+    var w = Math.floor(days / 7), rem = days % 7;
+    return "Vizyona " + w + " hafta" + (rem ? " " + rem + " gün" : "");
+  }
+  function trItemsCount(b) {
+    return (b.trBoxes || []).reduce(function (n, x) { return n + ((x.items || []).length); }, 0);
+  }
+  function trBoxesHTML(b) {
+    var boxes = b.trBoxes;
+    if (!boxes || !boxes.length) return "";
+    var cards = boxes.map(function (bx, i) {
+      var body;
+      if (bx.status === "ok" && bx.items && bx.items.length) {
+        body = '<ul class="trb-list">' + bx.items.map(function (it) {
+          var head = (it.entity ? '<strong>' + esc(it.entity) + '</strong>' : "") +
+            (it.channel ? '<span class="pill trb-pill">' + esc(it.channel) + '</span>' : "") +
+            (it.label ? '<span class="pill trb-pill trb-label">' + esc(it.label) + '</span>' : "");
+          var rel = it.release ? '<p class="trb-rel"><b>Türkiye vizyon tarihi:</b> ' + esc(fmtDate(it.release)) + ' · ' + esc(trbCountdown(it.release, b.date)) + '</p>' : "";
+          var chg = it.change ? '<p class="trb-change"><b>Güncelleme:</b> ' + esc(it.change) + '</p>' : "";
+          var mean = it.meaning ? '<p class="trb-meaning"><b>' + esc(TRB_MEANING[bx.id] || "Anlamı") + ':</b> ' + esc(it.meaning) + '</p>' : "";
+          var foot = [it.date ? esc(fmtShort(it.date)) : "", '<a href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener">' + esc(it.source) + ' ↗</a>',
+            (it.published && it.published !== it.date) ? 'yayın ' + esc(fmtShort(it.published)) : ""].filter(Boolean).join(" · ");
+          return '<li class="trb-item">' + (head ? '<div class="trb-top">' + head + '</div>' : "") + '<p>' + esc(it.text) + '</p>' + rel + chg + mean + '<div class="trb-foot">' + foot + '</div></li>';
+        }).join("") + '</ul>';
+      } else {
+        body = '<p class="trb-empty trb-' + esc(bx.status) + '">' + (bx.status === "incomplete" ? '<span class="pill trb-pill">Araştırma eksik</span> ' : "") + esc(bx.note || "") + '</p>';
+      }
+      return '<article class="trb-box trb-' + esc(bx.id) + '" aria-labelledby="trb-' + esc(bx.id) + '"><header><span class="trb-num" aria-hidden="true">' + (i + 1) + '</span><h3 id="trb-' + esc(bx.id) + '">' + esc(bx.title) + '</h3></header>' + body + '</article>';
+    }).join("");
+    return '<section class="trboxes" id="turkiyeKutulari" aria-label="Türkiye gündemi"><div class="trb-head"><span class="eyebrow">Türkiye</span><h2>Türkiye gündemi</h2><p>Beş başlıkta kısa, kaynaklı gelişmeler. Her maddenin kaynağı ve tarihi ayrı gösterilir.</p></div><div class="trb-grid">' + cards + '</div></section>';
+  }
+
   function renderBulletin(b) {
     state.bulletin = b; state.region = "Tümü"; state.category = null;
     document.title = fmtDate(b.date) + " · Media Guide Daily";
@@ -528,9 +567,9 @@
       '<section class="hero' + (fixtures ? '' : ' no-fixtures') + '"><div class="hero-copy">' +
         '<div class="eyebrow">Daily Media Intelligence <span class="pill">' + (b.edition === "daily" ? "Günlük bülten" : "Editörün seçkisi") + '</span></div>' +
         '<h1>Gündemi oku. <em>Etkisini gör.</em></h1>' +
-        '<div class="hero-meta">' + esc(fmtDate(b.date, true)) + ' <span>·</span> ' + b.articles.length + ' gelişme</div>' +
+        '<div class="hero-meta">' + esc(fmtDate(b.date, true)) + ' <span>·</span> ' + (b.articles.length + trItemsCount(b)) + ' gelişme</div>' +
       '</div>' + dayBriefHTML(b) + '<div class="hero-row"><aside class="highlights"><h2>Bu sayıda</h2><ol>' + highlights + '</ol><p>Kaynaklı bilgi. Net planlama etkisi. <span aria-hidden="true">↗</span></p></aside>' +
-      fixtures + gurusHTML(b) + '</div></section>' + signalsHTML(b) + tvHTML(b) +
+      fixtures + gurusHTML(b) + '</div></section>' + signalsHTML(b) + tvHTML(b) + trBoxesHTML(b) +
       weeklyHTML(b) + socialHTML(b) +
       '<div class="reading-layout"><aside class="discover"><h2>Keşfet</h2><div id="filters"></div>' +
         '<div class="discover-note"><span class="eyebrow">Daha iyi kararlar için</span><p>Haberin ötesinde,<br>medya etkisine bak.</p></div></aside>' +
