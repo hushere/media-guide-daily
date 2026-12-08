@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-08",
+ "sources": {
+  "tv-atv": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Doğrudan URL izin hatası; arama sonucu ?dt= URL'si 7 Aralık eski kopyasını gösterdi, kullanılmadı"
+  },
+  "tv-now": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "İzin hatası; arama yolu denenmedi"
+  },
+  "tv-show": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Haftalık akış 7 Aralık önbelleği (7-13 Aralık); /sali alt sayfası bayat"
+  },
+  "tv-kanald": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Haftalık akış 7 Aralık önbelleği; Karakuyu 17 Aralık Perşembe 20.00"
+  },
+  "tv-star": {
+   "status": "inaccessible",
+   "error": "site_error",
+   "note": "Arama sonucu URL de client_error; art arda 3. gün"
+  },
+  "tv-trt1": {
+   "status": "opened",
+   "relevant": false,
+   "note": "Salı akışı: 20.00 Mehmed, 23.00 AEK–Galatasaray"
+  },
+  "tv-tv8": {
+   "status": "opened",
+   "relevant": false,
+   "note": "8 Aralık salı akışı: MasterChef 20.00 yeni bölüm"
+  },
+  "tv-birsen": {
+   "status": "partial",
+   "relevant": true,
+   "note": "/category/dizi/ açıldı, yalnız başlıklar; ana sayfa izin hatası"
+  },
+  "spor-tff": {
+   "status": "opened",
+   "relevant": true,
+   "note": "15. hafta programı (2026-27) okundu"
+  },
+  "spor-tbf": {
+   "status": "not_checked",
+   "note": "Denenmedi (arama bütçesi)"
+  },
+  "spor-tvf": {
+   "status": "not_checked",
+   "note": "Denenmedi (arama bütçesi)"
+  },
+  "spor-volleystation": {
+   "status": "not_checked",
+   "note": "Denenmedi (arama bütçesi)"
+  },
+  "spor-ssportplus": {
+   "status": "not_checked",
+   "note": "Denenmedi (arama bütçesi)"
+  },
+  "spor-trtspor": {
+   "status": "not_checked",
+   "note": "Denenmedi (arama bütçesi)"
+  },
+  "spor-bein": {
+   "status": "search_only",
+   "note": "Haber sayfası yalnız aramada görüldü"
+  },
+  "sektor-mediacat": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Ana sayfa site_error; etiket sayfaları ve 2 makale (Cola Turka, Ata Demirer) açıldı"
+  },
+  "sektor-marketingturkiye": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ana sayfa açıldı, başlıklar tarihsiz; makaleler açılmadı"
+  },
+  "sektor-campaigntr": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ana sayfa ve sektör kategorisi açıldı (tarihsiz başlıklar); Aralık haberi yok"
+  },
+  "sektor-rtuk-reklamkurulu": {
+   "status": "search_only",
+   "note": "Arama sonuçları eski; sayfa açılmadı"
+  },
+  "rakip-marka-arama": {
+   "status": "search_only",
+   "note": "Tek toplu sorgu; marka bazında arama yapılamadı (kontrol tamamlanamadı)"
+  },
+  "dijital-trends-tr": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Son 24 saat listesi okundu"
+  },
+  "dijital-netflix-tr": {
+   "status": "not_checked",
+   "note": "Açılmadı"
+  },
+  "global-ppcland": {
+   "status": "partial",
+   "relevant": true,
+   "note": "ITV–Roku ve NYT–Letterboxd makaleleri açıldı (önbellek)"
+  },
+  "sinema-vizyon-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Aramalar yapıldı; Pervaneler (Gazete Birlik, Posta) okundu"
+  },
+  "sinema-boxoffice": {
+   "status": "not_checked",
+   "note": "Denenmedi"
+  },
+  "sinema-paribu": {
+   "status": "not_checked",
+   "note": "Denenmedi"
+  },
+  "dizi-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Aramalar yapıldı; Milli Gazete final listeleri okundu"
+  },
+  "telekom-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Aramalar yapıldı; pencere içi yeni haber yok, Webrazzi Vodafone ve MediaCat Superonline okundu"
+  },
+  "haber-webrazzi": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Vodafone CEO makalesi okundu"
+  },
+  "haber-pazarlamasyon": {
+   "status": "search_only",
+   "note": "Yalnız aramada"
+  },
+  "haber-aa": {
+   "status": "search_only",
+   "note": "Yalnız aramada"
+  },
+  "guru-byron-sharp": {
+   "status": "partial",
+   "relevant": false,
+   "note": "marketingscience.info open-access sayfası açıldı; yeni yayın yok"
+  },
+  "guru-karen-nelson-field": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Makale sayfası açıldı, yeni yok; amplified.co ana sayfa izin hatası"
+  },
+  "guru-steven-bellman": {
+   "status": "search_only",
+   "note": "Yalnız aramayla bakıldı"
+  },
+  "guru-virginia-beal": {
+   "status": "search_only",
+   "note": "Yalnız aramayla bakıldı"
+  },
+  "guru-erica-riebe": {
+   "status": "search_only",
+   "note": "Yalnız aramayla bakıldı"
+  }
+ }
+}

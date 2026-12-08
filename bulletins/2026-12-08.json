@@ -1,0 +1,528 @@
+{
+ "date": "2026-12-08",
+ "title": "ITV, Roku'nun İngiltere reklamlarını satacak; Karakuyu 17 Aralık'ta, Pervaneler 8 Ocak'ta",
+ "summary": "Global tarafta ITV'nin Roku envanterini satması, NYT'nin Letterboxd alımı ve WFA'nın 2027 bütçe anketi öne çıkıyor. Türkiye'de Kanal D akışı Karakuyu'yu 17 Aralık'a yazdı; telekomda Superonline'ın Ata Demirer'li filmi ve Vodafone Türkiye'de CEO değişimi var.",
+ "edition": "selection",
+ "window": "7 Aralık 2026 08:10 – 8 Aralık 2026 08:15 TSİ (Claude araştırması 07:45-08:15; 6 alt ajan + 2 sayfa okuma turu)",
+ "status": "published",
+ "source": {
+  "writer": "Claude"
+ },
+ "review": {
+  "status": "approved",
+  "reviewer": "Claude",
+  "reviewedAt": "2026-12-08T08:35+03:00",
+  "summary": "Resmî/asıl yayıncıdan teyit edilen: WFA 2027 medya bütçesi anketi (wfanet.org), Kanal D haftalık akışı (7 Aralık önbelleği; Karakuyu 17 Aralık), Show TV haftalık akışı (7 Aralık önbelleği), TV8 ve TRT 1 salı akışı, TFF 15. hafta programı (tff.org), FIVB turnuva sayfası. İkincil kaynakla ve ikinci okuma turunda açılan: ITV–Roku ve NYT–Letterboxd (PPC Land; asıl basın bültenleri açılmadı), Cola Turka ve Superonline filmleri (MediaCat), Vodafone Türkiye CEO (Webrazzi), Muhtemel Aşk final iddiası (Milli Gazete, Birsen Altuntaş atfı), Pervaneler (Gazete Birlik, Posta), maç saat ve yayıncıları (Milli Gazete, Sportschau, Politikam). Açılamayan: ATV ve NOW akışı (izin), Star akışı (site hatası), Birsen Altuntaş ana sayfa, TBF/TVF/VolleyStation/S Sport/TRT Spor (denenmedi), MediaCat ana sayfa (site hatası), şirket basın sayfaları. Çıkarılan: RTÜK'ün ATV'ye 8 milyon TL cezası (Ağustos 2026 haberi, yeni değil), Meta–AB DSA ön bulgusu ve Spotify 2026 listesi (4 Aralık'ta kullanıldı), Haysiyet ve Başkalarının Hayatı finalleri (7 Aralık'ta verildi), Yeraltı kadro haberi (tam metin açılmadı), Amazon DVA+ (pencere dışı, yeni gelişme yok)."
+ },
+ "articles": [
+  {
+   "id": "itv-roku-uk-programatik-index-exchange",
+   "title": "ITV, Roku'nun İngiltere video reklam envanterini satacak; SSP ortağı Index Exchange",
+   "region": "Global",
+   "category": "Dijital & AI",
+   "layer": "Platform ve ürün",
+   "market": "Birleşik Krallık",
+   "eventDate": "7 Aralık 2026 (duyuru)",
+   "label": "Şirket duyurusu (ikincil aktarım)",
+   "summary": "ITV, Roku'nun İngiltere'deki video reklam envanterini kendi satış ekibiyle satacak; Index Exchange ITVX ve Roku için programatik SSP ortağı oldu.",
+   "body": [
+    "ITV, Index Exchange'i ITVX ve Roku envanteri için SSP ortağı seçti; kendi platformu Planet V sürüyor.",
+    "Index Exchange, Roku İngiltere envanteri için ayrı bir programatik pazar yeri kuracak.",
+    "Sıra: önce ITVX, sonra Roku; Roku envanteri ileride Planet V'ye de eklenecek.",
+    "Duyuruda başlangıç tarihi, fiyat, izleyici veya gelir hedefi yok (PPC Land: 'no start date is set')."
+   ],
+   "impact": "Ajans gözüyle: bir yayıncı, başka bir CTV platformunun envanterini kendi bayisi gibi satıyor; satın alma tarafında yayıncı ve platform envanteri tek kapıda toplanıyor. Marka gözüyle: TV kalitesinde kabul gören bir satış ekibinden CTV erişimi almak kolaylaşıyor. Veri böyle; ölçeğin ne olacağı bilinmiyor.",
+   "action": "Türkiye'de yayıncıların dijital ve CTV envanterini nasıl paketlediğini sorun; ortak satış veya SSP üzerinden programatik erişim teklifleri isteyin.",
+   "counterView": "Haber İngiltere'ye özgü ve takvimsiz; ITV'nin reklam geliri düşerken (PPC Land'in aktardığı 3. çeyrek -%8) yeni gelir arayışı olarak da okunabilir. Asıl ortak basın bülteni açılamadı, olgular ikincil aktarıma dayanıyor.",
+   "sources": [
+    {
+     "name": "PPC Land • ITV sets up shop selling Roku's UK video ads",
+     "url": "https://ppc.land/itv-sets-up-shop-selling-rokus-uk-video-ads/",
+     "published": "7 Aralık 2026, 20.20 UTC",
+     "country": "ABD/AB",
+     "language": "İngilizce"
+    }
+   ]
+  },
+  {
+   "id": "nyt-letterboxd-330-milyon-dolar",
+   "title": "New York Times, film topluluğu Letterboxd'ı 330 milyon dolara alıyor",
+   "region": "Global",
+   "category": "Ajans & Marka",
+   "layer": "Reklam pazarı ve para",
+   "market": "Global",
+   "eventDate": "7 Aralık 2026 (duyuru); kapanış 2027 1. çeyrek bekleniyor",
+   "label": "Şirket duyurusu (ikincil aktarım)",
+   "summary": "NYT, yaklaşık 35 milyon üyeli film inceleme ve listeleme topluluğu Letterboxd'ı 330 milyon dolar nakitle satın almayı kabul etti.",
+   "body": [
+    "Bedel 330 milyon dolar nakit; earn-out yok, olağan kapanış düzeltmeleri var.",
+    "Letterboxd'ın yaklaşık 35 milyon üyesi var; kapanış düzenleyici onaya bağlı, 2027 1. çeyrekte bekleniyor.",
+    "Satıcılar: %60 payla Tiny (2023'te 60 milyon dolar değerlemeyle almıştı) ve kurucu ortaklar.",
+    "Duyuru reklam, veri kullanımı veya üyelik ücretinde değişiklikten söz etmiyor."
+   ],
+   "impact": "Ajans gözüyle: haber yayıncıları abonelik paketini oyun, yemek, spor ve şimdi film topluluğuyla genişletiyor; bu, ilgi alanı bazlı ve kayıtlı kullanıcı verisiyle reklam satma kapasitesini büyütüyor. Tüketici gözüyle: film konuşmaları sosyal medyadan niş topluluklara kayıyor.",
+   "action": "Sinema ve dizi kampanyalarında genel sosyal medyanın yanında niş film/dizi topluluklarını (yerli platformlar dahil) erişim listesine ekleyin.",
+   "counterView": "Alımın reklam ürünü planı açıklanmadı; değer NYT'nin abonelik stratejisi için olabilir. Kaynak PPC Land aktarımı; NYT'nin kendi duyurusu bu sabah açılmadı. Türkiye'ye doğrudan etkisi yok.",
+   "sources": [
+    {
+     "name": "PPC Land • New York Times to buy film site Letterboxd for $330 million",
+     "url": "https://ppc.land/new-york-times-to-buy-film-site-letterboxd-for-330-million/",
+     "published": "7 Aralık 2026, 20.12 UTC",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ]
+  },
+  {
+   "id": "wfa-ebiquity-2027-medya-butceleri-anketi",
+   "title": "WFA/Ebiquity: 2027'de medya bütçesini artıracak küresel pazarlamacı oranı %37'ye geriledi",
+   "region": "Global",
+   "category": "Ölçüm & Araştırma",
+   "layer": "Reklam pazarı ve para",
+   "market": "Global (16 pazar; Türkiye adı geçmiyor)",
+   "eventDate": "3 Aralık 2026 (yayın)",
+   "label": "Gecikmeli fakat önemli",
+   "summary": "WFA ve Ebiquity anketinde 2027'de bütçe artırmayı planlayan küresel pazarlamacı oranı %37'ye düştü (2026: %46, 2025: %49); %22'si kesinti planlıyor.",
+   "body": [
+    "Küresel pazarlamacılar: %37 artış, %22 kesinti planlıyor; artış oranı 2026'da %46, 2025'te %49'du.",
+    "Yerel pazarlamacılar: %44 artış, %22 kesinti planlıyor.",
+    "Örneklem: 67 küresel pazarlamacı ve 16 pazarda 739 yerel yanıt; tam pazar listesi sayfada yok.",
+    "Küresel pazarlamacıların %31'i performans kanallarının payını artıracak; bu kanallar 2026 bütçesinin %28'i."
+   ],
+   "impact": "Veri böyle: büyük reklamverenlerin çoğu hâlâ artış planlıyor ama oran üç yıldır düşüyor. Bizim okumamız: 2027 pazarlıklarında reklamveren tarafı daha temkinli ve performans kanallarına kaymaya hazır; marka iletişimi bütçesi savunma gerektirecek.",
+   "action": "2027 planlarında marka ve performans bütçe ayrımını gerekçesiyle yazın; bütçe kesintisi senaryosu için öncelik sırası hazırlayın.",
+   "counterView": "Anket niyet ölçer, gerçekleşen harcama değil. Türkiye'nin 16 pazar içinde olup olmadığı sayfada görünmüyor; Türkiye eğilimi gibi okunmamalı. 3 Aralık yayını bu bültenin penceresi dışında, ilk kez veriliyor.",
+   "sources": [
+    {
+     "name": "WFA • Signs of slowing investment in media for 2027",
+     "url": "https://wfanet.org/mediabudgets",
+     "published": "3 Aralık 2026",
+     "country": "Belçika (küresel dernek)",
+     "language": "İngilizce"
+    },
+    {
+     "name": "MediaPost • WFA: Media planning sentiment declines for third year",
+     "url": "https://www.mediapost.com/publications/article/419835/wfa-media-planning-sentiment-declines-for-third-y.html",
+     "published": "Aralık 2026 (sayfada tarih yok)",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ]
+  },
+  {
+   "id": "yaratici-mecra-eon-the-ad-break",
+   "title": "Yaratıcı Mecra: E.ON 'The Ad Break' – TV, radyo ve gazetede elektrik kesintisi",
+   "region": "Global",
+   "category": "Yaratıcı Mecra",
+   "layer": "Marka ve kampanya",
+   "market": "İsveç",
+   "eventDate": "Kasım 2025",
+   "label": "Vaka",
+   "summary": "E.ON İsveç, reklam kuşağında, radyo spotlarında ve gazete sayfalarında 'kesinti' yaratarak enerjiye bağımlılığı mecranın kendisiyle gösterdi: 'Enerji durursa İsveç durur.'",
+   "body": [
+    "Marka E.ON; ajans BBDO Nordics, medya Mediaplus ile; İsveç, Kasım 2025.",
+    "TV: gıda markası Zeta ile ortak spot normal başlıyor, birkaç saniye siyaha kesiliyor, sonra mesaj geliyor.",
+    "Radyo spotları mesajın ortasında sessizliğe düşüyor; büyük gazetelerde yarım kalmış sayfa görünümlü ilanlar yer aldı.",
+    "DOOH da kullanıldı; kaynaklarda kanal, yerleşim veya sonuç verisi yok."
+   ],
+   "impact": "Ajans gözüyle: fikir, mecranın beklenen akışını bozarak dikkat topluyor; izleyici 'yayın mı koptu' diye ekrana dönüyor. Aynı fikrin TV, radyo ve basında kendi diliyle uygulanması mecra karmasını tek bir mekanizmaya bağlıyor.",
+   "action": "Ürünün yokluğunu anlatan markalarda (enerji, internet, atıştırmalık 'mola'sı) reklam kuşağında kısa kesinti veya sessizlik kurgusunu yayıncıyla teknik olarak test edin.",
+   "counterView": "Sonuç verisi açıklanmadı. Kesinti fikri daha önce bu bültende yer alan 'Netherlands Goes Dark' ve ITV sessiz kuşağına yakın; tekrar etkisi düşük olabilir. Siyah ekran yayıncı ve düzenleyici kurallarına takılabilir, izleyici kanal değiştirebilir.",
+   "learning": "Mecra kesintisi: reklam, mecranın sıradan akışını kısa süre bozarak mesajı deneyime çeviriyor. Tartışma: Bu fikir hangi markanın 'olmazsa ne olur' anlatısına uyarlanabilir?",
+   "sources": [
+    {
+     "name": "Marketing Report • E.ON highlights energy dependence with media blackouts",
+     "url": "https://marketingreport.one/creation/e.on-highlights-energy-dependence-with-media-blackouts.html",
+     "published": "18 Kasım 2025",
+     "country": "İsveç",
+     "language": "İngilizce"
+    },
+    {
+     "name": "MarComm News • E.ON The Ad Break",
+     "url": "https://marcommnews.com/?p=87288",
+     "published": "17 Kasım 2025",
+     "country": "İsveç",
+     "language": "İngilizce"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  {
+   "layer": "Düzenleme ve sektör",
+   "region": "Global",
+   "text": "Nielsen, DoubleVerify'ı 2,15 milyar dolara (hisse başına 13,60 dolar nakit) satın almayı tamamladı; DoubleVerify adıyla bağımsız çalışacak, borsadan çıkıyor.",
+   "source": "TheWrap",
+   "url": "https://www.thewrap.com/industry-news/deals-ma/nielsen-doubleverify-acquisition-closed-billions/",
+   "published": "2026-11-30"
+  }
+ ],
+ "trBoxes": [
+  {
+   "id": "dizi",
+   "title": "TV Dizi Gündemi",
+   "status": "ok",
+   "items": [
+    {
+     "entity": "Karakuyu",
+     "text": "Kanal D'nin haftalık akış sayfası diziyi '17 Aralık Perşembe 20.00' ile listeliyor; perşembe kuşağında Haysiyet'in yerine geçmesi bekleniyor.",
+     "date": "2026-12-17",
+     "published": "2026-12-07",
+     "source": "Kanal D • Yayın akışı",
+     "url": "https://www.kanald.com.tr/yayin-akisi",
+     "channel": "Kanal D",
+     "label": "Kanal akışı",
+     "meaning": "Aralık ortasında Kanal D perşembe prime time'ında yeni dizi başlangıcı; sezon başı reklam fiyatları ve ilk hafta konumlanması için izlenmeli."
+    },
+    {
+     "entity": "Muhtemel Aşk",
+     "text": "Dizinin 26. bölümde, 17 Aralık Perşembe final yapacağı yazıldı; Show TV veya yapım şirketi açıklama yapmadı.",
+     "date": "2026-12-17",
+     "published": "2026-12-04",
+     "source": "Milli Gazete (Birsen Altuntaş atfı)",
+     "url": "https://www.milligazete.com.tr/muhtemel-ask-26-bolum-final-mi-dizi-kac-bolum-surecek-ikinci-sezon-olacak-mi",
+     "channel": "Show TV",
+     "label": "Kulis",
+     "meaning": "Show TV perşembe 20.00 kuşağı Aralık ortasında boşalabilir; aynı gece Kanal D'de Karakuyu başlıyor. Kanal teyidi bekleyin."
+    }
+   ]
+  },
+  {
+   "id": "sinema",
+   "title": "Sinemada Yaklaşan Büyük Filmler",
+   "status": "ok",
+   "items": [
+    {
+     "entity": "Pervaneler",
+     "text": "Ata Demirer'in yazıp oynadığı, Hakan Algül'ün yönettiği BKM yapımı komedinin afişi ve fragmanı yayımlandı; vizyon 8 Ocak 2027. Dağıtımcı belirtilmedi.",
+     "date": "2026-12-04",
+     "published": "2026-12-04",
+     "source": "Gazete Birlik; Posta",
+     "url": "https://www.gazetebirlik.com/kultur-sanat/ata-demirerden-cifte-mujde-pervaneler-filminin-fragmani-ve-afisi-yayinlandi/1126383",
+     "release": "2027-01-08",
+     "label": "Planlanan tarih",
+     "meaning": "Tanınmış oyuncu-yönetmen ikilisiyle yılbaşı sonrasının ilk büyük yerli komedi adayı; aile ve geniş kitle için sinema reklamı ve ortaklık fırsatı. Gişe beklentisi için veri yok."
+    }
+   ]
+  },
+  {
+   "id": "medya-reklam",
+   "title": "Türkiye Medya ve Reklam Gündemi",
+   "status": "ok",
+   "items": [
+    {
+     "entity": "Cola Turka",
+     "text": "Cola Turka, Beşiktaş ile yenilenen sponsorluk kapsamında Barış Manço'nun 'Kara Sevda'sını tezahürat olarak yorumlayan 'Bizimkisi Kara Sevda!' filmini yayımladı; ajans Jüpiter, yönetmen Ali Ardıç.",
+     "date": "2026-12-04",
+     "published": "2026-12-04",
+     "source": "MediaCat",
+     "url": "https://mediacat.com/cola-turka-ve-besiktas-yeniden-bir-arada/",
+     "label": "Gecikmeli fakat önemli",
+     "meaning": "Kulüp sponsorluğu taraftar diliyle reklam filmine çevriliyor; markanın 2005-2010 forma sponsorluğu mirası kullanılıyor. Yeni anlaşmanın kapsamı (forma, branş) açıklanmadı."
+    }
+   ]
+  },
+  {
+   "id": "telekom",
+   "title": "Telekomünikasyon Gündemi",
+   "status": "ok",
+   "items": [
+    {
+     "entity": "Turkcell Superonline",
+     "text": "SüperFiber kampanyasında Ata Demirer, ünlülerin korumalığını yapan 'Hami' karakterini oynuyor; teklif 1000 Mbps fiberde 14 ay taahhütle ilk 2 ay ücretsiz. Ajans Rafineri, yönetmen Hakan Algül.",
+     "date": "2026-12-04",
+     "published": "2026-12-04",
+     "source": "MediaCat",
+     "url": "https://mediacat.com/ata-demirerli-yeni-reklam-filmi/",
+     "label": "Gecikmeli fakat önemli",
+     "meaning": "Fiber rekabetinde ünlü yüz ve karakter odaklı TV iletişimi sürüyor; Ata Demirer aynı dönemde Pervaneler filmiyle de görünür olacak."
+    },
+    {
+     "entity": "Vodafone Türkiye",
+     "text": "Vodafone Türkiye CFO'su Hana Jalel Milesi 1 Ocak 2027'den itibaren CEO oluyor; Engin Aksoy aynı tarihte Vodafone Grubu Avrupa Pazarları CEO'su olarak Grup İcra Kurulu'na katılıyor.",
+     "date": "2026-12-03",
+     "published": "2026-12-03",
+     "source": "Webrazzi",
+     "url": "https://webrazzi.com/2026/12/03/vodafone-turkiye-nin-yeni-ceo-su-hana-jalel-milesi-oldu",
+     "label": "Gecikmeli fakat önemli",
+     "meaning": "Üst yönetim değişimi 2027 marka, ajans ve medya önceliklerinde yeniden değerlendirme anlamına gelebilir; iletişim stratejisi açıklaması izlenmeli."
+    }
+   ]
+  }
+ ],
+ "attitudeRadar": {
+  "note": "Günün haberlerinden okunan sinyaller; tek kaynaklı olanlar İşaret'tir. Anket niyettir, gerçekleşen harcama değildir.",
+  "items": [
+   {
+    "tag": "temkinli bütçe 2027",
+    "text": "WFA anketinde bütçe artıracak küresel pazarlamacı oranı üç yıldır düşüyor (%49→%46→%37); performans kanallarına kayma isteği öne çıkıyor.",
+    "basis": "Veri",
+    "recurrence": "Tekrar ediyor",
+    "refs": [
+     "wfa-ebiquity-2027-medya-butceleri-anketi"
+    ]
+   },
+   {
+    "tag": "CTV envanter birleşmesi",
+    "text": "ITV, Roku'nun İngiltere envanterini kendi satış ekibiyle satacak; yayıncı ve platform envanteri tek satış kapısında toplanıyor.",
+    "basis": "İşaret",
+    "recurrence": "Yeni",
+    "refs": [
+     "itv-roku-uk-programatik-index-exchange"
+    ]
+   },
+   {
+    "tag": "sezon sonu boşlukları",
+    "text": "Aralık ortasında perşembe prime time'ında bir final iddiası (Muhtemel Aşk) ve bir yeni başlangıç (Karakuyu) aynı geceye denk geliyor.",
+    "basis": "İşaret",
+    "recurrence": "Tekrar ediyor"
+   }
+  ]
+ },
+ "social": {
+  "window": "8 Aralık 2026 sabahı (Google Trends son 24 saat); YouTube 1 Aralık yıl sonu yazısı",
+  "note": "Arama hacmi ve platform listesidir; erişim veya reklam etkisi ölçümü değildir. Netflix Türkiye haftalık listesi ve Google Year in Search 2026 Türkiye bu sabah alınamadı.",
+  "items": [
+   {
+    "platform": "Google",
+    "type": "Arama trendi",
+    "title": "10 aralık a101 2026",
+    "market": "Türkiye",
+    "metric": "10 B+ arama (Google Trends)",
+    "whyItMatters": "Perakende aktüel kampanya takvimi aramada; indirim günleri etrafında dijital ve satış noktası iletişimi yoğunlaşıyor.",
+    "url": "https://trends.google.com/trending?geo=TR&hours=24",
+    "source": "Google Trends Türkiye",
+    "published": "2026-12-08"
+   },
+   {
+    "platform": "Google",
+    "type": "Arama trendi",
+    "title": "Sömestr tatili ne zaman 2027",
+    "market": "Türkiye",
+    "metric": "5 B+ arama (Google Trends)",
+    "whyItMatters": "Aileler Ocak tatilini planlıyor; ara tatil dönemi sinema, seyahat ve aile kampanyaları için takvim sinyali.",
+    "url": "https://trends.google.com/trending?geo=TR&hours=24",
+    "source": "Google Trends Türkiye",
+    "published": "2026-12-08"
+   },
+   {
+    "platform": "YouTube",
+    "type": "Yıl sonu listesi",
+    "title": "YouTube 2026 yıl sonu listeleri (ABD): içerik üreticileri, şarkılar, podcast'ler",
+    "market": "Global, Türkiye'de henüz yok",
+    "whyItMatters": "Platformun yıl sonu listesi yalnız ABD için; Türkiye listesi çıkarsa yerel üretici seçimi için referans olur.",
+    "url": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/",
+    "source": "YouTube Blog",
+    "published": "2026-12-01"
+   }
+  ]
+ },
+ "matchesWindow": "8-13 Aralık 2026",
+ "matches": [
+  {
+   "date": "2026-12-08",
+   "time": "16:00",
+   "sport": "Kadın voleybolu",
+   "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo)",
+   "home": "NEC Kawasaki",
+   "away": "Eczacıbaşı Dynavit",
+   "broadcaster": null,
+   "source": "https://www.politikam.com/vakifbank-eczacibasi-kulupler-dunya-sampiyonasi-2026",
+   "note": "Saat tek ikincil kaynak (Politikam); FIVB turnuva günlerini teyit ediyor, saat ve yayıncı vermiyor."
+  },
+  {
+   "date": "2026-12-08",
+   "time": "19:30",
+   "sport": "Kadın voleybolu",
+   "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo)",
+   "home": "VakıfBank",
+   "away": "Zhetysu",
+   "broadcaster": null,
+   "source": "https://www.politikam.com/vakifbank-eczacibasi-kulupler-dunya-sampiyonasi-2026",
+   "note": "Saat tek ikincil kaynak (Politikam); yayıncı bulunamadı."
+  },
+  {
+   "date": "2026-12-08",
+   "time": "23:00",
+   "sport": "Futbol",
+   "competition": "UEFA Şampiyonlar Ligi, lig aşaması 6. hafta",
+   "home": "AEK",
+   "away": "Galatasaray",
+   "broadcaster": "TRT 1 / Tabii",
+   "source": "https://www.trt1.com.tr/yayin-akisi",
+   "note": "TRT 1 resmî akışında 23.00."
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:00",
+   "sport": "Kadın voleybolu",
+   "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo)",
+   "home": "VakıfBank",
+   "away": "Al Ahly",
+   "broadcaster": null,
+   "source": "https://www.politikam.com/vakifbank-eczacibasi-kulupler-dunya-sampiyonasi-2026",
+   "note": "Tek ikincil kaynak (Politikam)."
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:00",
+   "sport": "Basketbol",
+   "competition": "EuroCup, C Grubu 9. hafta",
+   "home": "Tofaş",
+   "away": "JL Bourg",
+   "broadcaster": null,
+   "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/uleb-euro-cup/ma12322216/tofas-sk_jl-bourg/blitztabelle",
+   "note": "Saat Sportschau 18.00 CET'ten; yayıncı bulunamadı."
+  },
+  {
+   "date": "2026-12-09",
+   "time": null,
+   "sport": "Basketbol",
+   "competition": "EuroCup, 9. hafta",
+   "home": "Maxima Roma",
+   "away": "Türk Telekom",
+   "broadcaster": null,
+   "source": "https://turismoroma.it/en/node/179556",
+   "note": "Roma kaynağı 20.30 diyor ama saat dilimi belirtmiyor (yerel saatse TSİ 22.30); teyitsiz."
+  },
+  {
+   "date": "2026-12-09",
+   "time": "23:00",
+   "sport": "Futbol",
+   "competition": "UEFA Şampiyonlar Ligi, lig aşaması 6. hafta",
+   "home": "LASK",
+   "away": "Fenerbahçe",
+   "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+   "source": "https://www.milligazete.com.tr/lask-linz-fenerbahce-maci-hangi-gun-saat-kacta-9-aralik-sampiyonlar-ligi-trt-1-yayin-bilgileri",
+   "note": "Milli Gazete TRT 1 diyor; 9 Aralık resmî akışı açılmadı, kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "02:30",
+   "sport": "Kadın voleybolu",
+   "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo)",
+   "home": "Osasco",
+   "away": "Eczacıbaşı Dynavit",
+   "broadcaster": null,
+   "source": "https://www.politikam.com/vakifbank-eczacibasi-kulupler-dunya-sampiyonasi-2026",
+   "note": "9'u 10'a bağlayan gece; tek ikincil kaynak (Politikam)."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "19:30",
+   "sport": "Kadın voleybolu",
+   "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo)",
+   "home": "Eczacıbaşı Dynavit",
+   "away": "Alianza Lima",
+   "broadcaster": null,
+   "source": "https://www.politikam.com/vakifbank-eczacibasi-kulupler-dunya-sampiyonasi-2026",
+   "note": "Tek ikincil kaynak (Politikam)."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:45",
+   "sport": "Futbol",
+   "competition": "UEFA Konferans Ligi, lig aşaması",
+   "home": "Trabzonspor",
+   "away": "Jablonec",
+   "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+   "source": "https://sportscafe.in/football/live/international/uefa-europa-conference-league/tra-vs-jab-6728332/match-details",
+   "note": "Saat SportsCafe 17.45 GMT; UEFA sayfası eşleşmeyi doğruluyor, saat vermiyor. Kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:45",
+   "sport": "Basketbol",
+   "competition": "THY EuroLeague, 16. hafta",
+   "home": "Fenerbahçe Beko",
+   "away": "Anadolu Efes",
+   "broadcaster": "S Sport / S Sport Plus",
+   "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386021/fenerbahce_anadolu-efes/blitztabelle",
+   "note": "Saat Sportschau 18.45 CET'ten; kanal ayrımı maç bazında teyitsiz.",
+   "tags": [
+    "Derbi"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "time": "23:00",
+   "sport": "Futbol",
+   "competition": "UEFA Avrupa Ligi, lig aşaması 6. hafta",
+   "home": "Bayer Leverkusen",
+   "away": "Beşiktaş",
+   "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+   "source": "https://www.milligazete.com.tr/bayer-leverkusen-besiktas-maci-ne-zaman-hangi-kanalda",
+   "note": "Milli Gazete TRT 1 'bekleniyor' diyor; kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "23:00",
+   "sport": "Kadın voleybolu",
+   "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo)",
+   "home": "VakıfBank",
+   "away": "Sesi Bauru",
+   "broadcaster": null,
+   "source": "https://www.politikam.com/vakifbank-eczacibasi-kulupler-dunya-sampiyonasi-2026",
+   "note": "Tek ikincil kaynak (Politikam)."
+  },
+  {
+   "date": "2026-12-11",
+   "time": "19:00",
+   "sport": "Basketbol",
+   "competition": "THY EuroLeague, 16. hafta",
+   "home": "Dubai Basketball",
+   "away": "Beşiktaş",
+   "broadcaster": "S Sport / S Sport Plus",
+   "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386036/dubai-basketball_besiktas-jk/blitztabelle",
+   "note": "Saat Sportschau 17.00 CET'ten; kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-12",
+   "time": "19:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 15. hafta",
+   "home": "Eyüpspor",
+   "away": "Galatasaray",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.tff.org/Default.aspx?hafta=15&pageId=198",
+   "note": "TFF 15. hafta programı; kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-13",
+   "time": "19:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 15. hafta",
+   "home": "Fenerbahçe",
+   "away": "Trabzonspor",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.tff.org/Default.aspx?hafta=15&pageId=198",
+   "note": "TFF 15. hafta programı; kanal ayrımı maç bazında teyitsiz."
+  }
+ ],
+ "highlights": [
+  "ITV, Roku'nun İngiltere video envanterini satacak; Index Exchange SSP ortağı (başlangıç tarihi yok).",
+  "WFA/Ebiquity: 2027'de bütçe artıracak küresel pazarlamacı oranı %37'ye geriledi.",
+  "Kanal D akışı Karakuyu'yu 17 Aralık Perşembe 20.00'e yazdı; Pervaneler 8 Ocak'ta vizyonda."
+ ],
+ "watchlist": [
+  "Karakuyu 17 Aralık ve Muhtemel Aşk finali: Kanal D ve Show TV resmî duyurusu.",
+  "Haysiyet (10 Aralık) ve Başkalarının Hayatı (12 Aralık) finalleri: kanal teyidi hâlâ yok.",
+  "Hamal (ATV) 15 Aralık başlangıcı: yalnız ikincil kaynak.",
+  "Omnicom Media/Magna Aralık küresel reklam tahmini henüz görülmedi.",
+  "Vodafone Türkiye'de yeni CEO'nun iletişim ve ajans öncelikleri."
+ ],
+ "limitations": [
+  "Seçki: pencere içinde (7 Aralık 08:10 sonrası) doğrulanmış Türkiye gelişmesi az; Türkiye kutularındaki maddelerin çoğu 3-4 Aralık tarihli ve önceki bültenlerde sayfaları açılamadığı için verilememişti ('Gecikmeli fakat önemli').",
+  "Kontrol tamamlanamadı: rakip marka izleme (14 şirket için marka bazında arama yapılamadı; şirket sayfaları çarşamba turunda). 'Rakip gelişmesi yok' denemez.",
+  "Kontrol tamamlanamadı: Türkiye düzenleme ve yayın yasağı taraması (RTÜK ve Reklam Kurulu sayfaları açılmadı; arama sonuçları eski). Yayın yasağı/mücbir durum için iki bağımsız kaynak bulunamadı.",
+  "Kontrol tamamlanamadı: dijital platformlar ve spor yayın hakları (pencere içi haber bulunamadı; sayfalar çoğunlukla açılmadı).",
+  "TV tablosu: ATV ve NOW akışı izin hatası, Star akışı site hatası; bu kanalların kayıtları ilerletilmedi. Menekşe 7 Aralık'ta programlıydı; yayına girdiğinin teyidi bulunamadı. Kanal D ve Show TV haftalık akışları 7 Aralık önbelleğinden.",
+  "Spor: TBF, TVF, VolleyStation, S Sport Plus, TRT Spor denenmedi. Sultanlar Ligi 13. hafta tarih/saatleri ve CEV maçları bulunamadı (kontrol tamamlanamadı). FIVB saatleri tek ikincil kaynak. Gaziantep FK–Beşiktaş 14 Aralık 20.00 (TFF) panel döneminin dışında.",
+  "Media Guru: marketingscience.info ve Karen Nelson-Field makale sayfası açıldı, yeni yayın yok; amplified.co ana sayfası izin hatası, dergiler yalnız aramayla bakıldı (kontrol tamamlanamadı). Panel eklenmedi.",
+  "Kısa sinyaller 1 adet (hedef 4-6): pencere içinde doğrulanabilen ek kısa gelişme bulunamadı. Global ana haberlerde asıl basın bültenleri (ITV, NYT) açılmadı; olgular PPC Land aktarımına dayanıyor.",
+  "Netflix Türkiye haftalık listesi ve Google Year in Search 2026 Türkiye alınamadı."
+ ],
+ "corrections": [
+  "7 Aralık devir notunda 'Ata Demirer'li reklam filmi' Cola Turka ile birlikte anılıyordu; MediaCat'e göre Ata Demirer'li film Turkcell Superonline SüperFiber kampanyasına ait, Cola Turka filmiyle ilgisi yok (bu bülten kutularında ayrı verildi)."
+ ]
+}

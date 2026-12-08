@@ -1,7 +1,7 @@
 {
  "title": "Haftalık Dizi Takvimi",
- "updated": "2026-12-07",
- "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (son kontrol 7 Aralık 2026; Kanal D haftalık ve cuma, NOW haftalık, TV8 pazartesi akışı açıldı; Star açılamadı; açılmayan kayıtların checked tarihi ilerletilmedi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
+ "updated": "2026-12-08",
+ "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (son kontrol 8 Aralık 2026; Kanal D ve Show TV haftalık akışı (7 Aralık önbelleği), TV8 ve TRT 1 salı akışı açıldı; ATV, Star ve NOW açılamadı; açılmayan kayıtların checked tarihi ilerletilmedi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
  "channels": [
   "ATV",
   "KANAL D",
@@ -72,7 +72,7 @@
    "title": "Uzak Şehir",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "source": "https://www.kanald.com.tr/yayin-akisi"
   },
   {
@@ -82,7 +82,7 @@
    "status": "yayinda",
    "time": "20.00",
    "start": "2026-12-01",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "source": "https://www.kanald.com.tr/yayin-akisi"
   },
   {
@@ -91,7 +91,7 @@
    "title": "Haysiyet",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "source": "https://www.kanald.com.tr/yayin-akisi"
   },
   {
@@ -100,7 +100,7 @@
    "title": "Beyaz'la Joker",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "source": "https://www.kanald.com.tr/yayin-akisi/cuma"
   },
   {
@@ -109,7 +109,7 @@
    "title": "Güller ve Günahlar",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "source": "https://www.kanald.com.tr/yayin-akisi"
   },
   {
@@ -118,17 +118,19 @@
    "title": "Daha 17",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "source": "https://www.kanald.com.tr/yayin-akisi"
   },
   {
    "channel": "KANAL D",
-   "day": "Günü belirsiz",
+   "day": "Perşembe",
    "title": "Karakuyu",
    "status": "kanal-teyitli",
    "tag": "yeni",
-   "checked": "2026-12-07",
-   "source": "https://www.kanald.com.tr/yayin-akisi"
+   "checked": "2026-12-08",
+   "source": "https://www.kanald.com.tr/yayin-akisi",
+   "time": "20.00",
+   "start": "2026-12-17"
   },
   {
    "channel": "STAR TV",
@@ -163,7 +165,7 @@
    "title": "Sevdan Bir Ateş",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-03",
+   "checked": "2026-12-08",
    "source": "https://www.showtv.com.tr/yayin-akisi"
   },
   {
@@ -172,7 +174,7 @@
    "title": "Muhtemel Aşk",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-04",
+   "checked": "2026-12-08",
    "source": "https://www.showtv.com.tr/yayin-akisi/persembe"
   },
   {
@@ -181,7 +183,7 @@
    "title": "Kızılcık Şerbeti",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-04",
+   "checked": "2026-12-08",
    "source": "https://www.showtv.com.tr/yayin-akisi/cuma"
   },
   {
@@ -190,7 +192,7 @@
    "title": "Güldür Güldür Show",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-12-04",
+   "checked": "2026-12-08",
    "source": "https://www.showtv.com.tr/yayin-akisi/cumartesi"
   },
   {
@@ -207,7 +209,7 @@
    "day": "Pazartesi",
    "title": "Menekşe",
    "status": "kanal-teyitli",
-   "checked": "2026-12-03",
+   "checked": "2026-12-08",
    "source": "https://www.showtv.com.tr/dizi/fragman/menekse-7-aralik-pazartesi-show-tvde-basliyor/136419",
    "time": "16.30",
    "start": "2026-12-07"
@@ -263,7 +265,7 @@
    "day": "Salı",
    "title": "Mehmed: Fetihler Sultanı",
    "status": "yayinda",
-   "checked": "2026-11-25",
+   "checked": "2026-12-08",
    "source": "https://www.trt1.com.tr/yayin-akisi",
    "time": "20.00",
    "air": "tkr"
@@ -310,7 +312,7 @@
    "title": "MasterChef Türkiye",
    "status": "yayinda",
    "time": "20.00",
-   "checked": "2026-11-04",
+   "checked": "2026-12-08",
    "source": "https://www.tv8.com.tr/yayin-akisi/03-11-2026"
   },
   {
@@ -365,9 +367,9 @@
    "status": "kanal-teyitli",
    "time": "23.00",
    "air": "mac",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "source": "https://www.milligazete.com.tr/aek-galatasaray-maci-sifresiz-mi-tabiiden-izlenir-mi-8-aralik-mac-saati-ve-yayin-kanallari",
-   "note": "TRT duyurusu haber kaynaklı; resmî akış açılmadı"
+   "note": "TRT 1 resmî akışında 23.00 (8 Aralık)"
   }
  ]
 }
