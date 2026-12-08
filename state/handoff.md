@@ -1,10 +1,10 @@
 # Devir notu (bir sonraki çalışmanın hafızası)
 
-Son güncelleme: 8 Aralık 2026 08:35, Claude (bülten 2026-12-08)
+Son güncelleme: 8 Aralık 2026 08:00, Claude (bülten 2026-12-08)
 
 ## 1. Pencere
 - **25 Kasım 2026 (kullanıcı kararı):** Proje 16-25 Kasım arası donduruldu, bu arada bülten çıkmadı. Yeni bülten **16-25 Kasım arasını tek tek taramaz**: pencere **24 Kasım 2026 08:00 TSİ**'den bugünkü kesime kadardır. Daha eski gelişmeleri yalnız hâlâ güncel ve önemliyse tek maddede an, `limitations` içine "16-24 Kasım taranmadı (proje donduruldu)" yaz. İlk bülten 25 Kasım (çarşamba) elle başlatıldı, 26 Kasım'dan itibaren zamanlanmış görev devam eder.
-- **Son bülten: 2026-12-08 (salı)** | Claude, 6 alt ajan + 2 web-fetch turu; **ilk trBoxes bülteni**: 4 article (global 3, yaratıcı 1) + 4 Türkiye kutusu (dizi 2, sinema 1, medya-reklam 1, telekom 2) + 1 sinyal + 16 maç + social (3), gurus yok, **seçki**; bilgi kesimi **8 Aralık 2026 08:15 TSİ**. **9 Aralık çarşamba penceresi buradan başlar** (çarşamba: 14 şirket + telekom şirket sayfaları + KAP + araştırma kuruluşları + offline mecra turu).
+- **Son bülten: 2026-12-08 (salı)** | Claude, 6 alt ajan + 2 web-fetch turu; **ilk trBoxes bülteni**: 4 article (global 3, yaratıcı 1) + 4 Türkiye kutusu (dizi 2, sinema 1, medya-reklam 1, telekom 2) + 1 sinyal + 16 maç + social (3), gurus yok, **seçki**; bilgi kesimi **8 Aralık 2026 07:55 TSİ**. **9 Aralık çarşamba penceresi buradan başlar** (çarşamba: 14 şirket + telekom şirket sayfaları + KAP + araştırma kuruluşları + offline mecra turu).
 - 2026-12-07 (pazartesi) | 8 ana + 4 sinyal + 16 maç + social (2), seçki; kesim 7 Aralık 08:10.
 - 2026-12-04 (cuma) | Claude, 6 alt ajan + 1 web-fetch teyit turu (5/5 açıldı); 9 ana (Türkiye 5, global 3, yaratıcı 1) + 4 sinyal + 12 maç + social (4) + gurus (1, System1/Ebiquity) + weekly, **seçki**; bilgi kesimi **4 Aralık 2026 08:15 TSİ**. **7 Aralık pazartesi penceresi buradan başlar** (pazartesi: TV haftası tam kontrol).
 - 2026-12-03 (perşembe) | Claude, 6 alt ajan + 1 web-fetch teyit turu; 7 ana (Türkiye 4, global 2, yaratıcı 1) + 5 sinyal + 9 maç + social (5, global), gurus yok, **seçki**; bilgi kesimi **3 Aralık 2026 08:10 TSİ**. **4 Aralık cuma penceresi buradan başlar** (cuma: sinema, weekly, konu odaklı guru, açılma oranı kontrolü).
