@@ -1,7 +1,7 @@
 {
  "title": "Haftalık Dizi Takvimi",
- "updated": "2026-12-08",
- "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (son kontrol 8 Aralık 2026; Kanal D ve Show TV haftalık akışı (7 Aralık önbelleği), TV8 ve TRT 1 salı akışı açıldı; ATV, Star ve NOW açılamadı; açılmayan kayıtların checked tarihi ilerletilmedi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
+ "updated": "2026-12-09",
+ "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (9 Aralık 2026: resmî akışların hiçbiri açılamadı; yalnız TRT 1 çarşamba maç kaydı ikincil derlemeyle eklendi, diğer kayıtların checked tarihi ilerletilmedi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
  "channels": [
   "ATV",
   "KANAL D",
@@ -362,14 +362,14 @@
   },
   {
    "channel": "TRT 1",
-   "day": "Salı",
-   "title": "AEK - Galatasaray",
+   "day": "Çarşamba",
+   "title": "LASK - Fenerbahçe",
    "status": "kanal-teyitli",
    "time": "23.00",
    "air": "mac",
-   "checked": "2026-12-08",
-   "source": "https://www.milligazete.com.tr/aek-galatasaray-maci-sifresiz-mi-tabiiden-izlenir-mi-8-aralik-mac-saati-ve-yayin-kanallari",
-   "note": "TRT 1 resmî akışında 23.00 (8 Aralık)"
+   "checked": "2026-12-09",
+   "source": "https://ilkses.com.tr/genel/9-aralik-2026-carsamba-tv-yayin-akisi-bugun-hangi-kanalda-ne-var-470466",
+   "note": "TRT 1 akışında 23.00 (ikincil derleme)"
   }
  ]
 }

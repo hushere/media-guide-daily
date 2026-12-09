@@ -1,0 +1,648 @@
+{
+  "date": "2026-12-09",
+  "title": "AB bulut devlerini DMA'ya aldı, Dentsu 2027'de dijitalin %70'i aştığını öngörüyor, RTÜK Susuz Yaz'ı incelemeye aldı",
+  "summary": "AB, AWS ve Azure'u DMA kapsamında ilk bulut kapı bekçisi ilan etti. Dentsu 2027 için %6,3 büyüme ve dijitalde %71 pay öngörüyor; Nielsen dört birime ayrıldı. Türkiye'de RTÜK, Kanal D'nin yeni dizisi Susuz Yaz hakkında inceleme başlattı.",
+  "edition": "selection",
+  "window": "8 Aralık 2026 07:55 – 9 Aralık 2026 08:15 TSİ (Claude araştırması 07:45-08:15; 6 alt ajan + 4 sayfa okuma turu)",
+  "status": "published",
+  "source": {
+    "writer": "Claude"
+  },
+  "review": {
+    "status": "approved",
+    "reviewer": "Claude",
+    "reviewedAt": "2026-12-09T08:40+03:00",
+    "summary": "Asıl yayıncıdan okunan: Meta Newsroom (Avustralya bir yıl güncellemesi), Dentsu Aralık tahmin raporu (PDF, MediaPost kopyası), MediaCat ana sayfası ve Garanti BBVA haberi, Marketing Türkiye ana sayfası ve haberleri (Luppo, A101, NielsenIQ, iyzico), Netflix Türkiye haftalık dizi listesi, Google Trends Türkiye (tarih göreli). İkincil kaynakla: AWS/Azure DMA kararı (PPC Land; Komisyon bülteni açılmadı), Nielsen yapılanması (Radio Ink, TVNewsCheck), Susuz Yaz RTÜK incelemesi ve iki kulis (Birsen Altuntaş), IKEA vakası (Campaign Middle East), maç saatleri (Sportschau, Milli Gazete, Politikam, Voleybol Aktüel). Açılamayan: 7 kanalın resmî akışı (Kanal D izin, diğerleri arama sonucunda çıkmadı), TFF/TBF/TVF/VolleyStation/S Sport Plus/beIN/TRT Spor (izin), 6 rakip şirket sayfası (izin), telekom basın odaları, RTÜK. Çıkarılan: RTÜK'ün ATV cezası (Ağustos 2026), TFF–beIN 1,7 milyar $ (30 Kasım, tutar çelişkili), Türk Telekom erişilebilirlik duyurusu (2 Aralık, düşük önem), Colors of Marketing (2025 sayfası), Madison and Wall rakamı ayrı kart olarak (kaynaklar çelişiyor), YouTube Recap (1 Aralık)."
+  },
+  "articles": [
+    {
+      "id": "aws-azure-dma-ilk-bulut-kapi-bekcisi",
+      "title": "AB, AWS ve Azure'u DMA kapsamında ilk bulut 'kapı bekçisi' ilan etti; altı ay uyum süresi",
+      "region": "Global",
+      "category": "Dijital & AI",
+      "layer": "Düzenleme ve sektör",
+      "market": "Avrupa Birliği",
+      "eventDate": "8 Aralık 2026 (Komisyon kararı)",
+      "label": "Resmî karar (ikincil aktarım)",
+      "summary": "Avrupa Komisyonu 8 Aralık'ta Amazon Web Services ve Microsoft Azure'u Dijital Piyasalar Yasası kapsamında kapı bekçisi bulut hizmeti olarak belirledi.",
+      "body": [
+        "Komisyon, AWS ve Azure'u DMA kapsamındaki ilk bulut kapı bekçisi hizmetleri olarak belirledi.",
+        "Şirketlerin DMA yükümlülüklerine tam uyum için altı ayı var; PPC Land'e göre süre 8 Haziran 2027'de doluyor.",
+        "Sayısal eşikler karşılanmadı; Komisyon nitel değerlendirmeyle karar verdi. Soruşturmalar Kasım 2025'te açılmıştı.",
+        "İhlalde ceza dünya cirosunun %10'una, tekrarında %20'ye kadar çıkabiliyor.",
+        "Kapı bekçisi hizmet sayısı 23'ten 25'e çıktı; bulut sektörüne dönük üçüncü soruşturma sürüyor."
+      ],
+      "impact": "Ajans gözüyle: reklam, ölçüm ve veri temiz odalarının çalıştığı bulutlarda sağlayıcı değiştirme ve birlikte çalışabilirlik kuralları sıkılaşıyor. Veri bu; reklam pazarına etkisi doğrudan değil, bizim okumamız orta vadede ad tech maliyet ve taşınabilirlik tarafında.",
+      "action": "AB verisi işleyen ad tech, CDP ve ölçüm sağlayıcılarınıza bulut bağımlılığını ve veri taşınabilirlik planlarını sorun.",
+      "counterView": "Karar Türkiye'yi doğrudan bağlamıyor; Komisyon karar metinlerini henüz yayımlamadı. Bulut kuralları reklam bütçesinden çok BT maliyetlerini etkiler.",
+      "sources": [
+        {
+          "name": "PPC Land • Amazon's AWS and Microsoft's Azure face EU gatekeeper rules in six months",
+          "url": "https://ppc.land/amazons-aws-and-microsofts-azure-face-eu-gatekeeper-rules-in-six-months/",
+          "published": "8 Aralık 2026, 19.15 UTC",
+          "country": "AB",
+          "language": "İngilizce"
+        },
+        {
+          "name": "Avrupa Komisyonu • Basın bülteni IP/26/2704 (PPC Land bağlantısı; bu sabah açılmadı)",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704",
+          "published": "8 Aralık 2026, 09.00 CET",
+          "country": "AB",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://ppc.land/content/images/2026/12/eu-dma-aws-azure-first-cloud-gatekeepers-six-months-city-hanging-from-two-clouds-inspector-tags.jpg",
+        "alt": "İki buluta asılı şehir illüstrasyonu",
+        "credit": "PPC Land",
+        "sourceUrl": "https://ppc.land/amazons-aws-and-microsofts-azure-face-eu-gatekeeper-rules-in-six-months/"
+      }
+    },
+    {
+      "id": "dentsu-2027-reklam-tahmini-yuzde-6-3",
+      "title": "Dentsu: küresel reklam harcaması 2026'da %6,5, 2027'de %6,3 büyüyecek; dijital ilk kez %70'i geçiyor",
+      "region": "Global",
+      "category": "Ölçüm & Araştırma",
+      "layer": "Reklam pazarı ve para",
+      "market": "Global",
+      "eventDate": "2 Aralık 2026 (rapor); tahmin",
+      "label": "Gecikmeli fakat önemli",
+      "summary": "Dentsu'nun Aralık tahminine göre küresel reklam harcaması 2027'de %6,3 artışla 1,16 trilyon dolara çıkacak; artışın neredeyse tamamı dijitalden gelecek.",
+      "body": [
+        "Tahmin: 2026'da %6,5 artışla yaklaşık 1,09 trilyon $, 2027'de %6,3 artışla 1,16 trilyon $.",
+        "PPC Land'e göre 2026 tahmini Mayıs'taki %5,0'dan %6,5'e yükseltildi.",
+        "Dijital 2027'de 828 milyar $ ile toplamın %71,4'ü; 2027'deki artışın %96,3'ü dijitalden.",
+        "Retail media 2027'de %12,9 artışla 196,7 milyar $; CTV %6,9 artışla 46,4 milyar $.",
+        "Karşılaştırma: WPP Media 2027 için %8,5 (7 Aralık sayısı), Madison and Wall Digiday'e göre %6,9."
+      ],
+      "impact": "Veri: üç tahminci 2027 için %6-8,5 aralığında büyüme görüyor ve artışın neredeyse tamamı dijitale yazılıyor. Bizim okumamız: yayın TV bütçesi korunsa bile ek para retail media, sosyal ve CTV'ye gidecek; pazarlıkta bu ayrışma kullanılabilir.",
+      "action": "2027 planında artış payını kanallara dağıtırken Dentsu ve WPP Media senaryolarını yan yana koyun; retail media'yı ayrı satırda izleyin.",
+      "counterView": "Rakamlar tahmindir ve Eylül 2026 kuruna dayanır; tahminciler kapsam ve siyasi reklam varsayımıyla ayrışıyor. Madison and Wall'un 2027 rakamı Digiday'de %6,9, MediaPost'ta %6,0; asıl rapor açılmadı. Açılan kaynaklarda Türkiye kırılımı yok.",
+      "sources": [
+        {
+          "name": "Dentsu • Global Ad Spend Forecasts, December 2026 (PDF, MediaPost kopyası)",
+          "url": "https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf",
+          "published": "Aralık 2026 (duyuru 2 Aralık)",
+          "country": "Global",
+          "language": "İngilizce"
+        },
+        {
+          "name": "PPC Land • Dentsu raises its 2026 ad growth forecast to 6.5%",
+          "url": "https://ppc.land/dentsu-raises-its-2026-ad-growth-forecast-to-6-5-after-a-year-of-spectacle/",
+          "published": "7 Aralık 2026, 22.44 UTC",
+          "country": "ABD/AB",
+          "language": "İngilizce"
+        },
+        {
+          "name": "Digiday • Social and search are set to rise in 2027 even as global ad spending cools",
+          "url": "https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools",
+          "published": "7 Aralık 2026, 05.01 UTC",
+          "country": "ABD",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://ppc.land/content/images/size/w1200/2026/12/dentsu-global-ad-spend-forecast-2027-digital-70-percent-fairground-coin-machine.jpg",
+        "alt": "Dentsu tahmini için jetonlu oyun makinesi illüstrasyonu",
+        "credit": "PPC Land",
+        "sourceUrl": "https://ppc.land/dentsu-raises-its-2026-ad-growth-forecast-to-6-5-after-a-year-of-spectacle/"
+      }
+    },
+    {
+      "id": "meta-avustralya-16-yas-siniri-bir-yil",
+      "title": "Avustralya'da 16 yaş sınırının ilk yılı: Meta 1,53 milyon hesaba erişimi kaldırdı",
+      "region": "Global",
+      "category": "Dijital & AI",
+      "layer": "Medya tüketimi ve izleyici",
+      "market": "Avustralya",
+      "eventDate": "7 Aralık 2026 (Meta güncellemesi); yasak 10 Aralık 2025'ten beri",
+      "label": "Gecikmeli fakat önemli",
+      "summary": "Meta, Avustralya'daki 16 yaş altı sosyal medya yasağının ilk yılında Facebook ve Instagram'da 1,53 milyonu aşkın hesaba erişimi kaldırdığını açıkladı.",
+      "body": [
+        "Meta: 30 Kasım 2026 itibarıyla Avustralya'da 1.530.000'i aşkın hesaba erişim kaldırıldı.",
+        "Dağılım: Instagram 1.059.000, Facebook 477.000; 500 binden fazlası 4-11 Aralık 2025'teki ilk haftada.",
+        "SBS'nin aktardığı eSafety değerlendirmesi: 16 yaş altında hesap sahipliği %52,4'ten %42,1'e indi.",
+        "Aynı değerlendirmede son dört haftada kısıtlı bir platformu kullanma oranı %85,9'dan %81,5'e geriledi.",
+        "eSafety beş platformu inceledi, ceza kesilmedi; yasaya iki Yüksek Mahkeme itirazı var (SBS)."
+      ],
+      "impact": "Veri: hesaplar kapanıyor ama gençlerin büyük kısmı platformlara hâlâ erişiyor, kullanım yalnız birkaç puan düştü. Bizim okumamız: yaş sınırı hedeflenebilir genç kitleyi ve ölçüm havuzunu daraltıyor; erişim ebeveyn hesaplarına, oturumsuz izlemeye ve kapsam dışı mecralara kayabilir.",
+      "action": "Türkiye'deki 15 yaş sınırı düzenlemesine hazırlık olarak genç hedefli planlarda yaş hedeflemesine bağımlılığı ve alternatif mecraları gözden geçirin.",
+      "counterView": "Meta'nın sayısı kaldırılan hesap sayısıdır, tekil kişi değildir. eSafety'nin bir yıllık resmî raporu açılmadı; oranlar SBS aktarımı. Newcastle Üniversitesi anketinde gençlerin yaklaşık %86'sının hâlâ kısıtlı bir platforma girmesi etkinin sınırlı olduğunu gösterebilir.",
+      "sources": [
+        {
+          "name": "Meta Newsroom • One-year update on Meta's compliance with Australia's social media ban",
+          "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+          "published": "7 Aralık 2026, 03.33 UTC",
+          "country": "Avustralya",
+          "language": "İngilizce"
+        },
+        {
+          "name": "SBS News • One year on, Australia's social media ban faces its biggest test",
+          "url": "https://www.sbs.com.au/news/article/one-year-on-australias-social-media-ban-faces-its-biggest-test/pblq7fjdv",
+          "published": "6 Aralık 2026, 18.32 UTC",
+          "country": "Avustralya",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://assets.sbs.com.au/dims4/default/331104a/2147483647/strip/true/crop/1920x1080+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe6%2Ff6%2F646b95f54863b48512847b97a714%2Fgfx-041226-social-media-ban-one-year-on-header.png",
+        "alt": "Sosyal medya yasağının birinci yılı başlık grafiği",
+        "credit": "SBS News",
+        "sourceUrl": "https://www.sbs.com.au/news/article/one-year-on-australias-social-media-ban-faces-its-biggest-test/pblq7fjdv"
+      }
+    },
+    {
+      "id": "nielsen-dort-birime-ayrildi-dv",
+      "title": "Nielsen dört birime ayrıldı: ölçüm Nielsen'de, reklamveren araçları DV çatısında",
+      "region": "Global",
+      "category": "Ölçüm & Araştırma",
+      "layer": "Platform ve ürün",
+      "market": "Global (ABD merkezli)",
+      "eventDate": "7 Aralık 2026 (şirket duyurusu)",
+      "label": "Gecikmeli fakat önemli",
+      "summary": "Nielsen, DoubleVerify alımının ardından yeni çatı şirket Nielsen Co. altında ölçüm, reklamveren araçları, içerik verisi ve yapay zekâ için dört ayrı birim kurdu.",
+      "body": [
+        "Nielsen Holdings 7 Aralık'ta çatı şirket Nielsen Co. altında dört iş birimi kurduğunu açıkladı; CEO Karthik Rao.",
+        "Nielsen (ölçüm) CEO'su Amilcar Perez; DV (eski DoubleVerify) CEO'su Mark Zagorski.",
+        "Radio Ink'e göre DV; Nielsen ONE, Gracenote Ads, Ad Intel, Nielsen Sports ve Marketing Cloud'u devralıyor.",
+        "Diğer birimler: içerik metaverisi Gracenote (Jon Carpenter) ve yapay zekâ odaklı Jascent (Jared Grusd).",
+        "Yapılanma, 30 Kasım'da tamamlanan yaklaşık 2,15 milyar $'lık DoubleVerify alımının ardından geldi (8 Aralık sayısı)."
+      ],
+      "impact": "Ajans gözüyle: izleyici ölçümü ile doğrulama ve planlama araçları ayrı şirketlerde, ama aynı çatı altında; 'ölçen ve doğrulayan aynı grup' tartışması büyüyebilir. Marka gözüyle: Nielsen ONE ve Ad Intel gibi ürünlerin muhatabı değişiyor.",
+      "action": "Nielsen veya DoubleVerify ürünlerini kullanan ekipler sözleşme muhatabını, veri akışını ve ürün yol haritasını yeni yapı için yazılı teyit etsin.",
+      "counterView": "Etkinlik tarihi, Nielsen Audio'nun yeri ve Türkiye'deki yapıya etkisi açıklanmadı. Bilgiler ticari yayınların şirket açıklaması aktarımına dayanıyor; asıl basın bülteni açılmadı.",
+      "sources": [
+        {
+          "name": "Radio Ink • Nielsen Splits Into Four, Putting Ratings Under New CEO",
+          "url": "https://radioink.com/2026/12/07/nielsen-co-restructuring-amilcar-perez-ceo-dv-radio-ratings/",
+          "published": "7 Aralık 2026, 14.15 UTC",
+          "country": "ABD",
+          "language": "İngilizce"
+        },
+        {
+          "name": "TVNewsCheck • Nielsen Restructures Into Four Businesses After DoubleVerify Deal",
+          "url": "https://tvnewscheck.com/business/article/nielsen-restructures-into-four-businesses-after-doubleverify-deal/",
+          "published": "7 Aralık 2026, 16.13 UTC",
+          "country": "ABD",
+          "language": "İngilizce"
+        },
+        {
+          "name": "PPC Land • Nielsen splits in four as Google hires to bring ads into the Gemini app",
+          "url": "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/",
+          "published": "8 Aralık 2026, 06.20 UTC",
+          "country": "ABD/AB",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://ppc.land/content/images/size/w1200/2026/12/nielsen-split-four-units-google-gemini-app-ads-sawn-ratings-meter-speech-bubble-price-tag.jpg",
+        "alt": "Dörde bölünmüş reyting ölçer illüstrasyonu",
+        "credit": "PPC Land",
+        "sourceUrl": "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/"
+      }
+    },
+    {
+      "id": "yaratici-mecra-ikea-prompted-catalogue",
+      "title": "Yaratıcı Mecra: IKEA Alsulaiman 'Prompted Catalogue' – katalog sayfası hem ölçü cetveli hem yapay zekâ komutu",
+      "region": "Global",
+      "category": "Yaratıcı Mecra",
+      "layer": "Marka ve kampanya",
+      "market": "Suudi Arabistan, Bahreyn",
+      "eventDate": "Aralık 2026",
+      "label": "Vaka (tek ticari yayın kaynağı)",
+      "summary": "IKEA Alsulaiman basılı kataloğunu tek bir sayfaya indirdi: sayfa odada ölçek referansı oluyor, üzerindeki komut yapay zekâyla oda tasarımı ve ürün listesi üretiyor.",
+      "body": [
+        "Marka IKEA Alsulaiman; ajans McCann MENA ve McCann Spain; Suudi Arabistan ve Bahreyn, Aralık 2026.",
+        "Katalog 16,4 x 16,4 cm'lik tek sayfaya dönüştü; sayfa yere konup oda onunla birlikte fotoğraflanıyor.",
+        "Fotoğraf, sayfadaki 992 kelimelik komutla bir yapay zekâ aracına yükleniyor; stil, bütçe, oda ve hane soruluyor.",
+        "Araç oda görselleştirmesi ve gerçek IKEA ürünlerinden alışveriş listesi veriyor; komut aylık güncelleniyor.",
+        "Sonuç verisi açıklanmadı."
+      ],
+      "impact": "Mecra gözüyle: basılı sayfa okunan bir reklam değil, fiziksel bir araç (ölçek + komut taşıyıcı) olarak kullanılıyor; basın, dijital deneyimin giriş kapısına dönüşüyor. Dikkat, sayfanın elde tutulup kullanılmasından geliyor.",
+      "action": "Ambalajı veya basın ilanını bir araca çevirmeyi test edin: tarif ya da paylaşım fikri üreten komutlu atıştırmalık ambalajı gibi.",
+      "counterView": "Tek ticari yayın kaynağı var; resmî vaka sayfası, dağıtım ölçeği ve sonuç yok. Kullanıcının dış bir yapay zekâ aracına komut taşıması sürtünme yaratır, çıktının kalitesi markanın kontrolünde değildir.",
+      "learning": "Mecra aracı: basılı sayfa fiziksel bir işlev (ölçek, şablon) üstlenince reklam deneyime dönüşür. Tartışma: Bu fikir hangi markanın ambalajına veya dergi ilanına uyarlanabilir?",
+      "sources": [
+        {
+          "name": "Campaign Middle East • IKEA Alsulaiman uses AI to reimagine its traditional catalogue",
+          "url": "https://campaignme.com/ikea-alsulaiman-uses-ai-to-reimagine-its-traditional-catalogue/",
+          "published": "1 Aralık 2026",
+          "country": "BAE / Orta Doğu",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://campaignme.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-4.37.01-PM.png",
+        "alt": "IKEA Alsulaiman komutlu katalog sayfası",
+        "credit": "Campaign Middle East / IKEA Alsulaiman",
+        "sourceUrl": "https://campaignme.com/ikea-alsulaiman-uses-ai-to-reimagine-its-traditional-catalogue/"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "layer": "Platform ve ürün",
+      "region": "Global",
+      "text": "Google, Aralık 2026 spam güncellemesini 8 Aralık 08.29 UTC'de başlattı; tüm dillerde, panoya göre bir hafta, LinkedIn'e göre iki hafta sürebilir.",
+      "source": "PPC Land (Google Search Status Dashboard aktarımı)",
+      "url": "https://ppc.land/googles-december-spam-update-one-week-on-its-dashboard-two-on-linkedin/",
+      "published": "2026-12-08"
+    },
+    {
+      "layer": "Platform ve ürün",
+      "region": "Global",
+      "text": "PPC Land'e göre Google DeepMind, Gemini uygulamasına reklam getirmek için mühendislik direktörü arayan bir iş ilanı yayımladı.",
+      "source": "PPC Land",
+      "url": "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/",
+      "published": "2026-12-08"
+    },
+    {
+      "layer": "Medya tüketimi ve izleyici",
+      "region": "Global",
+      "text": "Google, Insights Finder'ı 'YouTube Insights' olarak yeniledi; uygun reklamveren ve ajanslar 3 Aralık'tan itibaren trend, creator ve kitle içgörüsüne erişiyor.",
+      "source": "PPC Land (Google duyurusu aktarımı)",
+      "url": "https://ppc.land/google-turns-insights-finder-into-youtube-insights-for-advertisers/",
+      "published": "2026-12-05"
+    },
+    {
+      "layer": "Platform ve ürün",
+      "region": "Global",
+      "text": "Meta, Android uygulama reklamlarında 28 günlük uygulama içi harcamaya göre optimizasyonu 2 Aralık'tan itibaren uygun tüm kampanyalara açtı; iOS'ta test sürüyor.",
+      "source": "PPC Land (Meta duyurusu aktarımı)",
+      "url": "https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/",
+      "published": "2026-12-03"
+    }
+  ],
+  "trBoxes": [
+    {
+      "id": "dizi",
+      "title": "TV Dizi Gündemi",
+      "status": "ok",
+      "items": [
+        {
+          "entity": "Susuz Yaz",
+          "channel": "Kanal D",
+          "text": "RTÜK, şikâyetler üzerine Ay Yapım imzalı dizi hakkında 6112 sayılı Kanun kapsamında inceleme başlattığını açıkladı; dizinin 2. bölümü aynı akşam akıştaydı.",
+          "date": "2026-12-08",
+          "published": "2026-12-08",
+          "source": "Birsen Altuntaş (RTÜK açıklaması aktarımı)",
+          "url": "https://www.birsenaltuntas.com/dizi/susuz-yaz-hakkinda-rtuk-inceleme-baslatti/80156/",
+          "label": "RTÜK açıklaması (ikincil aktarım)",
+          "meaning": "İnceleme yaptırıma dönüşürse içerik, yayın saati veya reklam kuşağı etkilenebilir; yeni başlayan prime time dizisinde sponsorluk ve ürün yerleştirme riski izlenmeli."
+        },
+        {
+          "entity": "Adı açıklanmayan NGM dizisi",
+          "channel": "ATV",
+          "text": "Engin Akyürek'in NGM ile anlaştığı ve ATV'de yayınlanacak yeni dizinin başrolünde olacağı yazıldı; yönetmen Cem Karcı, çekimler Urla'da.",
+          "date": "2026-12-08",
+          "published": "2026-12-08",
+          "source": "Birsen Altuntaş",
+          "url": "https://www.birsenaltuntas.com/dizi/engin-akyurek-atvnin-yeni-iddiali-dizisiyle-ekrana-donuyor/80145/",
+          "label": "Kulis",
+          "meaning": "ATV'ye yıldız oyunculu yeni prime time dizisi hazırlığı; ad, gün ve başlangıç tarihi yok, plan için erken."
+        },
+        {
+          "entity": "Aziz İstanbul",
+          "channel": "TRT 1",
+          "text": "Primo Film yapımı, Engin Altan Düzyatan'lı dizinin Ocak'ta çarşamba akşamları yayınlanmasının planlandığı yazıldı; TRT 1 açıklaması yok.",
+          "date": "2026-12-09",
+          "published": "2026-12-09",
+          "source": "Birsen Altuntaş",
+          "url": "https://www.birsenaltuntas.com/dizi/burak-hakki-aziz-istanbul-dizisinde/80160/",
+          "label": "Kulis",
+          "change": "Yeni: Ocak ve çarşamba planı (dizi 4 Aralık sayısında kısa sinyal olarak geçmişti)",
+          "meaning": "Gerçekleşirse Ocak'ta çarşamba prime time'ında Show TV ve NOW dizileriyle doğrudan rekabet; kanal teyidi bekleyin."
+        }
+      ]
+    },
+    {
+      "id": "medya-reklam",
+      "title": "Türkiye Medya ve Reklam Gündemi",
+      "status": "ok",
+      "items": [
+        {
+          "entity": "Garanti BBVA Kirala",
+          "text": "Garanti BBVA, iPhone Kirala hizmeti için Aras Bulut İynemli'li reklam filmini yayımladı; kreatif La Casa İstanbul, yönetmen Aytuğ Üngör.",
+          "date": "2026-12-08",
+          "published": "2026-12-08",
+          "source": "MediaCat",
+          "url": "https://mediacat.com/aras-bulut-iynemliden-yeni-reklam/",
+          "label": "Marka duyurusu",
+          "meaning": "Banka, telefon kiralamayı aylık ödeme ve sigortayla ünlü yüzlü video filmle anlatıyor; yılbaşı öncesi teknoloji ve finans kategorilerinde reklam yoğunluğu sinyali. Mecra planı açıklanmadı."
+        }
+      ]
+    },
+    {
+      "id": "diger",
+      "title": "Türkiye Radarında Diğer Önemli Gelişmeler",
+      "status": "ok",
+      "items": [
+        {
+          "entity": "Luppo",
+          "text": "Luppo, pazartesi temalı kampanyası kapsamında İstanbul'daki 500T otobüs hattında sabah yolcularının koltuklarına sandviç kek bıraktı; tepkiler kameraya alındı.",
+          "date": "2026-12-08",
+          "published": "2026-12-08",
+          "source": "Marketing Türkiye",
+          "url": "https://www.marketingturkiye.com.tr/haberler/pazartesi-lupposu-500tde/",
+          "label": "Marka kampanyası",
+          "meaning": "İzleme evrenindeki atıştırmalık kategorisinde toplu taşımada ambient sampling ve sosyal içerik; Kasım'daki ;untold imzalı manifesto filminin devamı. Sonuç verisi yok."
+        },
+        {
+          "entity": "A101",
+          "text": "A101; Kapıda, Ekstra, Artı ve Pati hizmetlerini 'A101 Tek Uygulama'da birleştirdi; şirkete göre aylık ortalama 10 milyon kullanıcı, 13.500'ü aşkın mağaza.",
+          "date": "2026-12-08",
+          "published": "2026-12-08",
+          "source": "Marketing Türkiye; MediaCat",
+          "url": "https://www.marketingturkiye.com.tr/haberler/a101-dort-dijital-hizmetini-tek-uygulamada-birlestirdi/",
+          "label": "Şirket açıklaması",
+          "meaning": "Tek hesapta toplanan alışveriş verisi, indirim marketlerinde uygulama içi reklam ve perakende medyası için zemin olabilir (bizim okumamız; şirket reklam ürünü açıklamadı)."
+        },
+        {
+          "entity": "NielsenIQ Tüketici Beklentileri 2027",
+          "text": "Türkiye'de tüketicilerin %49'u finansal durumunun kötüleştiğini söylüyor; NielsenIQ satış verisinde FMCG premium segmentin değer payı 1,4 puan artışla %36,3.",
+          "date": "2026-12-06",
+          "published": "2026-12-06",
+          "source": "Marketing Türkiye (NielsenIQ)",
+          "url": "https://www.marketingturkiye.com.tr/haberler/arastirma/ekonomik-baski-tuketiciyi-iki-uca-savurdu-premium-yukseliyor-orta-segment-eriyor/",
+          "label": "Gecikmeli fakat önemli",
+          "meaning": "Orta segment eriyor (ana akım payı %46,9, -1,1 puan); markalar ya fiyat avantajı ya belirgin premium gerekçe sunmalı. Anket (31 ülke, 21 bin+ kişi) ile perakende ölçümü ayrı verilerdir."
+        },
+        {
+          "entity": "iyzico Kasım verisi",
+          "text": "iyzico: Kasım'da Sanal POS'ta günlük ortalama 1,06 milyon başarılı işlem; işlem sayısı yıllık %43,7, işlem hacmi %59 arttı.",
+          "date": "2026-12-06",
+          "published": "2026-12-06",
+          "source": "Marketing Türkiye (iyzico açıklaması)",
+          "url": "https://www.marketingturkiye.com.tr/haberler/kasimda-online-alisverisin-gunluk-ortalamasi-106-milyon-isleme-ulasti/",
+          "label": "Gecikmeli fakat önemli",
+          "meaning": "Kasım indirim döneminde online talebin güçlü kaldığına işaret; veri yalnız iyzico ağına aittir, pazar geneli değildir ve nominal TL hacmi enflasyonu içerir."
+        }
+      ]
+    }
+  ],
+  "attitudeRadar": {
+    "note": "Günün haberlerinden okunan sinyaller; tek kaynaklı olanlar İşaret'tir. Tahmin gerçekleşen harcama değildir.",
+    "items": [
+      {
+        "tag": "genç kitleye yaş sınırı",
+        "text": "Avustralya'da ilk yılda 1,53 milyon hesap kapandı ama gençlerin çoğu platformlara hâlâ erişiyor; yaş sınırı hedeflemeyi daraltıyor, kullanımı daha az.",
+        "basis": "Veri",
+        "recurrence": "Yeni",
+        "refs": [
+          "meta-avustralya-16-yas-siniri-bir-yil"
+        ]
+      },
+      {
+        "tag": "2027 artışı dijitalde",
+        "text": "Dentsu, WPP Media ve Madison and Wall 2027 için %6-8,5 büyüme öngörüyor; Dentsu'ya göre artışın %96,3'ü dijitalden.",
+        "basis": "İşaret",
+        "recurrence": "Yeni",
+        "refs": [
+          "dentsu-2027-reklam-tahmini-yuzde-6-3"
+        ]
+      },
+      {
+        "tag": "ölçüm ve doğrulama tek çatıda",
+        "text": "Nielsen ölçümü ayrı birimde tutarken reklamveren araçlarını DV'de topluyor; para birimi ve doğrulama aynı grupta.",
+        "basis": "İşaret",
+        "recurrence": "Yeni",
+        "refs": [
+          "nielsen-dort-birime-ayrildi-dv"
+        ]
+      },
+      {
+        "tag": "fiyat çıpası",
+        "text": "Türkiye'de FMCG'de premium payı artarken orta segment eriyor (NielsenIQ); tüketici ya indirime ya belirgin premiuma yöneliyor.",
+        "basis": "Veri",
+        "recurrence": "Tekrar ediyor"
+      }
+    ]
+  },
+  "social": {
+    "window": "8-9 Aralık 2026 (Google Trends son 24 saat, tarih sayfada göreli); Netflix 30 Kasım-6 Aralık haftası; TikTok 4 Aralık duyurusu",
+    "note": "Arama hacmi ve platform sıralamasıdır; erişim veya reklam etkisi ölçümü değildir. Google Trends listesinin tarihi sayfada yalnız 'saat önce' olarak görünüyor; siyasi ve kişisel trendler alınmadı.",
+    "items": [
+      {
+        "platform": "Google",
+        "type": "Arama trendi",
+        "title": "galatasaray",
+        "market": "Türkiye",
+        "metric": "1 Mn+ arama (Google Trends)",
+        "whyItMatters": "Şampiyonlar Ligi gecesi (AEK–Galatasaray) Türkiye'nin dijital ilgisinin ana ekseni; maç çevresi dijital envanteri için talep sinyali.",
+        "url": "https://trends.google.com/trending?geo=TR",
+        "source": "Google Trends Türkiye",
+        "published": "2026-12-09"
+      },
+      {
+        "platform": "Google",
+        "type": "Arama trendi",
+        "title": "aek - galatasaray puan durumları",
+        "market": "Türkiye",
+        "metric": "100 B+ arama (Google Trends)",
+        "whyItMatters": "Maç sonrası puan durumu aramaları ikinci ekran davranışını gösteriyor; skor ve sonuç sayfalarında kısa süreli yoğunluk (bizim okumamız).",
+        "url": "https://trends.google.com/trending?geo=TR",
+        "source": "Google Trends Türkiye",
+        "published": "2026-12-09"
+      },
+      {
+        "platform": "Netflix",
+        "type": "Haftalık Top 10 (dizi)",
+        "rank": 1,
+        "title": "Trinity: 1. sezon; From'un üç sezonu da listede",
+        "market": "Türkiye",
+        "whyItMatters": "Türkiye listesinin 10 satırından 3'ü aynı dizinin sezonları; arka arkaya izleme (binge) davranışı yabancı dizide de güçlü.",
+        "url": "https://www.netflix.com/tudum/top10/turkey/tv",
+        "source": "Netflix Tudum Top 10 Türkiye",
+        "published": "2026-12-06"
+      },
+      {
+        "platform": "TikTok",
+        "type": "Yıl sonu listesi",
+        "title": "TikTok 2026 yıl sonu: yılın şarkısı Ariana Grande 'hate that i made you love me'",
+        "market": "Global, Türkiye'de henüz yok",
+        "whyItMatters": "Kişisel 'Year on TikTok' özeti Aralık içinde geliyor; yıl sonu paylaşım dönemi marka içeriği için dikkat penceresi. Türkiye listesi bulunamadı.",
+        "url": "https://ppc.land/ariana-grande-wins-tiktoks-2026-song-of-the-year-as-decade-old-hits-return/",
+        "source": "PPC Land (TikTok duyurusu aktarımı)",
+        "published": "2026-12-07"
+      }
+    ]
+  },
+  "matchesWindow": "9-13 Aralık 2026",
+  "matches": [
+    {
+      "date": "2026-12-09",
+      "time": "16:00",
+      "sport": "Kadın voleybolu",
+      "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo)",
+      "home": "VakıfBank",
+      "away": "Al Ahly",
+      "broadcaster": null,
+      "source": "https://www.politikam.com/vakifbank-eczacibasi-kulupler-dunya-sampiyonasi-2026",
+      "note": "Tek ikincil kaynak (Politikam)."
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "sport": "Basketbol",
+      "competition": "EuroCup, C Grubu 9. hafta",
+      "home": "Tofaş",
+      "away": "JL Bourg",
+      "broadcaster": null,
+      "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/uleb-euro-cup/ma12322216/tofas-sk_jl-bourg/blitztabelle",
+      "note": "Saat Sportschau 18.00 CET'ten; yayıncı bulunamadı."
+    },
+    {
+      "date": "2026-12-09",
+      "time": null,
+      "sport": "Basketbol",
+      "competition": "EuroCup, 9. hafta",
+      "home": "Maxima Roma",
+      "away": "Türk Telekom",
+      "broadcaster": null,
+      "source": "https://turismoroma.it/en/node/179556",
+      "note": "Saat bulunamadı; tarih ticket-compare ve EuroCup takviminde 9 Aralık. Yayıncı teyitsiz."
+    },
+    {
+      "date": "2026-12-09",
+      "time": "23:00",
+      "sport": "Futbol",
+      "competition": "UEFA Şampiyonlar Ligi, lig aşaması 6. hafta",
+      "home": "LASK",
+      "away": "Fenerbahçe",
+      "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+      "source": "https://www.milligazete.com.tr/lask-linz-fenerbahce-maci-hangi-gun-saat-kacta-9-aralik-sampiyonlar-ligi-trt-1-yayin-bilgileri",
+      "note": "TRT 1 akışında 23.00 (İlkses derlemesi, 9 Aralık); TRT resmî akışı açılmadı. Alt kanal ayrımı maç bazında teyitsiz."
+    },
+    {
+      "date": "2026-12-10",
+      "time": "02:30",
+      "sport": "Kadın voleybolu",
+      "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo)",
+      "home": "Osasco",
+      "away": "Eczacıbaşı Dynavit",
+      "broadcaster": null,
+      "source": "https://www.politikam.com/vakifbank-eczacibasi-kulupler-dunya-sampiyonasi-2026",
+      "note": "9'u 10'a bağlayan gece; tek ikincil kaynak (Politikam)."
+    },
+    {
+      "date": "2026-12-10",
+      "time": "19:30",
+      "sport": "Kadın voleybolu",
+      "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo)",
+      "home": "Eczacıbaşı Dynavit",
+      "away": "Alianza Lima",
+      "broadcaster": null,
+      "source": "https://www.politikam.com/vakifbank-eczacibasi-kulupler-dunya-sampiyonasi-2026",
+      "note": "Tek ikincil kaynak (Politikam)."
+    },
+    {
+      "date": "2026-12-10",
+      "time": "20:45",
+      "sport": "Futbol",
+      "competition": "UEFA Konferans Ligi, lig aşaması",
+      "home": "Trabzonspor",
+      "away": "Jablonec",
+      "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+      "source": "https://sportscafe.in/football/live/international/uefa-europa-conference-league/tra-vs-jab-6728332/match-details",
+      "note": "Saat SportsCafe 17.45 GMT; UEFA sayfası eşleşmeyi doğruluyor, saat vermiyor. Kanal ayrımı maç bazında teyitsiz."
+    },
+    {
+      "date": "2026-12-10",
+      "time": "20:45",
+      "sport": "Basketbol",
+      "competition": "THY EuroLeague, 16. hafta",
+      "home": "Fenerbahçe Beko",
+      "away": "Anadolu Efes",
+      "broadcaster": "S Sport / S Sport Plus",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386021/fenerbahce_anadolu-efes/blitztabelle",
+      "note": "Saat Sportschau 18.45 CET'ten; kanal ayrımı maç bazında teyitsiz.",
+      "tags": [
+        "Derbi"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "23:00",
+      "sport": "Futbol",
+      "competition": "UEFA Avrupa Ligi, lig aşaması 6. hafta",
+      "home": "Bayer Leverkusen",
+      "away": "Beşiktaş",
+      "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+      "source": "https://www.milligazete.com.tr/bayer-leverkusen-besiktas-maci-ne-zaman-hangi-kanalda",
+      "note": "Milli Gazete TRT 1 'bekleniyor' diyor; kanal ayrımı maç bazında teyitsiz."
+    },
+    {
+      "date": "2026-12-10",
+      "time": "23:00",
+      "sport": "Kadın voleybolu",
+      "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo)",
+      "home": "VakıfBank",
+      "away": "Sesi Bauru",
+      "broadcaster": null,
+      "source": "https://www.politikam.com/vakifbank-eczacibasi-kulupler-dunya-sampiyonasi-2026",
+      "note": "Tek ikincil kaynak (Politikam)."
+    },
+    {
+      "date": "2026-12-11",
+      "time": "19:00",
+      "sport": "Basketbol",
+      "competition": "THY EuroLeague, 16. hafta",
+      "home": "Dubai Basketball",
+      "away": "Beşiktaş",
+      "broadcaster": "S Sport / S Sport Plus",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386036/dubai-basketball_besiktas-jk/blitztabelle",
+      "note": "Saat Sportschau 17.00 CET'ten; kanal ayrımı maç bazında teyitsiz."
+    },
+    {
+      "date": "2026-12-12",
+      "time": "19:00",
+      "sport": "Futbol",
+      "competition": "Trendyol Süper Lig, 15. hafta",
+      "home": "Eyüpspor",
+      "away": "Galatasaray",
+      "broadcaster": "beIN Sports",
+      "source": "https://www.tff.org/Default.aspx?hafta=15&pageId=198",
+      "note": "TFF 15. hafta programı; kanal ayrımı maç bazında teyitsiz."
+    },
+    {
+      "date": "2026-12-13",
+      "time": "19:00",
+      "sport": "Futbol",
+      "competition": "Trendyol Süper Lig, 15. hafta",
+      "home": "Fenerbahçe",
+      "away": "Trabzonspor",
+      "broadcaster": "beIN Sports",
+      "source": "https://www.tff.org/Default.aspx?hafta=15&pageId=198",
+      "note": "TFF 15. hafta programı; kanal ayrımı maç bazında teyitsiz."
+    }
+  ],
+  "highlights": [
+    "AB, AWS ve Azure'u DMA'da ilk bulut kapı bekçisi ilan etti; altı ay uyum süresi.",
+    "Dentsu: 2027'de küresel reklam %6,3 büyüyecek, dijital ilk kez toplamın %70'ini geçecek.",
+    "RTÜK, Kanal D'nin yeni dizisi Susuz Yaz hakkında şikâyetler üzerine inceleme başlattı."
+  ],
+  "watchlist": [
+    "Susuz Yaz hakkında RTÜK incelemesinin sonucu ve diziye etkisi.",
+    "Haysiyet (10 Aralık) ve Başkalarının Hayatı (12 Aralık) finalleri: kanal teyidi hâlâ yok; Muhtemel Aşk 17 Aralık finali kulis.",
+    "Avustralya yasağının 10 Aralık yıldönümünde eSafety'nin resmî bir yıl raporu.",
+    "Omnicom Media/Magna Aralık küresel reklam tahmini henüz görülmedi.",
+    "FIVB Kulüpler Dünya Şampiyonası yarı final ve final (12-13 Aralık): VakıfBank ve Eczacıbaşı; saat ve yayıncı teyitsiz.",
+    "Nielsen yeni yapısının Türkiye'deki ölçüm ve Ad Intel hizmetlerine yansıması."
+  ],
+  "limitations": [
+    "Seçki: pencere içinde (8 Aralık 07:55 sonrası) doğrulanmış global gelişme az; dört global kartın üçü 7 Aralık ve öncesine ait ('Gecikmeli fakat önemli').",
+    "Kontrol tamamlanamadı: TV takvimi. 7 kanalın resmî akış sayfası bu sabah açılamadı (Kanal D izin hatası, diğerleri arama sonucunda çıkmadı); tabloda yalnız maç kaydı ikincil kaynakla güncellendi, kontrol tarihleri ilerletilmedi.",
+    "Kontrol tamamlanamadı: telekom (Turkcell, Türk Telekom, Vodafone Türkiye basın odaları açılmadı veya bulunamadı; KAP kısmi). Pencere içi telekom haberi aramada çıkmadı.",
+    "Sinema kutusu yazılmadı: vizyon taraması cuma yapılır; bugün 14-35 gün penceresinde doğrulanmış yeni film eklenmedi.",
+    "Çarşamba şirket turu: 14 şirketten yalnız Yıldız Holding (Ülker) İngilizce basın sayfası açıldı, 2-8 Aralık arasında bülten yok. ETİ, Nestlé, Ferrero, Mars, Mondelez izin hatası; Torku, Altınmarka, Fiskobirlik, Sagra, Şölen, Altınkılıçlar, Doğkar, Lider denenmedi. 'Rakip gelişmesi yok' denemez.",
+    "Haftalık offline mecra taraması (OOH, radyo, basın, sponsorluk, sinema reklamcılığı): kontrol tamamlanamadı; üç aramada doğrulanmış Türkiye gelişmesi çıkmadı, kaynak sayfaları açılmadı.",
+    "Araştırma kuruluşları (çarşamba): Ipsos Türkiye kısmi (liste sayfası Kasım başında bitiyor); Gemius, RİAK, Twentify, FutureBright, KONDA, PwC, TÜAD, ARVAK, IAB, Reklamcılar Derneği, TÜİK, BTK denenmedi. MMA Türkiye sayfası bulundu.",
+    "Spor: TFF, TBF, TVF, VolleyStation, S Sport Plus, beIN Sports ve TRT Spor izin hatası verdi; saatler ikincil (Sportschau, Milli Gazete, Politikam). Maxima Roma–Türk Telekom saati ve FIVB yarı final/final saatleri bulunamadı. Voleybol Aktüel'e göre Sultanlar Ligi 13. haftada üç büyükler arasında derbi yok.",
+    "Media Guru: kontrol tamamlanamadı. Ehrenberg-Bass podcast sayfası ve Amplified Karen Nelson-Field sayfası açıldı, yeni yayın görülmedi; Bellman, Beal ve Riebe için yalnız arama yapıldı.",
+    "Radar yayın yasağı/mücbir durum: RTÜK sitesi açılmadı; resmî veya iki bağımsız kaynaklı bulgu bulunamadı. Susuz Yaz incelemesi yayın yasağı değildir.",
+    "Kaynak payı: kısa sinyallerin tamamı PPC Land aktarımı; asıl Google ve Meta duyuru sayfaları açılmadı. AWS/Azure kartında Komisyon bülteni bağlantısı PPC Land'den alındı, okunmadı.",
+    "Dijital gündem: Google Trends listesinin tarihi sayfada göreli; Netflix film listesi eski kopyaydı, kullanılmadı; Google Year in Search 2026 Türkiye bulunamadı.",
+    "Görsel: 5 ana haberin 5'inde görsel var; Nielsen ve AWS görselleri PPC Land illüstrasyonudur."
+  ],
+  "corrections": []
+}

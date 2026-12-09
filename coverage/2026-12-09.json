@@ -1,0 +1,332 @@
+{
+ "date": "2026-12-09",
+ "sources": {
+  "tv-atv": {
+   "status": "not_checked",
+   "note": "Resmî akış arama sonucunda çıkmadı; doğrudan deneme yapılmadı (izin hatası beklendi). Kuşak bilgisi İlkses ve Politikam derlemelerinden."
+  },
+  "tv-now": {
+   "status": "not_checked",
+   "note": "Resmî akış arama sonucunda çıkmadı; doğrudan deneme yapılmadı (izin hatası beklendi). Kuşak bilgisi İlkses ve Politikam derlemelerinden."
+  },
+  "tv-show": {
+   "status": "not_checked",
+   "note": "Resmî akış arama sonucunda çıkmadı; doğrudan deneme yapılmadı (izin hatası beklendi). Kuşak bilgisi İlkses ve Politikam derlemelerinden."
+  },
+  "tv-star": {
+   "status": "not_checked",
+   "note": "Resmî akış arama sonucunda çıkmadı; doğrudan deneme yapılmadı (izin hatası beklendi). Kuşak bilgisi İlkses ve Politikam derlemelerinden."
+  },
+  "tv-trt1": {
+   "status": "not_checked",
+   "note": "Resmî akış arama sonucunda çıkmadı; doğrudan deneme yapılmadı (izin hatası beklendi). Kuşak bilgisi İlkses ve Politikam derlemelerinden."
+  },
+  "tv-tv8": {
+   "status": "not_checked",
+   "note": "Resmî akış arama sonucunda çıkmadı; doğrudan deneme yapılmadı (izin hatası beklendi). Kuşak bilgisi İlkses ve Politikam derlemelerinden."
+  },
+  "tv-kanald": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED, doğrudan deneme"
+  },
+  "tv-birsen": {
+   "status": "partial",
+   "relevant": true,
+   "note": "/category/dizi/ listesi ve 3 haber okundu (Susuz Yaz RTÜK, Engin Akyürek, Aziz İstanbul)"
+  },
+  "tv-televizyongazetesi": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "tv-canlitv-haftalik": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "spor-tff": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; doğrudan deneme, tekrar edilmedi"
+  },
+  "spor-tbf": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; doğrudan deneme, tekrar edilmedi"
+  },
+  "spor-tvf": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; doğrudan deneme, tekrar edilmedi"
+  },
+  "spor-volleystation": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; doğrudan deneme, tekrar edilmedi"
+  },
+  "spor-ssportplus": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; doğrudan deneme, tekrar edilmedi"
+  },
+  "spor-bein": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; doğrudan deneme, tekrar edilmedi"
+  },
+  "spor-trtspor": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED; doğrudan deneme, tekrar edilmedi"
+  },
+  "spor-sporekrani": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "spor-kulup-mac-merkezleri": {
+   "status": "not_checked",
+   "note": "Sportschau, Milli Gazete, Sporx, Politikam, Voleybol Aktüel ikincil kaynak olarak açıldı"
+  },
+  "sektor-mediacat": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Ana sayfa açıldı (8 Aralık başlıkları); Garanti BBVA ve A101 haberleri okundu"
+  },
+  "sektor-marketingturkiye": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Ana sayfa açıldı (göreli tarihler); Luppo, A101, NielsenIQ, iyzico, Gerety haberleri okundu"
+  },
+  "sektor-campaigntr": {
+   "status": "opened",
+   "relevant": false,
+   "note": "Ana sayfa açıldı, haber tarihleri görünmüyor; pencere içi yeni Türkiye haberi seçilmedi (Vodafone CEO önceki sayıda)"
+  },
+  "sektor-rtuk-reklamkurulu": {
+   "status": "not_checked",
+   "note": "RTÜK açıklaması yalnız Birsen Altuntaş aktarımıyla görüldü"
+  },
+  "dijital-trends-tr": {
+   "status": "opened",
+   "relevant": true,
+   "note": "İlk doğrudan deneme izin hatası; arama sonucu URL ile açıldı, liste tarihi göreli"
+  },
+  "dijital-netflix-tr": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Dizi listesi 30 Kas-6 Ara açıldı; film listesi eski önbellek"
+  },
+  "global-ppcland": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Ana sayfa (önbellek 8 Ara 13.36 UTC) ve 8 makale"
+  },
+  "rakip-marka-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Marka adlarıyla arama kısmi yapıldı (sektör ajanı bütçe nedeniyle şirket bazında aramadı); Luppo kampanyası Marketing Türkiye'de bulundu"
+  },
+  "rakip-eti": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": ""
+  },
+  "rakip-nestle": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": ""
+  },
+  "rakip-ferrero": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": ""
+  },
+  "rakip-mars": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": ""
+  },
+  "rakip-mondelez": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": ""
+  },
+  "rakip-ulker": {
+   "status": "opened",
+   "relevant": false,
+   "note": "Yıldız Holding İngilizce basın sayfası (önbellek 8 Ara); son bülten 19 Kasım"
+  },
+  "rakip-torku": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "rakip-altinmarka": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "rakip-fiskobirlik": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "rakip-sagra": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "rakip-solen": {
+   "status": "not_checked",
+   "note": "Geçen hafta site hatası"
+  },
+  "rakip-altinkiliclar": {
+   "status": "not_checked",
+   "note": "Geçen hafta site hatası"
+  },
+  "rakip-dogkar": {
+   "status": "not_checked",
+   "note": "robots (önceki haftalar)"
+  },
+  "rakip-lider-cikolata": {
+   "status": "not_checked",
+   "note": "robots (önceki haftalar)"
+  },
+  "guru-byron-sharp": {
+   "status": "partial",
+   "relevant": false,
+   "note": "marketingscience.info podcast sayfası açıldı; news-and-views izin hatası"
+  },
+  "guru-karen-nelson-field": {
+   "status": "partial",
+   "relevant": false,
+   "note": "amplified.co profil sayfası (önbellek 8 Ara)"
+  },
+  "guru-steven-bellman": {
+   "status": "search_only",
+   "note": ""
+  },
+  "guru-virginia-beal": {
+   "status": "search_only",
+   "note": ""
+  },
+  "guru-erica-riebe": {
+   "status": "search_only",
+   "note": ""
+  },
+  "haber-pazarlamasyon": {
+   "status": "search_only",
+   "note": "Yalnız eski etiket sayfaları çıktı"
+  },
+  "haber-webrazzi": {
+   "status": "search_only",
+   "note": "Yalnız eski etiket sayfaları çıktı"
+  },
+  "haber-aa": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "haber-ekonomim": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "haber-dunya": {
+   "status": "inaccessible",
+   "error": "site_error",
+   "note": "9 Aralık akış galerisi client_error"
+  },
+  "haber-cnbce": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "haber-perakendeorg": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "arastirma-ipsos": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Arama listesi sayfası; en yeni öğe 3 Kasım"
+  },
+  "arastirma-mma-tr": {
+   "status": "opened",
+   "relevant": false,
+   "note": "https://mmaglobal.com/local-council/turkiye bulundu; tarihli haber yok"
+  },
+  "arastirma-gemius": {
+   "status": "search_only",
+   "note": "Birleşik aramada yalnız eski sonuçlar"
+  },
+  "arastirma-riak": {
+   "status": "search_only",
+   "note": "Birleşik aramada yalnız eski sonuçlar"
+  },
+  "arastirma-iab-tr": {
+   "status": "search_only",
+   "note": "Birleşik aramada yalnız eski sonuçlar"
+  },
+  "arastirma-tuad": {
+   "status": "search_only",
+   "note": "Birleşik aramada yalnız eski sonuçlar"
+  },
+  "arastirma-twentify": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "arastirma-futurebright": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "arastirma-konda-hayat": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "arastirma-pwc-tr": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "arastirma-arvak": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "arastirma-reklamcilar-dernegi": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "arastirma-tuik": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "arastirma-btk": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "dizi-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Türkçe dizi aramaları yapıldı"
+  },
+  "sinema-vizyon-arama": {
+   "status": "not_checked",
+   "note": "Sinema taraması cuma"
+  },
+  "telekom-arama": {
+   "status": "opened",
+   "relevant": false,
+   "note": "Turkcell/Türk Telekom/Vodafone aramaları; pencere içi yeni haber çıkmadı"
+  },
+  "telekom-turkcell": {
+   "status": "inaccessible",
+   "error": "robots",
+   "note": "medya.turkcell.com.tr ROBOTS_UNREACHABLE"
+  },
+  "telekom-turktelekom": {
+   "status": "search_only",
+   "note": "Basın odası bulunamadı; 2 Aralık erişilebilirlik duyurusu ikincil kaynakta"
+  },
+  "telekom-vodafone": {
+   "status": "search_only",
+   "note": "Basın sayfası bulunamadı"
+  },
+  "telekom-kap": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Yalnız tek bildirim sayfası açıldı (pencere dışı)"
+  }
+ }
+}

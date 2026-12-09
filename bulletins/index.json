@@ -1,6 +1,19 @@
 {
   "bulletins": [
     {
+      "date": "2026-12-09",
+      "title": "AB bulut devlerini DMA'ya aldı, Dentsu 2027'de dijitalin %70'i aştığını öngörüyor, RTÜK Susuz Yaz'ı incelemeye aldı",
+      "summary": "AB, AWS ve Azure'u DMA kapsamında ilk bulut kapı bekçisi ilan etti. Dentsu 2027 için %6,3 büyüme ve dijitalde %71 pay öngörüyor; Nielsen dört birime ayrıldı. Türkiye'de RTÜK, Kanal D'nin yeni dizisi Susuz Yaz hakkında inceleme başlattı.",
+      "edition": "selection",
+      "articleCount": 5,
+      "categories": [
+        "Dijital & AI",
+        "Yaratıcı Mecra",
+        "Ölçüm & Araştırma"
+      ],
+      "review": "approved"
+    },
+    {
       "date": "2026-12-08",
       "title": "ITV, Roku'nun İngiltere reklamlarını satacak; Karakuyu 17 Aralık'ta, Pervaneler 8 Ocak'ta",
       "summary": "Global tarafta ITV'nin Roku envanterini satması, NYT'nin Letterboxd alımı ve WFA'nın 2027 bütçe anketi öne çıkıyor. Türkiye'de Kanal D akışı Karakuyu'yu 17 Aralık'a yazdı; telekomda Superonline'ın Ata Demirer'li filmi ve Vodafone Türkiye'de CEO değişimi var.",
