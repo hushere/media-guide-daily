@@ -1,10 +1,10 @@
 # Devir notu (bir sonraki çalışmanın hafızası)
 
-Son güncelleme: 9 Aralık 2026 08:15, Claude (bülten 2026-12-09)
+Son güncelleme: 9 Aralık 2026 08:10, Claude (bülten 2026-12-09)
 
 ## 1. Pencere
 - **25 Kasım 2026 (kullanıcı kararı):** Proje 16-25 Kasım arası donduruldu, bu arada bülten çıkmadı. Yeni bülten **16-25 Kasım arasını tek tek taramaz**: pencere **24 Kasım 2026 08:00 TSİ**'den bugünkü kesime kadardır. Daha eski gelişmeleri yalnız hâlâ güncel ve önemliyse tek maddede an, `limitations` içine "16-24 Kasım taranmadı (proje donduruldu)" yaz. İlk bülten 25 Kasım (çarşamba) elle başlatıldı, 26 Kasım'dan itibaren zamanlanmış görev devam eder.
-- **Son bülten: 2026-12-09 (çarşamba)** | Claude, 6 alt ajan + 4 web-fetch turu; 5 article (global 4, 3'ü 'Gecikmeli'; yaratıcı 1) + 3 Türkiye kutusu (dizi 3, medya-reklam 1, diğer 4) + 4 sinyal (hepsi PPC Land) + 13 maç + social (4), gurus yok, **seçki**; bilgi kesimi **9 Aralık 2026 08:15 TSİ**. **10 Aralık perşembe penceresi buradan başlar.**
+- **Son bülten: 2026-12-09 (çarşamba)** | Claude, 6 alt ajan + 4 web-fetch turu; 5 article (global 4, 3'ü 'Gecikmeli'; yaratıcı 1) + 3 Türkiye kutusu (dizi 3, medya-reklam 1, diğer 4) + 4 sinyal (hepsi PPC Land) + 13 maç + social (4), gurus yok, **seçki**; bilgi kesimi **9 Aralık 2026 08:05 TSİ**. **10 Aralık perşembe penceresi buradan başlar.**
 - 2026-12-08 (salı) | ilk trBoxes bülteni; 4 article + 4 kutu + 1 sinyal + 16 maç; kesim 8 Aralık 07:55.
 - 2026-12-07 (pazartesi) | 8 ana + 4 sinyal + 16 maç + social (2), seçki; kesim 7 Aralık 08:10.
 - 2026-12-04 (cuma) | Claude, 6 alt ajan + 1 web-fetch teyit turu (5/5 açıldı); 9 ana (Türkiye 5, global 3, yaratıcı 1) + 4 sinyal + 12 maç + social (4) + gurus (1, System1/Ebiquity) + weekly, **seçki**; bilgi kesimi **4 Aralık 2026 08:15 TSİ**. **7 Aralık pazartesi penceresi buradan başlar** (pazartesi: TV haftası tam kontrol).
