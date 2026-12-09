@@ -9,7 +9,7 @@
     "writer": "Claude"
   },
   "review": {
-    "status": "approved",
+    "status": "approved_with_changes",
     "reviewer": "Claude",
     "reviewedAt": "2026-12-09T08:09+03:00",
     "summary": "Asıl yayıncıdan okunan: Meta Newsroom (Avustralya bir yıl güncellemesi), Dentsu Aralık tahmin raporu (PDF, MediaPost kopyası), MediaCat ana sayfası ve Garanti BBVA haberi, Marketing Türkiye ana sayfası ve haberleri (Luppo, A101, NielsenIQ, iyzico), Netflix Türkiye haftalık dizi listesi, Google Trends Türkiye (tarih göreli). İkincil kaynakla: AWS/Azure DMA kararı (PPC Land; Komisyon bülteni açılmadı), Nielsen yapılanması (Radio Ink, TVNewsCheck), Susuz Yaz RTÜK incelemesi ve iki kulis (Birsen Altuntaş), IKEA vakası (Campaign Middle East), maç saatleri (Sportschau, Milli Gazete, Politikam, Voleybol Aktüel). Açılamayan: 7 kanalın resmî akışı (Kanal D izin, diğerleri arama sonucunda çıkmadı), TFF/TBF/TVF/VolleyStation/S Sport Plus/beIN/TRT Spor (izin), 6 rakip şirket sayfası (izin), telekom basın odaları, RTÜK. Çıkarılan: RTÜK'ün ATV cezası (Ağustos 2026), TFF–beIN 1,7 milyar $ (30 Kasım, tutar çelişkili), Türk Telekom erişilebilirlik duyurusu (2 Aralık, düşük önem), Colors of Marketing (2025 sayfası), Madison and Wall rakamı ayrı kart olarak (kaynaklar çelişiyor), YouTube Recap (1 Aralık)."
@@ -360,7 +360,7 @@
         {
           "entity": "NielsenIQ Tüketici Beklentileri 2027",
           "text": "Türkiye'de tüketicilerin %49'u finansal durumunun kötüleştiğini söylüyor; NielsenIQ satış verisinde FMCG premium segmentin değer payı 1,4 puan artışla %36,3.",
-          "date": "2026-12-06",
+          "date": "2026-12-01",
           "published": "2026-12-06",
           "source": "Marketing Türkiye (NielsenIQ)",
           "url": "https://www.marketingturkiye.com.tr/haberler/arastirma/ekonomik-baski-tuketiciyi-iki-uca-savurdu-premium-yukseliyor-orta-segment-eriyor/",
@@ -370,7 +370,7 @@
         {
           "entity": "iyzico Kasım verisi",
           "text": "iyzico: Kasım'da Sanal POS'ta günlük ortalama 1,06 milyon başarılı işlem; işlem sayısı yıllık %43,7, işlem hacmi %59 arttı.",
-          "date": "2026-12-06",
+          "date": "2026-12-04",
           "published": "2026-12-06",
           "source": "Marketing Türkiye (iyzico açıklaması)",
           "url": "https://www.marketingturkiye.com.tr/haberler/kasimda-online-alisverisin-gunluk-ortalamasi-106-milyon-isleme-ulasti/",
@@ -644,5 +644,8 @@
     "Dijital gündem: Google Trends listesinin tarihi sayfada göreli; Netflix film listesi eski kopyaydı, kullanılmadı; Google Year in Search 2026 Türkiye bulunamadı.",
     "Görsel: 5 ana haberin 5'inde görsel var; Nielsen ve AWS görselleri PPC Land illüstrasyonudur."
   ],
-  "corrections": []
+  "corrections": [
+    "Yayın sonrası düzeltme (10:45): Türkiye kutusu 'Diğer', NielsenIQ maddesi: gelişme tarihi 6 Aralık değil en geç 1 Aralık (aynı rakamlar Gazete Birlik'te 1 Aralık 19.47'de yayımlandı: https://www.gazetebirlik.com/ekonomi/nielseniq-arastirmasi-turkiyede-tuketiciler-premium-urunlere-yoneliyor/1125907). Marketing Türkiye yayın tarihi (6 Aralık) değiştirilmedi, bu sabah doğrulanamadı.",
+    "Yayın sonrası düzeltme (10:45): Türkiye kutusu 'Diğer', iyzico maddesi: gelişme tarihi 6 Aralık değil 4 Aralık (iyzico Kasım verisi Foreks'te 4 Aralık 15.08'de yayımlandı: https://www.foreks.com/haber/detay/6b12ad5502cc4f6e7349cdc3/FRKS/tr/iyzico-kasim-verilerine-gore-gunde-ortalama-1-06-milyon-islem-gerceklesti-04-12-26/). Marketing Türkiye yayın tarihi (6 Aralık) değiştirilmedi. Türev metinde bu tarihlere dayanan ifade yok; hizalama gerekmedi."
+  ]
 }
