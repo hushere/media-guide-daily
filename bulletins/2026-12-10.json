@@ -1,0 +1,472 @@
+{
+ "date": "2026-12-10",
+ "title": "AI ile üretilen Coca-Cola reklamı System1'in Noel listesinde zirvede; Vevo 2027'de kapanıyor; Haysiyet bu akşam final",
+ "summary": "System1'in İngiltere Noel sıralamasında yapay zekâyla üretilen Coca-Cola filmi eşitlik bozmayla birinci oldu. Vevo 2027'nin ilk çeyreğinde kapanıyor, Zeta Tealium alımını tamamladı. Türkiye'de Regaip Kandili akşamında Haysiyet 20.45'te final yapıyor.",
+ "edition": "selection",
+ "window": "9 Aralık 2026 08:05 – 10 Aralık 2026 08:05 TSİ (Claude araştırması 07:45-08:05; 5 alt ajan + 5 sayfa okuma turu)",
+ "status": "published",
+ "source": {
+  "writer": "Claude"
+ },
+ "review": {
+  "status": "approved",
+  "reviewer": "Claude",
+  "reviewedAt": "2026-12-10T08:10+03:00",
+  "summary": "Asıl yayıncıdan veya resmî sayfadan okunan: S Sport Plus EuroLeague sayfası (FB–Efes 20.45), beIN Sports 'Bu hafta hangi maç hangi kanalda' (Süper Lig 15. hafta; yalnız ilk maç satırı doğrudan, kalanı özetten), TVF Sultanlar Ligi sayfası (kısmi), MediaCat 'medya ajansı' etiket ve 'konkur' liste sayfaları ile Vevo haberi, Amplified ve Ehrenberg-Bass rapor sayfaları. İkincil kaynakla: System1 Noel sıralaması, Zeta–Tealium, NIQ–Best Buy ve beş kısa sinyal (PPC Land; asıl bültenler Business Wire, GlobeNewswire, IAB, Pinterest açılmadı), Uber Eats vakası (MediaPost, LBB, EMARKETER), TV akışları (Genç Gazete, Elips Haber), dizi final iddiaları (Milli Gazete, Haber Kenti, Nefes), Türk Telekom kredisi (CNBC-e, KAP aktarımı), maç saatleri (Milli Gazete, A Spor, New Göktürk, Sabah, Voleybol Aktüel). Açılamayan: 7 kanalın resmî akışı (Kanal D izin; diğerleri arama sonucunda çıkmadı), TFF (yalnız eski sezon sayfası), VolleyStation ve TRT Spor (istemci hatası), Marketing Türkiye (izin/robots), Birsen Altuntaş (aramada çıkmadı). Çıkarılan: Susuz Yaz RTÜK incelemesinin sonucu (yeni bilgi yok), Reklam Kurulu (son toplantı 12 Kasım), TFF–beIN tutarı (1 Aralık, tekrar), mobil abone verisi (Nisan 2026), Cadbury Homesick ve KitKat Little Breaks (mecra fikri zayıf / daha önce elendi), FlixPatrol Netflix listesi ve Spotify Wrapped (resmî liste değil / 4 Aralık'ta verildi)."
+ },
+ "articles": [
+  {
+   "id": "system1-noel-coca-cola-ai-reklam-birinci",
+   "title": "System1 İngiltere Noel sıralaması: yapay zekâyla üretilen Coca-Cola filmi eşitlik bozmayla birinci",
+   "region": "Global",
+   "category": "Ölçüm & Araştırma",
+   "layer": "Marka ve kampanya",
+   "market": "Birleşik Krallık",
+   "eventDate": "9 Aralık 2026 (System1 final Noel sıralaması)",
+   "label": "Araştırma kuruluşu açıklaması (ikincil aktarım)",
+   "summary": "System1'in 12 reklamlık final İngiltere Noel listesinde dokuz film 5,9 yıldızda eşitlendi; Coca-Cola'nın AI ile üretilen filmi Spike puanıyla birinci oldu.",
+   "body": [
+    "Sıralama Star puanına göre, eşitlikte kısa vadeli satış göstergesi Spike puanına göre yapıldı.",
+    "Coca-Cola 'Holidays Are Coming' (60 sn) 5,9 yıldız ve 1,70 Spike ile birinci; Morrisons 1,68 ile ikinci.",
+    "İlk dokuz reklam 5,9 tavanında; ilk ile on ikinci arasındaki fark 0,3 yıldız.",
+    "Coca-Cola filmi ilk on içinde yapay zekâ kullanan tek reklam; 2026 İngiltere Noel ortalaması 4,3 yıldız (2025: 4,6).",
+    "Nötr kalan izleyici payı %30'un altındaki reklamlar ortalama 4,7 yıldız, %40'ın üstündekiler 3,0 yıldız aldı."
+   ],
+   "impact": "Ajans ve marka gözüyle: üretim tekniği değil, tanıdık marka kodları ve duygusal tepki puanı belirliyor; AI ile üretilen film tanıdık bir kampanyanın devamı olunca cezalandırılmadı. Veri System1'in kendi testinden; bizim okumamız, yılbaşı döneminde 'sıkıcı olmamak' medya ağırlığı kadar önemli.",
+   "action": "Yılbaşı filmlerini yayına almadan önce duygusal tepki testine sokun ve nötr izleyici payını medya ağırlığı kararına ekleyin.",
+   "counterView": "System1 kendi ölçüm ürününü tanıtıyor; örneklem ve test tarihleri bültende yok. Star puanı satış sonucu değil, tahmini marka etkisidir; AI filmine yönelik sosyal tepki bu ölçüme girmez.",
+   "sources": [
+    {
+     "name": "PPC Land • Coca-Cola's AI-made ad wins System1's Christmas ranking on a tiebreak",
+     "url": "https://ppc.land/coca-colas-ai-made-ad-wins-system1s-christmas-ranking-on-a-tiebreak/",
+     "published": "9 Aralık 2026, 13.02 UTC",
+     "country": "Birleşik Krallık",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://ppc.land/content/images/2026/12/coca-cola-system1-christmas-ad-ranking-tiebreak-agency-photo-finish-trucks-1.jpg",
+    "alt": "Fotofiniş çizgisindeki kamyonlar illüstrasyonu",
+    "credit": "PPC Land",
+    "sourceUrl": "https://ppc.land/coca-colas-ai-made-ad-wins-system1s-christmas-ranking-on-a-tiebreak/"
+   }
+  },
+  {
+   "id": "vevo-2027-ilk-ceyrekte-kapaniyor",
+   "title": "Vevo 2027'nin ilk çeyreğinde kapanıyor; klipler sanatçıların resmî YouTube kanallarında kalacak",
+   "region": "Global",
+   "category": "Dijital & AI",
+   "layer": "Platform ve ürün",
+   "market": "Global",
+   "eventDate": "8 Aralık 2026 (Vevo açıklaması, TechCrunch)",
+   "label": "Gecikmeli fakat önemli",
+   "summary": "Universal Music, Sony Music ve Google ortaklığı Vevo, satış ve video operasyonlarını 2027'nin ilk çeyreğine kadar kademeli olarak kapatacak.",
+   "body": [
+    "Vevo faaliyetlerini 2027'nin ilk çeyreğine kadar kademeli olarak sonlandırıyor; satış ve video operasyonları bu dönemde kapanıyor.",
+    "Müzik videoları sanatçıların resmî YouTube kanallarında izlenmeye devam edecek.",
+    "Vevo 2009'da kuruldu; ortakları Universal Music Group, Sony Music ve Google.",
+    "Açıklamayı CEO Alan Price yaptı; MediaCat haberi TechCrunch'ın 8 Aralık yazısına dayanıyor."
+   ],
+   "impact": "Ajans gözüyle: müzik klibi envanteri ayrı bir satış masası yerine doğrudan YouTube'un kendi satış kanallarına geçiyor. Marka gözüyle müzik çevresi reklamı yok olmuyor, alım yolu değişiyor.",
+   "action": "Vevo üzerinden yürüyen müzik videosu alımlarınızı ve 2027 ilk çeyrek anlaşmalarınızı listeleyip YouTube satın alma yapısına taşıma planı çıkarın.",
+   "counterView": "Türkiye'de Vevo'nun ayrı satış payı açıklanmadı; etki doğrudan alım yapan ajanslarla sınırlı olabilir. Kapanışın gerekçesi ve gelir verisi bu kaynaklarda yok.",
+   "sources": [
+    {
+     "name": "MediaCat • Bir dönem kapanıyor: Vevo 2027'de veda ediyor",
+     "url": "https://mediacat.com/bir-donem-kapaniyor-vevo-2027de-veda-ediyor/",
+     "published": "9 Aralık 2026, 13.32 TSİ",
+     "country": "Türkiye",
+     "language": "Türkçe"
+    },
+    {
+     "name": "TechCrunch • Vevo is shutting down in 2027 (MediaCat bağlantısı; bu sabah açılmadı)",
+     "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+     "published": "8 Aralık 2026",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://cdn.mediacat.com/uploads/2026/12/vevo.jpg",
+    "alt": "Vevo logosu",
+    "credit": "MediaCat",
+    "sourceUrl": "https://mediacat.com/bir-donem-kapaniyor-vevo-2027de-veda-ediyor/"
+   }
+  },
+  {
+   "id": "zeta-global-tealium-alimini-tamamladi",
+   "title": "Zeta Global, veri altyapısı şirketi Tealium'u 175 milyon dolar nakit ve hisseyle satın aldı",
+   "region": "Global",
+   "category": "Ajans & Marka",
+   "layer": "Reklam pazarı ve para",
+   "market": "ABD / Global",
+   "eventDate": "8 Aralık 2026 (kapanış)",
+   "label": "Gecikmeli fakat önemli",
+   "summary": "Pazarlama teknolojisi şirketi Zeta Global, müşteri verisi platformu Tealium'un alımını 2 Aralık'taki imzadan altı gün sonra tamamladı.",
+   "body": [
+    "Peşin bedel 525 milyon dolar: 175 milyon dolar nakit, 350 milyon dolar hisse (yaklaşık 10,2 milyon hisse).",
+    "2027-2029 gelir ve kârlılık hedeflerine bağlı en fazla 200 milyon dolar ek ödeme var; toplam üst sınır 725 milyon dolar.",
+    "Tealium'un katkısı yaklaşık 170 milyon dolar, büyük bölümü tekrarlayan gelir.",
+    "Kaynak Zeta'nın Business Wire bülteni ve aynı gün SEC'e verilen 8-K bildirimi (PPC Land aktarımı)."
+   ],
+   "impact": "Ajans gözüyle: müşteri verisi toplama (Tealium) ile hedefleme ve aktivasyon (Zeta) aynı şirkette birleşiyor; veri altyapısı seçimi medya satın alma tercihine bağlanabilir. Marka gözüyle sağlayıcı bağımlılığı artar.",
+   "action": "Tealium kullanan markalarınızla sözleşme, veri erişimi ve diğer platformlara aktarım koşullarının değişip değişmeyeceğini sağlayıcıya yazılı sorun.",
+   "counterView": "Alım tek başına ürün değişikliği anlamına gelmiyor; Zeta, Tealium'un bağımsız kullanımına ilişkin bir plan açıklamadı. Türkiye'deki müşteri tabanı bilinmiyor.",
+   "sources": [
+    {
+     "name": "PPC Land • Zeta Global acquires Tealium for $175m cash and 10.2 million new shares",
+     "url": "https://ppc.land/zeta-global-acquires-tealium-for-175m-cash-and-10-2-million-new-shares/",
+     "published": "9 Aralık 2026, 08.00 UTC",
+     "country": "ABD",
+     "language": "İngilizce"
+    },
+    {
+     "name": "Business Wire • Zeta Global Completes Acquisition of Tealium (PPC Land bağlantısı; bu sabah açılmadı)",
+     "url": "https://www.businesswire.com/news/home/20261208686949/en/Zeta-Global-Completes-Acquisition-of-Tealium",
+     "published": "8 Aralık 2026",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://ppc.land/content/images/2026/12/zeta-global-tealium-acquisition-closes-cash-briefcase-share-certificate-stack-pipe-junction-box.jpg",
+    "alt": "Para çantası ve hisse senetleri illüstrasyonu",
+    "credit": "PPC Land",
+    "sourceUrl": "https://ppc.land/zeta-global-acquires-tealium-for-175m-cash-and-10-2-million-new-shares/"
+   }
+  },
+  {
+   "id": "niq-best-buy-pos-verisi",
+   "title": "NIQ, Best Buy'ın satış noktası verisini ABD tüketici teknolojisi ölçümüne ekliyor",
+   "region": "Global",
+   "category": "Ölçüm & Araştırma",
+   "layer": "Tüketici ve ekonomi",
+   "market": "ABD",
+   "eventDate": "8 Aralık 2026 (NIQ duyurusu)",
+   "label": "Gecikmeli fakat önemli",
+   "summary": "NIQ, Best Buy'ın kasa (POS) verisini ABD tüketici teknolojisi ölçümüne katacak; rakibi Circana Best Buy'ı Kasım'da kendi programına almıştı.",
+   "body": [
+    "NIQ, Best Buy'ın nokta satış verisini ABD tüketici teknolojisi ölçümüne ekleyecek; mali koşullar ve başlangıç tarihi açıklanmadı.",
+    "NIQ tahminine göre beş ana sektörde yıllık yaklaşık 358 milyar dolarlık ABD satışı panel kapsamı dışında kalıyordu.",
+    "Best Buy 16 Kasım 2026'da Circana'nın Gateway programına da katılmıştı.",
+    "Kaynak NIQ'nun 8 Aralık Business Wire duyurusu (PPC Land aktarımı)."
+   ],
+   "impact": "Ölçüm gözüyle: büyük perakendeciler satış verisini birden çok ölçüm şirketine açıyor; retail media ve kategori raporlarında kapsam boşlukları küçülüyor. Veri ABD'ye ait; Türkiye'de benzer perakendeci veri anlaşmaları izlenmeli.",
+   "action": "Perakende ölçüm sağlayıcınızdan raporlarınızda hangi büyük zincirlerin kasa verisinin bulunmadığını ve bunun pay hesabına etkisini isteyin.",
+   "counterView": "358 milyar dolar NIQ'nun kendi tahmini; bağımsız doğrulama yok. Anlaşmanın kapsamı ve başlangıcı açıklanmadığı için etkisi şimdilik belirsiz.",
+   "sources": [
+    {
+     "name": "PPC Land • NIQ wins Best Buy sales data as $358bn in US tech sits outside its panels",
+     "url": "https://ppc.land/niq-wins-best-buy-sales-data-as-358bn-in-us-tech-sits-outside-its-panels/",
+     "published": "9 Aralık 2026, 10.08 UTC",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ],
+   "image": {
+    "url": "https://ppc.land/content/images/2026/12/niq-best-buy-pos-data-us-consumer-tech-measurement-agency-research-jigsaw-missing-piece.jpg",
+    "alt": "Eksik yapboz parçası illüstrasyonu",
+    "credit": "PPC Land",
+    "sourceUrl": "https://ppc.land/niq-wins-best-buy-sales-data-as-358bn-in-us-tech-sits-outside-its-panels/"
+   }
+  },
+  {
+   "id": "yaratici-mecra-uber-eats-build-your-own-super-bowl",
+   "title": "Yaratıcı Mecra: Uber Eats 'Build Your Own Super Bowl Ad' – Super Bowl reklamını izleyiciye kurdurmak",
+   "region": "Global",
+   "category": "Yaratıcı Mecra",
+   "layer": "Marka ve kampanya",
+   "market": "ABD",
+   "eventDate": "Şubat 2026 (Super Bowl haftası); Cannes Lions Media Grand Prix 24 Haziran 2026",
+   "label": "Ödüllü vaka (kategori dışı)",
+   "summary": "Uber Eats, Super Bowl filmini tek yönlü yayın olmaktan çıkarıp uygulamada izleyicinin kendi versiyonunu kurduğu bir medya deneyimine çevirdi; kampanya 2026 Cannes Lions Media Grand Prix aldı.",
+   "body": [
+    "Marka: Uber Eats; ülke ABD, 2026. Ajanslar: Special (fikir), PHD (medya), Biscuit Filmworks (yapım).",
+    "Super Bowl'dan bir hafta önce kullanıcılar uygulamada 'malzeme' seçerek sahne, şaka ve ünlü kadrosuyla kendi reklamını kurdu.",
+    "MediaPost'a göre 1.000'den fazla kombinasyon vardı; kurulan filmler paylaşıldı ve maç günü indirimlerini açtı.",
+    "Uber Eats beyanı: önceki satış rekoru 36 milyon doları aşan farkla geçildi, Super Bowl haftasında 3,7 milyon ek uygulama ziyareti.",
+    "Aynı beyana göre 325.000 katılımcı, indirim kullanım oranı %38; katılımcıların %40'ından fazlası düzenli kullanıcı değildi."
+   ],
+   "impact": "Mecra gözüyle: en pahalı TV kuşağı tek gösterimle bitmedi, öncesinde bir haftalık uygulama içi katılımla uzatıldı ve doğrudan satışa bağlandı. TV'nin erişimi ile uygulamanın ölçülebilirliği aynı fikrin parçası oldu.",
+   "action": "Büyük maç veya yılbaşı kuşağı alımlarınızda TV filmini uygulama ya da QR ile izleyicinin değiştirebildiği, indirime bağlı bir ön kampanyayla eşleştirmeyi planlayın.",
+   "counterView": "Sonuçlar Uber Eats'in kendi beyanı; bağımsız doğrulama yok ve kaynaklar 36 milyon doları farklı ifade ediyor (rekor farkı / gelir artışı). Fikir güçlü ünlü kadrosu ve uygulama tabanı gerektiriyor; küçük markada maliyet ölçeklenmeyebilir.",
+   "learning": "Tartışma sorusu: Bu 'reklamı izleyici kursun' kurgusu Türkiye'de derbi gecesi veya yılbaşı kuşağında hangi çikolata ya da atıştırmalık markasına uyarlanabilir?",
+   "sources": [
+    {
+     "name": "MediaPost • Uber Eats' 'Build Your Own Super Bowl' Wins Lions Media Grand Prix",
+     "url": "https://www.mediapost.com/publications/article/416074/uber-eats-build-your-own-super-bowl-wins-lions.html",
+     "published": "24 Haziran 2026",
+     "country": "ABD",
+     "language": "İngilizce"
+    },
+    {
+     "name": "LBB Online • Uber Eats / Special Cannes Grand Prix 2026",
+     "url": "https://lbbonline.com/news/uber-eats-special-cannes-grand-prix-2026",
+     "published": "24 Haziran 2026",
+     "country": "Birleşik Krallık",
+     "language": "İngilizce"
+    },
+    {
+     "name": "EMARKETER • Uber Eats earned Cannes' top media honor with an interactive ad strategy",
+     "url": "https://www.emarketer.com/content/uber-eats-earned-cannes--top-media-honor-with-interactive-ad-strategy",
+     "published": "25 Haziran 2026",
+     "country": "ABD",
+     "language": "İngilizce"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  {
+   "layer": "Reklam pazarı ve para",
+   "region": "Global",
+   "text": "AdRoll Q4 2026 raporu: 1 Ekim-29 Kasım'da yeni ziyaretçiye display CPM'i 2025'e göre %44,6, retargeting %18 düştü.",
+   "source": "PPC Land (AdRoll raporu ve 8 Aralık GlobeNewswire duyurusu aktarımı)",
+   "url": "https://ppc.land/adroll-holiday-display-ads-for-new-shoppers-cost-44-6-less-than-in-2025/",
+   "published": "2026-12-09"
+  },
+  {
+   "layer": "Platform ve ürün",
+   "region": "Global",
+   "text": "Amazon Ads Data Manager, 30 Kasım sürüm notuyla 17 v1 API işlemini açık betaya aldı; eski uç noktalar için kapanış tarihi yok.",
+   "source": "PPC Land (Amazon Ads API sürüm notları aktarımı)",
+   "url": "https://ppc.land/amazon-builds-a-second-front-door-for-advertiser-data/",
+   "published": "2026-12-09"
+  },
+  {
+   "layer": "Platform ve ürün",
+   "region": "Global",
+   "text": "Google, kişiselleştirilmiş reklam politikasında 351 günde altı değişiklik bildirdi; YouTube'da alkol reklamına 30 Ekim'den kişiselleştirme izni bunlardan biri.",
+   "source": "PPC Land (Google Ads politika bildirimleri derlemesi)",
+   "url": "https://ppc.land/google-edited-its-ad-targeting-rulebook-six-times-in-under-a-year/",
+   "published": "2026-12-09"
+  },
+  {
+   "layer": "Düzenleme ve sektör",
+   "region": "Global",
+   "text": "IAB 2027 takvimini açıkladı: CreatorFronts 14-15 Eylül'de iki güne çıkıyor ve podcast ile oyunu kapsıyor; NewFronts 22-25 Mart.",
+   "source": "PPC Land (IAB 8 Aralık duyurusu aktarımı)",
+   "url": "https://ppc.land/iab-folds-podcast-and-gaming-into-a-two-day-creatorfronts-for-2027/",
+   "published": "2026-12-09"
+  },
+  {
+   "layer": "Medya tüketimi ve izleyici",
+   "region": "Global",
+   "text": "Pinterest Predicts 2027 21 trend ve 189 büyüme oranı yayımladı; dönem, pazar ve yöntem belirtilmedi.",
+   "source": "PPC Land (Pinterest İngiltere haber odası, 8 Aralık, aktarımı)",
+   "url": "https://ppc.land/pinterests-2027-forecast-21-trends-189-numbers-and-no-time-frame/",
+   "published": "2026-12-09"
+  }
+ ],
+ "trBoxes": [
+  {
+   "id": "dizi",
+   "title": "TV Dizi Gündemi",
+   "status": "ok",
+   "items": [
+    {
+     "entity": "Haysiyet",
+     "channel": "Kanal D",
+     "text": "Dizi 13. bölümüyle bu akşam final yapıyor; Regaip Gecesi özel programı nedeniyle akışta 20.00 yerine 20.45'te.",
+     "date": "2026-12-10",
+     "published": "2026-12-10",
+     "source": "Genç Gazete (10 Aralık yayın akışı); Elips Haber, Alanya Net Haber",
+     "url": "https://www.gencgazete.net/10-aralik-2026-persembe-tv-yayin-akisi-bu-aksam-hangi-diziler-maclar-ve-programlar-var",
+     "label": "Haber kaynaklı (Kanal D akışı açılmadı)",
+     "change": "Önceki bilgi: final 10 Aralık perşembe 20.00. Güncel: aynı gün 20.45 (Kanal D 19.40'ta Regaip Gecesi Özel).",
+     "meaning": "Perşembe prime time'da Kanal D 45 dakika geç başlıyor; Muhtemel Aşk, Güneşin Doğduğu Yer ve TRT 1'in 20.45 Trabzonspor maçıyla aynı kuşakta final rekabeti var. Spot zamanlamasını kontrol edin."
+    },
+    {
+     "entity": "Başkalarının Hayatı",
+     "channel": "Star TV",
+     "text": "Dizinin 11. bölümle 12 Aralık cumartesi 20.00'de final yapacağı yazılıyor; Star TV ve Ay Yapım açıklama yapmadı.",
+     "date": "2026-12-12",
+     "published": "2026-12-06",
+     "source": "Nefes (Birsen Altuntaş atfı); Haber Kenti",
+     "url": "https://www.nefes.com.tr/iki-dizi-birden-final-yapiyor-televizyonda-yaprak-dokumu-suruyor-169136",
+     "label": "Kulis",
+     "change": "3 Aralık sayısında '10. bölümde veda' kulisi verilmişti; güncel iddia 11. bölüm, 12 Aralık.",
+     "meaning": "Cumartesi prime time'da Star'ın yerine ne geleceği belirsiz; Ocak cumartesi planlarında yedek kuşak düşünün."
+    },
+    {
+     "entity": "Muhtemel Aşk",
+     "channel": "Show TV",
+     "text": "Dizinin resmî sosyal medya hesabı final iddialarına yanıt verdi, yapımın sürdüğünü vurguladı; takvim vermedi. Bu akşam 25. bölüm 20.00'de.",
+     "date": "2026-12-06",
+     "published": "2026-12-06",
+     "source": "Milli Gazete",
+     "url": "https://www.milligazete.com.tr/muhtemel-ask-26-bolumde-mi-bitecek-dizinin-resmi-hesabindan-final-iddialarina-ne-yanit-geldi",
+     "label": "Gecikmeli fakat önemli (haber kaynaklı)",
+     "change": "8 Aralık sayısı '17 Aralık'ta 26. bölümle final' iddiasını vermişti; dizinin hesabı iddiayı doğrulamadı.",
+     "meaning": "17 Aralık finali kesin değil; perşembe Show TV kuşağına ilişkin plan değişikliklerini resmî duyuruya kadar beklemede tutun."
+    }
+   ]
+  },
+  {
+   "id": "telekom",
+   "title": "Telekomünikasyon Gündemi",
+   "status": "ok",
+   "items": [
+    {
+     "entity": "Türk Telekom",
+     "text": "Türk Telekom'un 1,22 milyar dolarlık uluslararası kredisine 8 Aralık'ta iki banka daha katıldı, banka sayısı 16'ya çıktı; kredi 5G ve fiber yatırımlarını da finanse ediyor.",
+     "date": "2026-12-08",
+     "published": "2026-12-09",
+     "source": "CNBC-e (KAP bildirimi aktarımı)",
+     "url": "https://www.cnbce.com/borsa/turk-telekomun-ttkom-122-milyar-dolarlik-kredisine-iki-banka-daha-katildi-h43664",
+     "label": "Şirket bildirimi (ikincil aktarım)",
+     "meaning": "5G ve fiber yatırımına finansman kesinleşiyor; 2027'de 5G hız ve kapsama vaatli tüketici iletişiminin artacağına işaret (bizim okumamız)."
+    }
+   ]
+  }
+ ],
+ "attitudeRadar": {
+  "note": "Günün haberlerinden okunan sinyaller; tek kaynaklı veya şirket ölçümüne dayananlar İşaret'tir.",
+  "items": [
+   {
+    "tag": "AI kreatifin kabulü",
+    "text": "System1 testinde AI ile üretilen Coca-Cola filmi Noel listesinin tepesinde; tanıdık marka kodu üretim tekniğinden daha belirleyici görünüyor.",
+    "basis": "İşaret",
+    "recurrence": "Yeni",
+    "refs": [
+     "system1-noel-coca-cola-ai-reklam-birinci"
+    ]
+   },
+   {
+    "tag": "veri altyapısında birleşme",
+    "text": "Zeta–Tealium alımı ve Amazon'un yeni veri API'si: müşteri verisini toplayan ve aktive eden araçlar aynı çatıya veya platforma çekiliyor.",
+    "basis": "İşaret",
+    "recurrence": "Yeni",
+    "refs": [
+     "zeta-global-tealium-alimini-tamamladi"
+    ]
+   },
+   {
+    "tag": "performans maliyeti",
+    "text": "AdRoll verisinde yılbaşı döneminde yeni ziyaretçiye display CPM'i %44,6 düştü; ucuzlayan erişim, artan dönüşüm baskısıyla birlikte okunmalı.",
+    "basis": "İşaret",
+    "recurrence": "Tekrar ediyor"
+   }
+  ]
+ },
+ "matchesWindow": "10-13 Aralık 2026",
+ "matches": [
+  {
+   "date": "2026-12-10",
+   "time": "19:30",
+   "sport": "Kadın voleybolu",
+   "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo), A Grubu",
+   "home": "Eczacıbaşı Dynavit",
+   "away": "Alianza Lima",
+   "broadcaster": null,
+   "source": "https://www.politikam.com/vakifbank-eczacibasi-kulupler-dunya-sampiyonasi-2026",
+   "note": "Tek ikincil kaynak (Politikam); yayıncı teyitsiz."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:45",
+   "sport": "Futbol",
+   "competition": "UEFA Konferans Ligi, lig aşaması",
+   "home": "Trabzonspor",
+   "away": "Jablonec",
+   "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+   "source": "https://www.gencgazete.net/10-aralik-2026-persembe-tv-yayin-akisi-bu-aksam-hangi-diziler-maclar-ve-programlar-var",
+   "note": "TRT 1 akışında 20.45 (Genç Gazete, Elips Haber); hak sahibi tablosu. TRT Spor sayfası açılmadı."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "20:45",
+   "sport": "Basketbol",
+   "competition": "THY EuroLeague, 16. hafta",
+   "home": "Fenerbahçe Beko",
+   "away": "Anadolu Efes",
+   "broadcaster": "S Sport / S Sport Plus",
+   "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386021/fenerbahce_anadolu-efes/blitztabelle",
+   "tags": [
+    "Derbi"
+   ],
+   "note": "Saat S Sport Plus EuroLeague sayfası (20.45) ve Sportschau (18.45 CET); kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "23:00",
+   "sport": "Futbol",
+   "competition": "UEFA Avrupa Ligi, lig aşaması 6. hafta",
+   "home": "Bayer Leverkusen",
+   "away": "Beşiktaş",
+   "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+   "source": "https://www.gencgazete.net/10-aralik-2026-persembe-tv-yayin-akisi-bu-aksam-hangi-diziler-maclar-ve-programlar-var",
+   "note": "TRT 1 akışında 23.00 (Genç Gazete, Elips Haber; Milli Gazete de 23.00)."
+  },
+  {
+   "date": "2026-12-10",
+   "time": "23:00",
+   "sport": "Kadın voleybolu",
+   "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo), B Grubu",
+   "home": "VakıfBank",
+   "away": "Sesi Bauru",
+   "broadcaster": null,
+   "source": "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/09/vakifbank-kulupler-dunya-sampiyonasinda-yari-finalde",
+   "note": "Saat Sabah (9 Aralık) ve Politikam; VakıfBank 9 Aralık'ta Al Ahly'yi 3-0 yendi. Yayıncı teyitsiz."
+  },
+  {
+   "date": "2026-12-11",
+   "time": "19:00",
+   "sport": "Basketbol",
+   "competition": "THY EuroLeague, 16. hafta",
+   "home": "Dubai Basketball",
+   "away": "Beşiktaş",
+   "broadcaster": "S Sport / S Sport Plus",
+   "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386036/dubai-basketball_besiktas-jk/blitztabelle",
+   "note": "Saat Sportschau 17.00 (CET varsayımıyla); kanal ayrımı maç bazında teyitsiz."
+  },
+  {
+   "date": "2026-12-12",
+   "time": "19:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 15. hafta",
+   "home": "Eyüpspor",
+   "away": "Galatasaray",
+   "broadcaster": "beIN Sports",
+   "source": "https://beinsports.com.tr/haber/bu-hafta-hangi-mac-hangi-kanalda-23",
+   "note": "Saat New Göktürk (9 Aralık) ve beIN listesi; beIN SPORTS 1 bilgisi sayfa özetinden, kanal ayrımı teyitsiz."
+  },
+  {
+   "date": "2026-12-13",
+   "time": "19:00",
+   "sport": "Futbol",
+   "competition": "Trendyol Süper Lig, 15. hafta",
+   "home": "Fenerbahçe",
+   "away": "Trabzonspor",
+   "broadcaster": "beIN Sports",
+   "source": "https://www.aspor.com.tr/fenerbahce/2026/12/07/fenerbahce-trabzonspor-maci-ne-zaman-saat-kacta",
+   "note": "Saat A Spor (7 Aralık) ve beIN listesi; kanal ayrımı maç bazında teyitsiz."
+  }
+ ],
+ "highlights": [
+  "System1: İngiltere'nin final Noel listesinde AI ile üretilen Coca-Cola filmi eşitlik bozmayla birinci; dokuz reklam 5,9 yıldızda.",
+  "Vevo 2027'nin ilk çeyreğinde kapanıyor; müzik videoları sanatçıların resmî YouTube kanallarında kalıyor.",
+  "Haysiyet bu akşam Kanal D'de Regaip Gecesi programı sonrası 20.45'te final yapıyor; TRT 1'de iki Avrupa maçı var."
+ ],
+ "watchlist": [
+  "Başkalarının Hayatı (12 Aralık) ve Muhtemel Aşk (17 Aralık) final iddiaları: kanal teyidi yok; Muhtemel Aşk hesabı devam diyor.",
+  "Haysiyet'in boşalttığı Kanal D perşembe kuşağı: Karakuyu 17 Aralık 20.00 (haber kaynaklı).",
+  "FIVB Kulüpler Dünya Şampiyonası yarı final eşleşmeleri ve saatleri (12 Aralık), final günü 13 mü 14 mü (kaynaklar çelişiyor).",
+  "Omnicom Media/Magna Aralık küresel reklam tahmini hâlâ görülmedi.",
+  "Susuz Yaz hakkında RTÜK incelemesinin sonucu (8 Aralık'tan beri yeni bilgi yok).",
+  "Vevo kapanışının Türkiye'deki müzik videosu alımlarına yansıması."
+ ],
+ "limitations": [
+  "Seçki: pencere içinde (9 Aralık 08:05 sonrası) yayımlanmış ama olayı 8 Aralık'a ait üç global kart 'Gecikmeli fakat önemli' etiketli (Vevo, Zeta–Tealium, NIQ–Best Buy).",
+  "Türkiye kutuları 3 hedefinin altında (2 kutu: dizi, telekom). Kontrol tamamlanamadı: medya-reklam (MediaCat liste sayfalarında pencere içi Türkiye haberi yok; Marketing Türkiye izin ve robots hatası; Campaign TR haber sayfaları izin hatası), diğer/rakip markalar (marka adlarıyla aramada pencere içi gelişme çıkmadı; şirket sayfaları çarşamba turu dışında). 'Gelişme yok' denemez.",
+  "Kontrol tamamlanamadı: TV takvimi. 7 kanalın resmî akış sayfası açılamadı (Kanal D izin; diğerleri arama sonucunda çıkmadı). Perşembe akşamı iki ikincil derlemeyle (Genç Gazete, Elips Haber) karşılaştırıldı; tabloda Haysiyet final saati ve TRT 1 perşembe maç kaydı güncellendi, diğer kayıtların kontrol tarihi ilerletilmedi.",
+  "Sinema kutusu yazılmadı: vizyon taraması cuma yapılır.",
+  "Spor: TFF (arama yalnız eski sezon sayfası verdi), TBF (yalnız arama), VolleyStation ve TRT Spor (istemci hatası) açılamadı; beIN listesinde yalnız ilk maç satırı doğrudan okundu. Voleybol Aktüel'e (3 Kasım) göre Sultanlar Ligi 13. haftada üç büyükler arasında derbi yok; VolleyStation açılmadığı için kontrol tamamlanamadı. FIVB yarı final saat/eşleşme ve yayıncılar bulunamadı. Real Madrid–Barcelona bu hafta bulunamadı (resmî fikstür okunmadı).",
+  "Dijital gündem (social) bu sayıda yok: Google Trends yalnız 26 Ekim tarihli eski kopya döndürdü; Netflix Top 10 resmî sayfası denenmedi (yalnız üçüncü taraf FlixPatrol açıldı, kullanılmadı); Spotify 2026 Türkiye listesi 4 Aralık'ta verildi; YouTube yıl sonu listesi yalnız ABD.",
+  "Media Guru: kontrol tamamlanamadı. Ehrenberg-Bass açık erişim raporları ve Amplified haber sayfası açıldı, yeni yayın görülmedi (sayfalar eski kopya olabilir); LinkedIn ve akademik dergiler denenmedi.",
+  "Radar yayın yasağı/mücbir durum: RTÜK ve Reklam Kurulu için yalnız arama yapıldı; pencere içi resmî karar bulunamadı (son Reklam Kurulu toplantısı 12 Kasım).",
+  "Kaynak payı: dört global kartın üçü ve beş kısa sinyalin tamamı PPC Land aktarımı; asıl bültenler (System1, Business Wire, GlobeNewswire, IAB, Pinterest) bu sabah açılmadı. PPC Land sayfaları 9 Aralık tarihli saklı kopyalardan okundu.",
+  "Görsel: 5 ana haberin 4'ünde görsel var (Uber Eats vakasında doğrulanmış görsel adresi bulunamadı); PPC Land görselleri illüstrasyondur."
+ ],
+ "corrections": []
+}

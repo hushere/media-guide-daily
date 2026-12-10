@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-10",
+ "sources": {
+  "tv-atv": {
+   "status": "not_checked",
+   "note": "Resmî akış kanal bazlı aramada çıkmadı; doğrudan deneme yapılmadı. Perşembe kuşağı Genç Gazete ve Elips Haber derlemelerinden (ikincil)."
+  },
+  "tv-now": {
+   "status": "not_checked",
+   "note": "Resmî akış kanal bazlı aramada çıkmadı; doğrudan deneme yapılmadı. Perşembe kuşağı Genç Gazete ve Elips Haber derlemelerinden (ikincil)."
+  },
+  "tv-show": {
+   "status": "not_checked",
+   "note": "Resmî akış kanal bazlı aramada çıkmadı; doğrudan deneme yapılmadı. Perşembe kuşağı Genç Gazete ve Elips Haber derlemelerinden (ikincil)."
+  },
+  "tv-star": {
+   "status": "not_checked",
+   "note": "Resmî akış kanal bazlı aramada çıkmadı; doğrudan deneme yapılmadı. Perşembe kuşağı Genç Gazete ve Elips Haber derlemelerinden (ikincil)."
+  },
+  "tv-trt1": {
+   "status": "not_checked",
+   "note": "Resmî akış kanal bazlı aramada çıkmadı; doğrudan deneme yapılmadı. Perşembe kuşağı Genç Gazete ve Elips Haber derlemelerinden (ikincil)."
+  },
+  "tv-tv8": {
+   "status": "not_checked",
+   "note": "Resmî akış kanal bazlı aramada çıkmadı; doğrudan deneme yapılmadı. Perşembe kuşağı Genç Gazete ve Elips Haber derlemelerinden (ikincil)."
+  },
+  "tv-kanald": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "PROVENANCE_REQUIRED, doğrudan deneme; 'site:kanald.com.tr' aramasında resmî URL çıkmadı"
+  },
+  "tv-birsen": {
+   "status": "inaccessible",
+   "error": "other",
+   "note": "Aramada çıkmadı; Birsen atıfları Nefes ve Milli Gazete üzerinden"
+  },
+  "tv-televizyongazetesi": {
+   "status": "search_only",
+   "note": "Haysiyet final sayfası yalnız arama sonucunda görüldü"
+  },
+  "tv-canlitv-haftalik": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "spor-tff": {
+   "status": "search_only",
+   "note": "Arama sonucundaki tff.org hafta=15 sayfası 2020-21 sezonuna aitti; 2026-27 programı okunmadı"
+  },
+  "spor-tbf": {
+   "status": "search_only",
+   "note": "Yalnız arama sonucu görüldü"
+  },
+  "spor-tvf": {
+   "status": "partial",
+   "relevant": false,
+   "note": "tvf.org.tr Sultanlar Ligi sayfası açıldı; 13. hafta programı yok. 13. hafta haberi 2024 tarihli eski sayfa"
+  },
+  "spor-volleystation": {
+   "status": "inaccessible",
+   "error": "other",
+   "note": "Arama sonucundan açma denemesi istemci hatası (client_error)"
+  },
+  "spor-ssportplus": {
+   "status": "partial",
+   "relevant": true,
+   "note": "/euroleague/ sayfası açıldı: 10 Aralık 20.45 Fenerbahçe–Anadolu Efes"
+  },
+  "spor-bein": {
+   "status": "partial",
+   "relevant": true,
+   "note": "'Bu hafta hangi maç hangi kanalda' (15. hafta) açıldı; ilk satır doğrudan, kalanı özetten; fikstür sayfası 14. haftayı gösterdi"
+  },
+  "spor-trtspor": {
+   "status": "inaccessible",
+   "error": "other",
+   "note": "Trabzonspor–Jablonec ve Leverkusen–Beşiktaş 'TRT 1'de' haberleri aramada göründü; açma denemesi istemci hatası"
+  },
+  "spor-sporekrani": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "spor-kulup-mac-merkezleri": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "sektor-mediacat": {
+   "status": "partial",
+   "relevant": true,
+   "note": "'medya ajansı' ve 'konkur' etiket listeleri ve Vevo haberi okundu; pencere içi Türkiye haberi görülmedi; 'reklam ajansları' kategori sayfası site hatası"
+  },
+  "sektor-marketingturkiye": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Ana sayfa PROVENANCE_REQUIRED; /feed/ robots"
+  },
+  "sektor-campaigntr": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Kampanyalar/Türkiye listesi açıldı (tarih yok); haber sayfaları PROVENANCE_REQUIRED"
+  },
+  "sektor-rtuk-reklamkurulu": {
+   "status": "search_only",
+   "note": "Pencere içi RTÜK veya Reklam Kurulu kararı aramada çıkmadı; son Reklam Kurulu toplantısı 12 Kasım (375)"
+  },
+  "dijital-trends-tr": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Arama sonucu URL açıldı ama 26 Ekim tarihli eski kopya döndü; kullanılmadı"
+  },
+  "dijital-netflix-tr": {
+   "status": "not_checked",
+   "note": "Yalnız üçüncü taraf FlixPatrol açıldı"
+  },
+  "global-ppcland": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Ana sayfa (9 Aralık 13.38 UTC kopyası) ve 9 makale okundu"
+  },
+  "rakip-marka-arama": {
+   "status": "search_only",
+   "note": "Ülker/ETİ/Nestlé/Ferrero toplu arama; diğer markalar ayrı aranmadı; pencere içi gelişme çıkmadı"
+  },
+  "haber-cnbce": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Türk Telekom kredi haberi (9 Aralık 18.47) okundu"
+  },
+  "haber-pazarlamasyon": {
+   "status": "search_only",
+   "note": "Aramada pencere içi öğe çıkmadı"
+  },
+  "haber-webrazzi": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "haber-aa": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "haber-ekonomim": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "haber-dunya": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "haber-perakendeorg": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "dizi-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Haysiyet, Başkalarının Hayatı, Muhtemel Aşk, Susuz Yaz, Menekşe, Hamal, Karakuyu, Engin Akyürek dizisi aramaları yapıldı"
+  },
+  "sinema-vizyon-arama": {
+   "status": "not_checked",
+   "note": "Cuma taraması"
+  },
+  "telekom-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Turkcell, Türk Telekom, Vodafone aramaları yapıldı"
+  },
+  "telekom-turkcell": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "telekom-turktelekom": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "telekom-vodafone": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "telekom-kap": {
+   "status": "not_checked",
+   "note": ""
+  },
+  "guru-byron-sharp": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ehrenberg-Bass açık erişim rapor sayfası açıldı (en yeni Kasım 2025; eski kopya olabilir); LinkedIn/dergiler denenmedi"
+  },
+  "guru-steven-bellman": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ehrenberg-Bass açık erişim rapor sayfası açıldı (en yeni Kasım 2025; eski kopya olabilir); LinkedIn/dergiler denenmedi"
+  },
+  "guru-virginia-beal": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ehrenberg-Bass açık erişim rapor sayfası açıldı (en yeni Kasım 2025; eski kopya olabilir); LinkedIn/dergiler denenmedi"
+  },
+  "guru-erica-riebe": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ehrenberg-Bass açık erişim rapor sayfası açıldı (en yeni Kasım 2025; eski kopya olabilir); LinkedIn/dergiler denenmedi"
+  },
+  "guru-karen-nelson-field": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Amplified haber sayfası açıldı (son kayıt 19 Ekim 2026)"
+  }
+ }
+}

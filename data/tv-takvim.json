@@ -1,7 +1,7 @@
 {
  "title": "Haftalık Dizi Takvimi",
- "updated": "2026-12-09",
- "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (9 Aralık 2026: resmî akışların hiçbiri açılamadı; yalnız TRT 1 çarşamba maç kaydı ikincil derlemeyle eklendi, diğer kayıtların checked tarihi ilerletilmedi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
+ "updated": "2026-12-10",
+ "note": "Kayıtlar her gün kanalların resmî yayın akışı sayfalarından kontrol edilir (10 Aralık 2026: resmî akışların hiçbiri açılamadı; Kanal D perşembe Haysiyet finali 20.45 ve TRT 1 perşembe maç kaydı iki ikincil derlemeyle (Genç Gazete, Elips Haber) güncellendi, diğer kayıtların checked tarihi ilerletilmedi). Yeni bölümle yayındaki dizide yalnız saat görünür. Tekrar (TKR) veya yerine konan program gösterilir. Başlamayan diziler Yeni Dizi veya Yeni Sezon olarak, tarih yoksa 'Başlangıç tarihi açıklanmadı' ile durur.",
  "channels": [
   "ATV",
   "KANAL D",
@@ -90,9 +90,11 @@
    "day": "Perşembe",
    "title": "Haysiyet",
    "status": "yayinda",
-   "time": "20.00",
-   "checked": "2026-12-08",
-   "source": "https://www.kanald.com.tr/yayin-akisi"
+   "time": "20.45",
+   "checked": "2026-12-10",
+   "source": "https://www.gencgazete.net/10-aralik-2026-persembe-tv-yayin-akisi-bu-aksam-hangi-diziler-maclar-ve-programlar-var",
+   "tag": "final",
+   "final": "2026-12-10"
   },
   {
    "channel": "KANAL D",
@@ -362,14 +364,14 @@
   },
   {
    "channel": "TRT 1",
-   "day": "Çarşamba",
-   "title": "LASK - Fenerbahçe",
+   "day": "Perşembe",
+   "title": "Trabzonspor - Jablonec",
    "status": "kanal-teyitli",
-   "time": "23.00",
+   "time": "20.45",
    "air": "mac",
-   "checked": "2026-12-09",
-   "source": "https://ilkses.com.tr/genel/9-aralik-2026-carsamba-tv-yayin-akisi-bugun-hangi-kanalda-ne-var-470466",
-   "note": "TRT 1 akışında 23.00 (ikincil derleme)"
+   "checked": "2026-12-10",
+   "source": "https://www.gencgazete.net/10-aralik-2026-persembe-tv-yayin-akisi-bu-aksam-hangi-diziler-maclar-ve-programlar-var",
+   "note": "TRT 1 akışında 20.45; ardından 23.00 Leverkusen - Beşiktaş (iki ikincil derleme: Genç Gazete, Elips Haber)"
   }
  ]
 }
