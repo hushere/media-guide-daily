@@ -1,6 +1,19 @@
 {
   "bulletins": [
     {
+      "date": "2026-12-11",
+      "title": "AB mahkemesi Meta'nın rızasız reklam yasağını onayladı; Spotify reklam birimini yeniden yapılandırıyor; Google 2026 Türkiye listesi çıktı",
+      "summary": "AB Genel Mahkemesi, Meta'nın davranışsal reklam yasağına itirazını reddetti; Spotify 400 kişilik küçülmeyle reklam birimini de yeniden kuruyor. Türkiye'de Google'ın yıl listesinde futbol ve Gemini önde, Amazon Prime ücreti 99,90 TL'ye çıktı.",
+      "edition": "selection",
+      "articleCount": 4,
+      "categories": [
+        "Dijital & AI",
+        "Yaratıcı Mecra",
+        "Ölçüm & Araştırma"
+      ],
+      "review": "approved"
+    },
+    {
       "date": "2026-12-10",
       "title": "AI ile üretilen Coca-Cola reklamı System1'in Noel listesinde zirvede; Vevo 2027'de kapanıyor; Haysiyet bu akşam final",
       "summary": "System1'in İngiltere Noel sıralamasında yapay zekâyla üretilen Coca-Cola filmi eşitlik bozmayla birinci oldu. Vevo 2027'nin ilk çeyreğinde kapanıyor, Zeta Tealium alımını tamamladı. Türkiye'de Regaip Kandili akşamında Haysiyet 20.45'te final yapıyor.",

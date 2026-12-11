@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-11",
+ "sources": {
+  "tv-atv": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Doğrudan deneme PROVENANCE_REQUIRED; 'yayın akışı 11 Aralık' aramalarında resmî sayfa çıkmadı."
+  },
+  "tv-now": {
+   "status": "not_checked",
+   "note": "Doğrudan deneme yapılmadı; kanal bazlı aramada resmî sayfa çıkmadı. Cuma kuşağı Genç Gazete, İlkses, Elips derlemelerinden (ikincil)."
+  },
+  "tv-show": {
+   "status": "not_checked",
+   "note": "Doğrudan deneme yapılmadı; kanal bazlı aramada resmî sayfa çıkmadı. Cuma kuşağı Genç Gazete, İlkses, Elips derlemelerinden (ikincil)."
+  },
+  "tv-star": {
+   "status": "not_checked",
+   "note": "Doğrudan deneme yapılmadı; kanal bazlı aramada resmî sayfa çıkmadı. Cuma kuşağı Genç Gazete, İlkses, Elips derlemelerinden (ikincil)."
+  },
+  "tv-trt1": {
+   "status": "not_checked",
+   "note": "Doğrudan deneme yapılmadı; kanal bazlı aramada resmî sayfa çıkmadı. Cuma kuşağı Genç Gazete, İlkses, Elips derlemelerinden (ikincil)."
+  },
+  "tv-tv8": {
+   "status": "not_checked",
+   "note": "Doğrudan deneme yapılmadı; kanal bazlı aramada resmî sayfa çıkmadı. Cuma kuşağı Genç Gazete, İlkses, Elips derlemelerinden (ikincil)."
+  },
+  "tv-kanald": {
+   "status": "not_checked",
+   "note": "Doğrudan deneme yapılmadı; kanal bazlı aramada resmî sayfa çıkmadı. Cuma kuşağı Genç Gazete, İlkses, Elips derlemelerinden (ikincil)."
+  },
+  "tv-birsen": {
+   "status": "not_checked",
+   "note": "Arama sonucunda site çıkmadı; denenmedi."
+  },
+  "tv-televizyongazetesi": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Haysiyet final fragmanı sayfası (4 Ara, 9 Ara güncelleme) okundu; final saati kendi içinde çelişkili."
+  },
+  "spor-tff": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Doğrudan deneme izin hatası."
+  },
+  "spor-tbf": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Doğrudan deneme izin hatası."
+  },
+  "spor-volleystation": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Doğrudan deneme izin hatası; /tr/schedule/ yalnız aramada görüldü."
+  },
+  "spor-ssportplus": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Doğrudan deneme izin hatası."
+  },
+  "spor-trtspor": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Ana sayfa izin hatası; VakıfBank haberi istemci hatası."
+  },
+  "spor-tvf": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Ana sayfa izin hatası; arama sonucundan VakıfBank yarı final haberi (9 Ara) okundu."
+  },
+  "spor-bein": {
+   "status": "partial",
+   "relevant": true,
+   "note": "Ana sayfa izin hatası; arama sonucundan Süper Lig fikstür sayfası (15. hafta, önbellek) okundu; saatler UTC."
+  },
+  "spor-kulup-mac-merkezleri": {
+   "status": "not_checked",
+   "note": "Kulüp maç merkezleri denenmedi; UEFA Konferans Ligi fikstürü (uefa.com) ve Sportschau maç sayfaları kullanıldı."
+  },
+  "sektor-mediacat": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Ana sayfa izin hatası; Reklam Ajansları kategori sayfası (canlı) ve etiket sayfaları okundu; 10-11 Aralık'ta kutuya uygun Türkiye haberi görülmedi."
+  },
+  "sektor-marketingturkiye": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Ana sayfa izin hatası; alt sayfalar yalnız aramada görüldü."
+  },
+  "sektor-campaigntr": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Ana sayfa izin hatası."
+  },
+  "sektor-rtuk-reklamkurulu": {
+   "status": "search_only",
+   "note": "RTÜK ceza aramaları eski (Ağustos 2026) haberleri verdi; rtuk.gov.tr yasak sayfası eski karar gösterdi. Reklam Kurulu yalnız aramada."
+  },
+  "dijital-trends-tr": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Günlük trend sayfası izin hatası; Year in Search 2026 Türkiye ikincil kaynaklardan (Tamindir, PPC Land)."
+  },
+  "dijital-netflix-tr": {
+   "status": "inaccessible",
+   "error": "permission",
+   "note": "Tudum Top 10 izin hatası; JustWatch Kasım verisi (Teknoroid) yedek olarak kullanıldı."
+  },
+  "global-ppcland": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Ana sayfa (önbellek 10 Ara 06:57 UTC) ve 10 Aralık akşamı yayımlanan 7 makale okundu."
+  },
+  "rakip-marka-arama": {
+   "status": "opened",
+   "relevant": false,
+   "note": "14 şirketin marka adlarıyla aramalar yapıldı; pencere içi gelişme çıkmadı. Şirket sayfaları okunmadı (çarşamba turu)."
+  },
+  "haber-cnbce": {
+   "status": "search_only",
+   "note": "İlgisiz eski sonuç."
+  },
+  "haber-pazarlamasyon": {
+   "status": "partial",
+   "relevant": false,
+   "note": "Yalnız ETİ ajans haberi (Mayıs 2026, eski) açıldı."
+  },
+  "haber-webrazzi": {
+   "status": "search_only",
+   "note": "İlgili sonuç yok."
+  },
+  "haber-aa": {
+   "status": "inaccessible",
+   "error": "robots",
+   "note": "Rekabet Kurulu–Meta haberi robots nedeniyle açılmadı."
+  },
+  "haber-ekonomim": {
+   "status": "inaccessible",
+   "error": "robots",
+   "note": "Google soruşturma haberi robots_disallowed."
+  },
+  "haber-dunya": {
+   "status": "partial",
+   "relevant": false,
+   "note": "7 ve 9 Aralık yayın akışı galerileri okundu; 4 ve 8 Aralık sayfaları site hatası."
+  },
+  "haber-perakendeorg": {
+   "status": "not_checked"
+  },
+  "dizi-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Final, yeni dizi, erteleme aramaları; Milli Gazete, Politikam, İşçi Haber sayfaları okundu; pencere içi yeni dizi gelişmesi yalnız cuma akışında."
+  },
+  "sinema-vizyon-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Beyazperde takvim ve film sayfaları (önbellek), Posta, Politikam, Haber Kenti okundu."
+  },
+  "sinema-boxoffice": {
+   "status": "not_checked",
+   "note": "Aramada çıkmadı, denenmedi."
+  },
+  "sinema-paribu": {
+   "status": "not_checked",
+   "note": "Aramada çıkmadı, denenmedi."
+  },
+  "telekom-arama": {
+   "status": "opened",
+   "relevant": true,
+   "note": "Turkcell, Türk Telekom, Vodafone, BTK aramaları; Webtekno Vodafone CEO haberi (3 Ara) okundu; pencere içi gelişme çıkmadı."
+  },
+  "guru-byron-sharp": {
+   "status": "search_only",
+   "note": "Aramada pencere içi yeni yayın görülmedi; marketingscience.info rapor sayfası önbellek kopyası (en yeni Kasım 2025)."
+  },
+  "guru-steven-bellman": {
+   "status": "search_only",
+   "note": "Aramada pencere içi yeni yayın görülmedi; marketingscience.info rapor sayfası önbellek kopyası (en yeni Kasım 2025)."
+  },
+  "guru-virginia-beal": {
+   "status": "search_only",
+   "note": "Aramada pencere içi yeni yayın görülmedi; marketingscience.info rapor sayfası önbellek kopyası (en yeni Kasım 2025)."
+  },
+  "guru-erica-riebe": {
+   "status": "search_only",
+   "note": "Aramada pencere içi yeni yayın görülmedi; marketingscience.info rapor sayfası önbellek kopyası (en yeni Kasım 2025)."
+  },
+  "guru-karen-nelson-field": {
+   "status": "partial",
+   "relevant": false,
+   "note": "amplified.co ana sayfası önbellek kopyası okundu; son içerik 27 Kasım 2026."
+  }
+ }
+}

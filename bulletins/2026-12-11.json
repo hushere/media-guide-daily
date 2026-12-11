@@ -1,0 +1,683 @@
+{
+  "date": "2026-12-11",
+  "title": "AB mahkemesi Meta'nın rızasız reklam yasağını onayladı; Spotify reklam birimini yeniden yapılandırıyor; Google 2026 Türkiye listesi çıktı",
+  "summary": "AB Genel Mahkemesi, Meta'nın davranışsal reklam yasağına itirazını reddetti; Spotify 400 kişilik küçülmeyle reklam birimini de yeniden kuruyor. Türkiye'de Google'ın yıl listesinde futbol ve Gemini önde, Amazon Prime ücreti 99,90 TL'ye çıktı.",
+  "edition": "selection",
+  "window": "10 Aralık 2026 08:05 – 11 Aralık 2026 08:05 TSİ (Claude araştırması 07:45-08:05; 6 alt ajan + 3 sayfa okuma turu)",
+  "status": "published",
+  "source": {
+    "writer": "Claude"
+  },
+  "review": {
+    "status": "approved",
+    "reviewer": "Claude",
+    "reviewedAt": "2026-12-11T08:10+03:00",
+    "summary": "Asıl yayıncıdan okunan: AB Adalet Divanı basın bülteni 176/26 (Meta–EDPB), Spotify SEC 6-K, İngiltere CMA açıklaması, UEFA Konferans Ligi fikstürü, TVF VakıfBank haberi, beIN Süper Lig fikstür sayfası (önbellek), Volleyball World. İkincil kaynakla: VAB dizini, Bundeskartellamt raporu ve Amazon sinyali (PPC Land), MediaPost bileşik tahmini, TechCrunch, Mercado Livre vakası (Ads of the World, Marcas pelo Mundo), Google Year in Search (Tamindir, PPC Land), JustWatch (Teknoroid), TV akışı (Genç Gazete, İlkses, Elips), sinema tarihleri (Beyazperde), Vodafone (Webtekno), Amazon Prime fiyatı (Milli Gazete), EuroLeague saatleri (Sportschau). Açılamayan: 7 kanalın resmî akışı (ATV izin; diğer 6 denenmedi), TFF, TBF, TVF ana sayfa, VolleyStation, S Sport Plus, TRT Spor (izin), MediaCat ana sayfa, Marketing Türkiye, Campaign TR (izin), Google Trends TR ve Netflix Tudum (izin). Çıkarılan: RTÜK 41 yaptırım haberi (Ağustos 2026, eski), TFF–beIN ihalesi (1 Aralık'ta verildi), Spotify Türkiye Wrapped (4 Aralık'ta verildi), YouTube yıl sonu (4 Aralık'ta verildi), RTL AdAlliance Key Facts (rakam yok), Madison and Wall 2027 (iki kaynakta farklı), Pervaneler (8 Aralık'ta verildi)."
+  },
+  "articles": [
+    {
+      "id": "ab-genel-mahkeme-meta-davranissal-reklam-yasagi",
+      "title": "AB Genel Mahkemesi, Meta'nın davranışsal reklam yasağına itirazını reddetti",
+      "region": "Global",
+      "category": "Dijital & AI",
+      "layer": "Düzenleme ve sektör",
+      "market": "Avrupa Ekonomik Alanı",
+      "eventDate": "9 Aralık 2026 (Genel Mahkeme kararı, T-8/24)",
+      "label": "Gecikmeli fakat önemli",
+      "summary": "AB Genel Mahkemesi, Facebook ve Instagram verisinin rıza olmadan davranışsal reklamda kullanılmasını yasaklayan 2023 EDPB kararını hukuka uygun buldu.",
+      "body": [
+        "Genel Mahkeme 9 Aralık'ta Meta'nın EDPB'nin 27 Ekim 2023 tarihli acil bağlayıcı kararına açtığı davayı reddetti.",
+        "Yasak, Facebook ve Instagram kullanıcı verisinin davranışsal reklam için işlenmesini tüm Avrupa Ekonomik Alanı'nda kapsıyor.",
+        "Mahkeme 'sözleşme gereği' dayanağını reddetti: kişiselleştirilmiş reklam hizmet için objektif olarak zorunlu sayılmadı.",
+        "'Meşru menfaat' dayanağı da reddedildi; mahkemeye göre kullanıcılar bu işlemeyi makul biçimde beklemezdi.",
+        "Meta yalnız hukuki noktalarda, bildirimden itibaren iki ay on gün içinde Adalet Divanı'na temyiz edebilir."
+      ],
+      "impact": "Veri böyle: AB'de Meta'nın rıza almadan davranışsal hedefleme yapma yolu mahkemede de kapandı. Bizim okumamız: Avrupa'yı hedefleyen kampanyalarda Meta kitle büyüklükleri ve hedefleme seçenekleri rıza oranlarına daha bağımlı hâle gelir; Türkiye'deki hesaplar bu karardan doğrudan etkilenmez.",
+      "action": "Avrupa pazarlarını hedefleyen Meta kampanyalarında rıza veren kitle ile toplam kitle farkını raporlara ekleyin ve bağlamsal hedefleme alternatifini bütçede ayırın.",
+      "counterView": "Meta temyiz edebilir ve karar zaten 2023'ten beri uygulanan bir yasağı teyit ediyor; kısa vadede reklam ürününde yeni bir değişiklik açıklanmadı. Meta'nın karara tepkisi okunan kaynaklarda yok.",
+      "sources": [
+        {
+          "name": "Avrupa Birliği Adalet Divanı • Basın bülteni No 176/26 (T-8/24 Meta Platforms Ireland v EDPB)",
+          "url": "https://curia.europa.eu/site/jcms/p1_1000090477",
+          "published": "9 Aralık 2026",
+          "country": "Lüksemburg",
+          "language": "İngilizce"
+        },
+        {
+          "name": "PPC Land • Meta loses EU court fight on ad data",
+          "url": "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/",
+          "published": "10 Aralık 2026, 06.56 UTC",
+          "country": "İspanya",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://ppc.land/content/images/size/w1200/2026/12/meta-eu-general-court-behavioural-ad-data-ban-upheld-brass-gavel-crushed-dossier.jpg",
+        "alt": "Mahkeme tokmağı ve dosya illüstrasyonu",
+        "credit": "PPC Land",
+        "sourceUrl": "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/"
+      }
+    },
+    {
+      "id": "spotify-400-kisi-yeniden-yapilanma-reklam",
+      "title": "Spotify yaklaşık 400 kişiyi çıkarıyor; reklam birimi de yeniden yapılanmada",
+      "region": "Global",
+      "category": "Dijital & AI",
+      "layer": "Platform ve ürün",
+      "market": "Global",
+      "eventDate": "9 Aralık 2026 (SEC 6-K ve şirket duyurusu)",
+      "label": "Gecikmeli fakat önemli",
+      "summary": "Spotify, çalışanlarının yaklaşık %5'i olan 400 kişilik küçülme ve 2027'de ek yaklaşık 250 rolü etkileyebilecek bir yeniden yapılanma açıkladı; reklam birimi de etkilenenler arasında.",
+      "body": [
+        "9 Aralık tarihli SEC 6-K'ya göre yaklaşık 400 rol, çalışanların yaklaşık %5'i kaldırılıyor.",
+        "4. çeyrek için yaklaşık 40-45 milyon euro gider bekleniyor, büyük kısmı kıdem ödemesi.",
+        "2027'de işçi konseyi süreçlerine bağlı olarak yaklaşık 250 rol daha etkilenebilir; sonuç ve zamanlama belirsiz.",
+        "TechCrunch'a göre Hollanda ofisi kapanıyor, Almanya'da mühendislik azaltılıyor; etkilenen birimler arasında reklam var.",
+        "PPC Land'e göre ticari sponsorluklar reklam birimine bağlanıyor; bu ayrıntı 6-K'da yok."
+      ],
+      "impact": "Veri böyle: Spotify iyi bir çeyreğin ardından ekiplerini daha az merkezde topluyor ve reklam ile sponsorluğu tek çatıya alıyor. Bizim okumamız: ses ve podcast reklamı alan markalar için satış muhatapları ve paket yapısı 2027 başında değişebilir.",
+      "action": "Spotify ile süren 2027 ses ve podcast görüşmelerinde muhatap ekibi ve sponsorluk paketlerinin yeni yapıda nasıl satılacağını yazılı teyit edin.",
+      "counterView": "Şirket küçülmeyi büyüme döneminde verimlilik olarak sunuyor; reklam biriminden kaç kişinin etkilendiği açıklanmadı. Sponsorluk birleşmesi ikincil kaynağın aktarımı; Spotify'ın kendi duyurusu bu oturumda açılmadı.",
+      "sources": [
+        {
+          "name": "Spotify Technology S.A. • Form 6-K (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001639920/000114036126047437/ef20087389_6k.htm",
+          "published": "9 Aralık 2026",
+          "country": "ABD",
+          "language": "İngilizce"
+        },
+        {
+          "name": "TechCrunch • Spotify lays off 400 people as part of broad restructuring exercise",
+          "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+          "published": "9 Aralık 2026, 04.15 PST",
+          "country": "ABD",
+          "language": "İngilizce"
+        },
+        {
+          "name": "PPC Land • Spotify cuts 400 jobs because business is strong",
+          "url": "https://ppc.land/spotify-cuts-400-jobs-because-business-is-strong-its-co-ceos-say/",
+          "published": "10 Aralık 2026, 22.37 UTC",
+          "country": "İspanya",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/02/spotify-logo-phone-GettyImages-2236404299.jpg?w=1024",
+        "alt": "Telefon ekranında Spotify logosu",
+        "credit": "TechCrunch / Getty Images",
+        "sourceUrl": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/"
+      }
+    },
+    {
+      "id": "vab-tv-olcum-dizini-24-firma",
+      "title": "VAB'nin TV ölçüm dizini 24 firmaya çıktı; ikisi Viant'a ait",
+      "region": "Global",
+      "category": "Ölçüm & Araştırma",
+      "layer": "Medya tüketimi ve izleyici",
+      "market": "ABD",
+      "eventDate": "9 Aralık 2026 (VAB dizin güncellemesi)",
+      "label": "Sektör kuruluşu yayını (ikincil aktarım)",
+      "summary": "ABD'li video reklam kuruluşu VAB, gelişmiş TV ölçüm sağlayıcıları dizinini 20'den 24 firmaya genişletti; yeni girenler arasında Comscore ve Cint var.",
+      "body": [
+        "Dizin 9 Aralık'ta 24 şirkete ve 42 sayfaya çıktı; Temmuz 2026 sürümünde 20 şirket vardı.",
+        "Yeni eklenen dört firma: Cint, Comscore, IRIS.TV ve Jamloop; hiçbir şirket çıkarılmadı.",
+        "PPC Land'e göre listedeki IRIS.TV ve TVision Viant'a ait; Viant TVision'ı Mayıs 2026'da 40 milyon dolara aldı.",
+        "PPC Land sayımına göre 24 profilin 12'si vaka çalışması içeriyor; profiller şirketlerin kendi beyanı."
+      ],
+      "impact": "Veri böyle: ABD'de TV ölçümü tek para biriminden çok sağlayıcılı bir pazara dönüşüyor, ama sağlayıcıların bir kısmı envanter satan şirketlerle ortak. Bizim okumamız: alternatif ölçüm satın alırken ölçen ile satan arasındaki sahiplik bağı da sorgulanmalı.",
+      "action": "CTV ve TV kampanyalarında kullanılan üçüncü taraf ölçüm sağlayıcısının hangi yayıncı veya reklam teknolojisi şirketine ait olduğunu teklif aşamasında sorun.",
+      "counterView": "Dizin bir akreditasyon değil, şirketlerin kendi doldurduğu profillerden oluşuyor; VAB TV yayıncılarının kuruluşu ve TV lehine bir bakışı var. Türkiye'de TİAK tek para birimi olduğu için doğrudan karşılığı yok.",
+      "sources": [
+        {
+          "name": "PPC Land • VAB's TV measurement directory grows to 24 firms, two owned by Viant",
+          "url": "https://ppc.land/vabs-tv-measurement-directory-grows-to-24-firms-two-owned-by-viant/",
+          "published": "10 Aralık 2026, 22.35 UTC",
+          "country": "İspanya",
+          "language": "İngilizce"
+        },
+        {
+          "name": "VAB • Advanced Measurement Solutions Directory (asıl yayın; bu oturumda açılmadı)",
+          "url": "https://thevab.com/insight/advanced-measurement-solutions-directory",
+          "published": "9 Aralık 2026",
+          "country": "ABD",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://ppc.land/content/images/2026/12/vab-tv-measurement-directory-24-firms-viant-ownership-card-index-self-awarded-stars.jpg",
+        "alt": "Kart dizini ve yıldız illüstrasyonu",
+        "credit": "PPC Land",
+        "sourceUrl": "https://ppc.land/vabs-tv-measurement-directory-grows-to-24-firms-two-owned-by-viant/"
+      }
+    },
+    {
+      "id": "yaratici-mecra-mercado-livre-field-barcode",
+      "title": "Yaratıcı Mecra: Mercado Livre 'Field Barcode' – stadyum çimini canlı yayında okutulan barkoda çevirmek",
+      "region": "Global",
+      "category": "Yaratıcı Mecra",
+      "layer": "Marka ve kampanya",
+      "market": "Brezilya",
+      "eventDate": "2026 (Cannes Lions 2026 Outdoor Grand Prix)",
+      "label": "Ödüllü vaka (kategori dışı)",
+      "summary": "Mercado Livre, stadyumun çimine dev bir barkod biçtirip TV yayını, tribün ve fotoğraflar üzerinden okutulabilir hâle getirdi; okutan izleyici indirim kuponuna ulaştı.",
+      "body": [
+        "Marka Mercado Livre (Brezilya), kreatif ajans GUT São Paulo, medya ajansı Zetabe; yıl 2026.",
+        "Saha çimine biçim desenleriyle dev bir barkod yapıldı; kod canlı yayın ekranından ve fotoğraftan telefonla okunabiliyordu.",
+        "Okutan izleyici Mercado Livre'de indirim kuponuna yönlendirildi; Marcas pelo Mundo'ya göre kupon %25 indirimdi.",
+        "Ads of the World'e göre kampanya döneminde platform oturumları %7 arttı; diğer sonuçlar 'binlerce okutma' düzeyinde.",
+        "Kampanya 2026 Cannes Lions'ta Outdoor Grand Prix aldı (MediaCat Grand Prix listesi)."
+      ],
+      "impact": "Mecra gözüyle: saha kenarı panosu yerine oyun alanının kendisi reklam yüzeyine döndü ve TV yayını bu OOH'yi milyonlara taşıdı. Fikir mecradan ayrılamıyor: barkod ancak yayın kamerası sahayı gösterdiği için çalışıyor.",
+      "action": "Derbi veya millî maç sponsorluk görüşmelerinde yayın kamerasının gördüğü yüzeylere bağlanan, okutulabilir bir teklif mekaniğini kulüp ve yayıncıyla birlikte değerlendirin.",
+      "counterView": "Sonuçlar marka ve ajans beyanı, bağımsız doğrulama yok; oturum artışı satışa çevrilmiş değil. Türkiye'de saha zemini ve yayın görüntüsü kulüp, federasyon ve yayıncı izinlerine bağlı; reklam yasakları ve maliyet ölçeklenmeyi zorlaştırır.",
+      "learning": "Tartışma sorusu: Yayın kamerasının gördüğü bir yüzeyi okutulabilir kampanyaya çevirme fikri Türkiye'de hangi çikolata veya atıştırmalık markasının maç sponsorluğuna uyarlanabilir?",
+      "sources": [
+        {
+          "name": "Ads of the World • Mercado Livre: Field Barcode (case study)",
+          "url": "https://www.adsoftheworld.com/campaigns/field-barcode-case-study",
+          "published": "Haziran 2026",
+          "country": "Brezilya",
+          "language": "İngilizce"
+        },
+        {
+          "name": "Marcas pelo Mundo • Mercado Livre e GUT conquistam Grand Prix em Outdoor",
+          "url": "https://marcaspelomundo.com.br/coberturas-especiais/cannes/mercado-livre-e-gut-conquistam-grand-prix-em-outdoor-com-gramado-que-virou-codigo-de-barras/",
+          "published": "26 Haziran 2026",
+          "country": "Brezilya",
+          "language": "Portekizce"
+        },
+        {
+          "name": "MediaCat UK • Cannes Lions 2026 Grand Prix winners",
+          "url": "https://mediacat.uk/cannes-lions-2026-grand-prix-winners/amp/",
+          "published": "Haziran 2026",
+          "country": "Birleşik Krallık",
+          "language": "İngilizce"
+        }
+      ],
+      "image": {
+        "url": "https://www.adsoftheworld.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOEpXRXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--1559e0604ed341b459f436fad581d0d87b63dd0e/barfield.jpg",
+        "alt": "Stadyum çimine biçilmiş dev barkod",
+        "credit": "Ads of the World / GUT São Paulo",
+        "sourceUrl": "https://www.adsoftheworld.com/campaigns/field-barcode-case-study"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "layer": "Düzenleme ve sektör",
+      "region": "Global",
+      "text": "İngiltere CMA, Meta'nın WhatsApp'ta rakip AI ajanlarını engelleyip kendi ajanı Muse'u öne çıkardığı iddiasıyla soruşturma açtı; geçici önlem değerlendiriliyor.",
+      "source": "CMA basın açıklaması",
+      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+      "published": "2026-12-09"
+    },
+    {
+      "layer": "Düzenleme ve sektör",
+      "region": "Global",
+      "text": "Almanya rekabet kurumu Bundeskartellamt, AI alışveriş ajanlarının sahiplerinin ürünlerini öne çıkarabileceği risklerini anlatan çalışma raporu yayımladı; yaptırım değil.",
+      "source": "PPC Land (Bundeskartellamt raporu aktarımı)",
+      "url": "https://ppc.land/bundeskartellamt-warns-ai-shopping-agents-may-shop-for-their-owners/",
+      "published": "2026-12-10"
+    },
+    {
+      "layer": "Platform ve ürün",
+      "region": "Global",
+      "text": "Amazon Ads yardım sayfasına göre reklam maruziyetine dayalı remarketing kitlelerinde artık işlem beklemesi ve minimum kitle büyüklüğü yok (ABD, İngiltere).",
+      "source": "PPC Land (Amazon Ads yardım sayfası aktarımı)",
+      "url": "https://ppc.land/amazons-ad-exposure-remarketing-needs-no-minimum-audience-size/",
+      "published": "2026-12-10"
+    },
+    {
+      "layer": "Reklam pazarı ve para",
+      "region": "Global",
+      "text": "MediaPost'un yıl sonu bileşik tahmini: küresel reklam 2026'da %10,1, 2027'de %6,5 büyüyecek (siyasi reklam dahil; WPP Media, Dentsu, Madison and Wall).",
+      "source": "MediaPost",
+      "url": "https://www.mediapost.com/publications/article/419896/global-ad-outlook-improves-on-year-end-revisions.html",
+      "published": "2026-12-06"
+    }
+  ],
+  "trBoxes": [
+    {
+      "id": "dizi",
+      "title": "TV Dizi Gündemi",
+      "status": "ok",
+      "items": [
+        {
+          "entity": "Beyaz'la Joker",
+          "channel": "Kanal D",
+          "text": "Geçen cuma yayınlanmayan program bu akşam 20.00'de yeniden akışta; Genç Gazete 'Yeni Bölüm' etiketiyle veriyor.",
+          "date": "2026-12-11",
+          "published": "2026-12-11",
+          "source": "Genç Gazete (11 Aralık yayın akışı); İlkses, Elips Haber",
+          "url": "https://www.gencgazete.net/11-aralik-2026-cuma-tv-yayin-akisi-bugun-televizyonda-hangi-diziler-filmler-ve-yarismalar-var",
+          "label": "Haber kaynaklı (Kanal D akışı açılmadı)",
+          "change": "Önceki bilgi: 4 Aralık cuma yerine Susuz Yaz tekrarı (Politikam). Güncel: 11 Aralık 20.00 akışta.",
+          "meaning": "Cuma prime time'da Kanal D yeniden canlı içerikle Kızılcık Şerbeti (Show) ve Taşacak Bu Deniz (TRT 1) ile aynı kuşakta; ATV ve Star film yayınlıyor."
+        }
+      ]
+    },
+    {
+      "id": "sinema",
+      "title": "Sinemada Yaklaşan Büyük Filmler",
+      "status": "ok",
+      "items": [
+        {
+          "entity": "Arıcı: Ölüm Kovanı 2 (The Beekeeper 2)",
+          "release": "2027-01-15",
+          "text": "Jason Statham'lı aksiyon devam filmi; yönetmen Timo Tjahjanto, dağıtımcı TME Films.",
+          "date": "2026-12-11",
+          "published": "2026-12-11",
+          "source": "Beyazperde (film sayfası)",
+          "url": "https://www.beyazperde.com/filmler/film-1000020612/",
+          "label": "Planlanan tarih",
+          "meaning": "İlk film AOL'e göre dünyada 162,6 milyon dolar topladı; Ocak ortasında genç erkek ağırlıklı aksiyon kitlesine sinema reklamı fırsatı."
+        },
+        {
+          "entity": "Angry Birds Filmi 3",
+          "release": "2027-01-15",
+          "text": "Serinin üçüncü animasyon filmi; dağıtımcı UIP Türkiye. ABD vizyonu 29 Ocak olarak geçiyor, Türkiye tarihi yalnız ikincil kaynakta.",
+          "date": "2026-12-11",
+          "published": "2026-12-11",
+          "source": "Beyazperde (film sayfası); Haber Kenti (30 Kasım)",
+          "url": "https://www.beyazperde.com/filmler/film-1000004507/",
+          "label": "Planlanan tarih",
+          "meaning": "Aile ve çocuk kitlesine dönük; atıştırmalık ve çikolata markaları için sinema ve lisanslı ürün iş birliği adayı, tarih resmî teyitle izlenmeli."
+        },
+        {
+          "entity": "Werwulf",
+          "release": "2027-01-01",
+          "text": "Robert Eggers'ın gotik korku filmi; Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe. Türkiye dağıtımcısı belirtilmedi.",
+          "date": "2026-11-25",
+          "published": "2026-11-25",
+          "source": "Beyazperde (haber)",
+          "url": "https://beyazperde.com/haberler/filmler/haberler-1000234106",
+          "label": "Planlanan tarih",
+          "meaning": "Yılbaşı haftasında yetişkin kitleye dönük stüdyo filmi; Beyazperde haberi metinde dünya vizyonunu 25 Aralık verdiği için Türkiye tarihi teyitsiz."
+        },
+        {
+          "entity": "Bekle Bizi Brüksel",
+          "release": "2027-02-05",
+          "text": "Beyazperde film sayfası vizyonu 5 Şubat 2027 gösteriyor; 25 Aralık listesinde artık yok. Dağıtımcı A90 Pictures.",
+          "date": "2026-12-11",
+          "published": "2026-12-11",
+          "source": "Beyazperde (film sayfası)",
+          "url": "https://www.beyazperde.com/filmler/film-1000048393/",
+          "label": "Planlanan tarih (tek kaynak)",
+          "change": "Önceki bilgi (4 Aralık sayısı): 25 Aralık 2026. Güncel: 5 Şubat 2027 (tek ikincil kaynak, dağıtımcı duyurusu görülmedi).",
+          "meaning": "25 Aralık haftası yerli film rekabeti azalıyor; bu filme bağlı sinema reklamı planı varsa dağıtımcıdan tarih teyidi alın."
+        }
+      ]
+    },
+    {
+      "id": "telekom",
+      "title": "Telekomünikasyon Gündemi",
+      "status": "ok",
+      "items": [
+        {
+          "entity": "Vodafone Türkiye",
+          "text": "Vodafone Türkiye CEO'su Engin Aksoy, Vodafone Grubu Avrupa Pazarları CEO'su oldu; Hana Jalel Milesi 1 Ocak 2027'den itibaren Vodafone Türkiye CEO'su.",
+          "date": "2026-12-03",
+          "published": "2026-12-03",
+          "source": "Webtekno",
+          "url": "https://www.webtekno.com/vodafone-turkiye-yeni-ceo-hana-jalel-milesi-oldu-h229885.html",
+          "label": "Gecikmeli fakat önemli (resmî duyuru açılmadı)",
+          "meaning": "Üst yönetim değişimi 2027 marka ve medya ajansı kararlarının yeniden değerlendirilebileceği bir dönem açıyor (bizim okumamız)."
+        }
+      ]
+    },
+    {
+      "id": "dijital-yayin",
+      "title": "Dijital Platformlar ve Yayın Hakları",
+      "status": "ok",
+      "items": [
+        {
+          "entity": "Amazon Prime",
+          "text": "Amazon Prime Türkiye aylık ücreti 69,90 TL'den 99,90 TL'ye çıktı; yeni üyelerde 8 Aralık'tan, mevcut üyelerde 8 Ocak 2027 sonrası ilk faturadan.",
+          "date": "2026-12-08",
+          "published": "2026-12-08",
+          "source": "Milli Gazete",
+          "url": "https://www.milligazete.com.tr/netflix-tv-amazon-prime-ve-hbo-max-aylik-ucretleri-kac-tl-hangisine-zam-geldi-en-ucuz-paket-hangisi-aralik-2026-fiyatlari-ne-kadar",
+          "label": "Gecikmeli fakat önemli (tek ikincil kaynak; Amazon duyurusu görülmedi)",
+          "meaning": "Aynı habere göre Prime Video'da Haziran'dan beri sınırlı reklam var ve reklamsız izleme 59,90 TL ek ücretli; fiyat artışı reklamlı izleyici tabanını büyütebilir (bizim okumamız)."
+        }
+      ]
+    }
+  ],
+  "attitudeRadar": {
+    "note": "Günün haberlerinden okunan sinyaller; tek kaynaklı veya şirket beyanına dayananlar İşaret'tir.",
+    "items": [
+      {
+        "tag": "AI ajanlarına denetim",
+        "text": "İngiltere CMA soruşturması ve Bundeskartellamt raporu aynı hafta: AI asistan ve alışveriş ajanlarının hangi markayı öne çıkardığı rekabet otoritelerinin gündeminde.",
+        "basis": "İşaret",
+        "recurrence": "Yeni"
+      },
+      {
+        "tag": "rıza temelli hedefleme",
+        "text": "AB'de Meta'nın rızasız davranışsal reklamı mahkemede de yasak kaldı; Avrupa'da hedefleme rıza oranına ve bağlamsal seçeneklere daha çok dayanacak.",
+        "basis": "İşaret",
+        "recurrence": "Yeni",
+        "refs": [
+          "ab-genel-mahkeme-meta-davranissal-reklam-yasagi"
+        ]
+      },
+      {
+        "tag": "ölçümde çoğulluk",
+        "text": "VAB dizini 24 sağlayıcıya çıktı; TV ölçümü çok sağlayıcılı hâle geliyor ama bazı sağlayıcılar envanter sahipleriyle bağlı.",
+        "basis": "İşaret",
+        "recurrence": "Yeni",
+        "refs": [
+          "vab-tv-olcum-dizini-24-firma"
+        ]
+      }
+    ]
+  },
+  "social": {
+    "window": "2-10 Aralık 2026 (yıl sonu listeleri)",
+    "note": "Google Year in Search sıralaması arama hacmi değil, önceki yıla göre ilgi artışıdır; JustWatch ve TikTok listeleri platform veya şirket sıralamasıdır, erişim ya da reklam etkisi ölçümü değildir. Google Trends TR günlük sayfası ve Netflix Türkiye haftalık listesi açılamadı.",
+    "items": [
+      {
+        "platform": "Google Arama",
+        "type": "Yıl sonu listesi",
+        "rank": 1,
+        "title": "Google Year in Search 2026 Türkiye: Dünya Kupası birinci, ilk 10'un 8'i futbol",
+        "market": "Türkiye",
+        "whyItMatters": "Yılın ilgi zirvesi canlı spor; 2027 sponsorluk ve maç kuşağı planlarında futbolun arama talebini de taşıdığını gösteriyor.",
+        "url": "https://www.tamindir.com/haber/google-2026-en-cok-arananlar_113306/",
+        "source": "Tamindir (Google Trends Year in Search aktarımı)",
+        "published": "2026-12-09"
+      },
+      {
+        "platform": "Google Arama",
+        "type": "Yıl sonu listesi",
+        "rank": 2,
+        "title": "Gemini, Türkiye'nin 2026 aramalarında Dünya Kupası'nın ardından ikinci",
+        "market": "Türkiye",
+        "whyItMatters": "Bir AI asistanının genel listede ikinci sıraya çıkması, markaların AI asistanlardaki görünürlüğünü 2027 gündemine taşıyor.",
+        "url": "https://ppc.land/gemini-trails-only-the-world-cup-in-turkeys-2026-google-searches/",
+        "source": "PPC Land (Google Year in Search aktarımı)",
+        "published": "2026-12-09"
+      },
+      {
+        "platform": "Google Arama",
+        "type": "Yıl sonu listesi",
+        "title": "Yılın dizi aramaları: Yeraltı, Masumiyet Müzesi, Tuzlu Kahve, Daha 17, Sevdiğim Sensin",
+        "market": "Türkiye",
+        "whyItMatters": "Arama ilgisinde yerli diziler önde; listede tek global yapım Stranger Things. Dizi sponsorluğu seçiminde reyting dışı bir ilgi göstergesi.",
+        "url": "https://www.tamindir.com/haber/google-2026-en-cok-arananlar_113306/",
+        "source": "Tamindir (Google Trends Year in Search aktarımı)",
+        "published": "2026-12-09"
+      },
+      {
+        "platform": "JustWatch",
+        "type": "Aylık liste",
+        "rank": 1,
+        "title": "Kasım 2026 Türkiye: dizide Gassal (TV+), filmde Son Yemek (Prime Video) birinci",
+        "market": "Türkiye",
+        "whyItMatters": "Platformlar arası listede yerli yapımlar zirvede; Bir Başkadır 4. sırada. Yerli dijital içerik reklam ve ürün yerleştirme için öne çıkıyor.",
+        "url": "https://www.teknoroid.net/2026/12/kasim-2026-en-cok-ilgi-goren-film-ve-diziler.html",
+        "source": "Teknoroid (JustWatch verisi aktarımı)",
+        "published": "2026-12-02"
+      },
+      {
+        "platform": "TikTok",
+        "type": "Marka listesi",
+        "title": "TikTok 'High Growth 30': 2026'da platformda en hızlı büyüyen markalar (Avrupa ve İsrail)",
+        "market": "Global, Türkiye'de henüz yok",
+        "whyItMatters": "Gucci, Deliveroo ve e.l.f. örnekleri creator iş birliği ve Smart+ reklamlarının büyümede payını öne çıkarıyor; sayısal veri yok.",
+        "url": "https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/",
+        "source": "Social Media Today",
+        "published": "2026-12-09"
+      }
+    ]
+  },
+  "weekly": {
+    "window": "7-11 Aralık 2026",
+    "items": [
+      {
+        "title": "WPP Media: küresel reklam 2026'da %11, 2027'de %8,5 büyüyecek",
+        "text": "Yıl sonu revizyonunda sosyal videonun 2027'de TV'yi geçmesi bekleniyor. Diğer tahmincilerle birlikte 2027 için daha yavaş ama güçlü büyüme beklentisi bütçe pazarlıklarının zeminini oluşturuyor.",
+        "ref": "2026-12-07#wpp-media-this-year-next-year-2026-yuzde-11"
+      },
+      {
+        "title": "Meta Türkiye konum ücreti 1 Ocak 2027'den %2,5'e iniyor",
+        "text": "Türkiye'deki Meta reklam faturalarına eklenen ücret yarıya düşüyor; 2027 dijital bütçe hesaplarında net maliyete doğrudan yansır.",
+        "ref": "2026-12-07#meta-turkiye-konum-ucreti-yuzde-2-5"
+      },
+      {
+        "title": "System1 Noel listesinde AI ile üretilen Coca-Cola filmi birinci",
+        "text": "Tanıdık marka kodları üretim tekniğinden daha belirleyici çıktı; AI kreatifin etkililik testinde cezalandırılmadığı ilk büyük örneklerden.",
+        "ref": "2026-12-10#system1-noel-coca-cola-ai-reklam-birinci"
+      }
+    ],
+    "open": [
+      "Başkalarının Hayatı 12 Aralık ve Muhtemel Aşk 17 Aralık final iddiaları (kanal teyidi yok).",
+      "Karakuyu 17 Aralık ve Hamal 15 Aralık başlangıçları (haber kaynaklı).",
+      "Susuz Yaz RTÜK incelemesinin sonucu.",
+      "Bekle Bizi Brüksel vizyon tarihi (25 Aralık mı 5 Şubat mı).",
+      "Omnicom/Magna Aralık tahmini görülmedi; Madison and Wall 2027 rakamı MediaPost'ta %6,0, Digiday'de %6,9."
+    ]
+  },
+  "matchesWindow": "11-20 Aralık 2026",
+  "matches": [
+    {
+      "date": "2026-12-11",
+      "time": "19:00",
+      "sport": "Erkek basketbolu",
+      "competition": "THY EuroLeague 16. tur",
+      "home": "Dubai Basketball",
+      "away": "Beşiktaş",
+      "broadcaster": "S Sport / S Sport Plus",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386036/dubai-basketball_besiktas-jk/blitztabelle",
+      "note": "Saat Sportschau (CET+2) ve Statsniper ile uyumlu; kanal ayrımı maç bazında teyitsiz."
+    },
+    {
+      "date": "2026-12-12",
+      "time": null,
+      "sport": "Kadın voleybolu",
+      "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo), yarı final",
+      "home": "VakıfBank",
+      "away": "A Grubu ikincisi (teyitsiz)",
+      "broadcaster": null,
+      "source": "https://tvf.org.tr/icerik/vakifbank-2026-fivb-kadinlar-kulupler-dunya-sampiyonasinda-yari-finalde",
+      "note": "VakıfBank B Grubu lideri (TVF, 9 Aralık). Rakip, saat ve yayıncı teyitsiz."
+    },
+    {
+      "date": "2026-12-12",
+      "time": null,
+      "sport": "Kadın voleybolu",
+      "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo), yarı final",
+      "home": "Eczacıbaşı Dynavit",
+      "away": "B Grubu ikincisi (teyitsiz)",
+      "broadcaster": null,
+      "source": "https://www.ensonhaber.com/eczacibasi-dunya-kulupler-sampiyonasinda-yari-finalde-h1590036",
+      "note": "Eczacıbaşı A Grubu lideri; yarı final 12 Aralık (En Son Haber). Rakip, saat ve yayıncı teyitsiz."
+    },
+    {
+      "date": "2026-12-12",
+      "time": "19:00",
+      "sport": "Erkek futbolu",
+      "competition": "Trendyol Süper Lig 15. hafta",
+      "home": "Eyüpspor",
+      "away": "Galatasaray",
+      "broadcaster": "beIN Sports",
+      "source": "https://beinsports.com.tr/lig/super-lig/fikstur",
+      "note": "Stat Kasımpaşa Recep Tayyip Erdoğan Stadyumu'na alındı (Nefes, Politikam). Saat beIN fikstüründen; kanal ayrımı maç bazında teyitsiz."
+    },
+    {
+      "date": "2026-12-13",
+      "time": null,
+      "sport": "Kadın voleybolu",
+      "competition": "FIVB Kadınlar Kulüpler Dünya Şampiyonası (São Paulo), final",
+      "home": "Yarı final galibi",
+      "away": "Yarı final galibi",
+      "broadcaster": null,
+      "source": "https://tvf.org.tr/icerik/vakifbank-2026-fivb-kadinlar-kulupler-dunya-sampiyonasinda-yari-finalde",
+      "note": "Turnuva 8-13 Aralık (Volleyball World, TVF); final günü kaynakta açıkça yazmıyor, saat ve yayıncı teyitsiz.",
+      "tags": [
+        "Final"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "time": "19:00",
+      "sport": "Erkek futbolu",
+      "competition": "Trendyol Süper Lig 15. hafta",
+      "home": "Fenerbahçe",
+      "away": "Trabzonspor",
+      "broadcaster": "beIN Sports",
+      "source": "https://beinsports.com.tr/lig/super-lig/fikstur",
+      "note": "Saat yalnız beIN fikstür sayfasından (TFF açılmadı); kanal ayrımı maç bazında teyitsiz."
+    },
+    {
+      "date": "2026-12-14",
+      "time": "20:00",
+      "sport": "Erkek futbolu",
+      "competition": "Trendyol Süper Lig 15. hafta",
+      "home": "Gaziantep FK",
+      "away": "Beşiktaş",
+      "broadcaster": "beIN Sports",
+      "source": "https://beinsports.com.tr/lig/super-lig/fikstur",
+      "note": "Kanal ayrımı maç bazında teyitsiz."
+    },
+    {
+      "date": "2026-12-15",
+      "time": "22:15",
+      "sport": "Erkek basketbolu",
+      "competition": "THY EuroLeague 17. tur",
+      "home": "Fenerbahçe Beko",
+      "away": "Hapoel Tel Aviv",
+      "broadcaster": "S Sport / S Sport Plus",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386051/fenerbahce_hapoel-tel-aviv/blitztabelle",
+      "note": "Maç Münih BMW Arena'da (Eurohoops, 14 Kasım); saat Sportschau CET+2."
+    },
+    {
+      "date": "2026-12-16",
+      "time": "20:00",
+      "sport": "Erkek basketbolu",
+      "competition": "THY EuroLeague 17. tur",
+      "home": "Beşiktaş",
+      "away": "Olimpia Milano",
+      "broadcaster": "S Sport / S Sport Plus",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386069/besiktas-jk_olimpia-milano/blitztabelle",
+      "note": "Saat yalnız Sportschau (CET+2)."
+    },
+    {
+      "date": "2026-12-16",
+      "time": "22:45",
+      "sport": "Erkek basketbolu",
+      "competition": "THY EuroLeague 17. tur",
+      "home": "Partizan",
+      "away": "Anadolu Efes",
+      "broadcaster": "S Sport / S Sport Plus",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386078/kk-partizan_anadolu-efes/blitztabelle",
+      "note": "Saat yalnız Sportschau (CET+2)."
+    },
+    {
+      "date": "2026-12-17",
+      "time": "22:00",
+      "sport": "Erkek basketbolu",
+      "competition": "THY EuroLeague 18. tur",
+      "home": "Fenerbahçe Beko",
+      "away": "Maccabi Tel Aviv",
+      "broadcaster": "S Sport / S Sport Plus",
+      "source": "https://www.eurohoops.net/en/euroleague/2035033/round-17-and-18-games-relocated-fenerbahce-vs-hapoel-and-fenerbahce-vs-maccabi/",
+      "note": "Maç Münih'te (Eurohoops); saat Sportschau CET+2."
+    },
+    {
+      "date": "2026-12-17",
+      "time": null,
+      "sport": "Erkek futbolu",
+      "competition": "UEFA Konferans Ligi lig aşaması 6. hafta",
+      "home": "Crvena Zvezda",
+      "away": "Trabzonspor",
+      "broadcaster": "TRT 1 / TRT Spor / Tabii Spor",
+      "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
+      "note": "UEFA fikstür sayfası saat vermiyor; kanal ayrımı maç bazında teyitsiz."
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:00",
+      "sport": "Erkek futbolu",
+      "competition": "Trendyol Süper Lig 16. hafta",
+      "home": "Kasımpaşa",
+      "away": "Fenerbahçe",
+      "broadcaster": "beIN Sports",
+      "source": "https://www.hurriyet.com.tr/sporarena/super-ligde-7-16-haftalarin-programi-aciklandi-43307638",
+      "note": "Saat Eylül'de açıklanan programdan (Hürriyet, 15 Eylül); değişmiş olabilir."
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:30",
+      "sport": "Erkek basketbolu",
+      "competition": "THY EuroLeague 18. tur",
+      "home": "Anadolu Efes",
+      "away": "Olimpia Milano",
+      "broadcaster": "S Sport / S Sport Plus",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386093/anadolu-efes_olimpia-milano/blitztabelle",
+      "note": "Saat yalnız Sportschau (CET+2)."
+    },
+    {
+      "date": "2026-12-19",
+      "time": "19:00",
+      "sport": "Erkek futbolu",
+      "competition": "Trendyol Süper Lig 16. hafta",
+      "home": "Galatasaray",
+      "away": "Alanyaspor",
+      "broadcaster": "beIN Sports",
+      "source": "https://www.hurriyet.com.tr/sporarena/super-ligde-7-16-haftalarin-programi-aciklandi-43307638",
+      "note": "Saat Eylül'de açıklanan programdan (Hürriyet, 15 Eylül); değişmiş olabilir."
+    },
+    {
+      "date": "2026-12-20",
+      "time": "13:00",
+      "sport": "Kadın voleybolu",
+      "competition": "Vodafone Sultanlar Ligi 14. hafta",
+      "home": "Beşiktaş",
+      "away": "VakıfBank",
+      "broadcaster": "TRT Spor / TRT Spor Yıldız",
+      "source": "https://voleybolaktuel.com/sultanlar-liginde-1213-ve-14-haftanin-programi-aciklandi",
+      "note": "Program 3 Kasım tarihli (Voleybol Aktüel); alt kanal teyitsiz. 13. haftada bazı maçlar TVF Voleybol TV'de gösterildi."
+    },
+    {
+      "date": "2026-12-20",
+      "time": "19:00",
+      "sport": "Erkek futbolu",
+      "competition": "Trendyol Süper Lig 16. hafta",
+      "home": "Beşiktaş",
+      "away": "Çaykur Rizespor",
+      "broadcaster": "beIN Sports",
+      "source": "https://www.hurriyet.com.tr/sporarena/super-ligde-7-16-haftalarin-programi-aciklandi-43307638",
+      "note": "Saat Eylül programından (Hürriyet; sayfada tarih '29 Aralık' diye hatalı); değişmiş olabilir."
+    }
+  ],
+  "highlights": [
+    "AB Genel Mahkemesi, Meta'nın rızasız davranışsal reklam yasağına itirazını reddetti; temyiz yalnız hukuki noktalarda.",
+    "Spotify yaklaşık 400 rolü kaldırıyor, 2027'de 250 rol daha etkilenebilir; reklam birimi de yeniden yapılanmada.",
+    "Google Year in Search 2026 Türkiye: Dünya Kupası birinci, Gemini ikinci; dizi aramalarında Yeraltı önde."
+  ],
+  "watchlist": [
+    "Başkalarının Hayatı (12 Aralık) ve Muhtemel Aşk (17 Aralık) final iddiaları; Karakuyu 17 Aralık 20.00 ve Hamal 15 Aralık başlangıçları: kanal teyidi bekleniyor.",
+    "Bekle Bizi Brüksel vizyon tarihi: 25 Aralık mı 5 Şubat mı (A90 Pictures duyurusu).",
+    "FIVB Kulüpler Dünya Şampiyonası yarı final ve final saatleri; VakıfBank ve Eczacıbaşı rakipleri.",
+    "Meta'nın AB kararını Adalet Divanı'na taşıyıp taşımayacağı; CMA'nın WhatsApp için geçici önlem kararı."
+  ],
+  "limitations": [
+    "Seçki: pencere içinde yayımlanan global haberlerin olayı çoğunlukla 9 Aralık'a ait; Meta–EDPB ve Spotify kartları 'Gecikmeli fakat önemli' etiketli.",
+    "Kontrol tamamlanamadı: medya-reklam ve diğer/rakip markalar. MediaCat ana sayfa, Marketing Türkiye ve Campaign TR izin hatası verdi; MediaCat liste sayfasında 10-11 Aralık'ta kutuya uygun Türkiye haberi görülmedi; marka adlarıyla aramada pencere içi rakip gelişmesi çıkmadı. 'Gelişme yok' denemez. Telekom ve dijital-yayin kutularındaki maddeler gecikmeli ve tek ikincil kaynaklı.",
+    "Kontrol tamamlanamadı: TV takvimi. ATV resmî akışı izin hatası verdi; diğer 6 kanalın resmî akışı denenmedi (arama sonucunda çıkmadı). Cuma akşamı üç ikincil derlemeyle (Genç Gazete, İlkses, Elips) karşılaştırıldı; Haysiyet finalinin 10 Aralık'ta yayınlandığı teyit edilemedi ve tablo bu sabah değiştirilmedi.",
+    "Spor: TFF, TBF, TVF ana sayfa, VolleyStation, S Sport Plus ve TRT Spor izin hatası verdi. Süper Lig 15. hafta saatleri beIN fikstür sayfasından (UTC'den çevrildi), 16. hafta saatleri Eylül programından; EuroLeague saatleri Sportschau'dan. Sultanlar Ligi'nde derbi bulunmadığı 'kontrol tamamlanamadı' düzeyinde (VolleyStation açılmadı). Türkiye A Millî maçı aramada görülmedi.",
+    "Sinema: Box Office Türkiye, dağıtımcı ve zincir sayfaları açılmadı veya denenmedi; tüm vizyon tarihleri Beyazperde ve haber sitelerinden, 'Planlanan tarih' etiketli. Ulusal salon kampanyası aramada görülmedi (kontrol tamamlanamadı).",
+    "Dijital gündem: Google Trends TR günlük sayfası ve Netflix Türkiye haftalık listesi izin hatası verdi; şerit yıl sonu listeleri ve JustWatch aylık verisiyle sınırlı.",
+    "Media Guru'larından Notlar: Byron Sharp, Steven Bellman, Virginia Beal, Erica Riebe ve Karen Nelson-Field için arama ve önbellek sayfalarında (marketingscience.info, amplified.co) pencere içi yeni yayın görülmedi; sayfalar önbellek kopyası olduğu için kontrol tamamlanamadı. Cuma konu taraması (AI kreatif etkililiği, 2027 tahminleri, perakende medyası) son iki haftada hakemli çalışma bulamadı; panel eklenmedi.",
+    "Kısa sinyallerin üçü PPC Land aktarımı; Bundeskartellamt raporu, Amazon yardım sayfası ve VAB dizini asıl kaynaktan açılmadı.",
+    "Rakip izleme: şirket basın sayfaları çarşamba turunda kontrol edilir; bugün yalnız marka adlarıyla arama yapıldı."
+  ],
+  "corrections": [
+    "10 Aralık sayısı, Zeta–Tealium kartı: başlıktaki '175 milyon dolar nakit ve hisse' toplamı eksik okutuyordu; SEC 8-K'ya göre peşin bedel 525 milyon dolar (175 milyon nakit, 350 milyon hisse), ayrıca hedeflere bağlı en fazla 200 milyon dolar. Kart 4 Aralık'taki imza kartının devamıydı.",
+    "10 Aralık sayısı, System1 kartı: 'örneklem bültende yok' ifadesi eksikti; System1 blogu 70'ten fazla İngiltere reklamının test edildiğini yazıyor. 4,3/4,6 ortalama ve nötrlük ayrımı yalnız PPC Land'de geçiyor.",
+    "10 Aralık sayısı, dizi kutusu: Muhtemel Aşk için verilen '25. bölüm' iki kaynak arasında çelişkili (doğrulanamadı). Haysiyet final saati kaynaklarda 20.00 ve 20.45 olarak çelişiyor; Televizyon Gazetesi sayfası kendi içinde iki saati de veriyor.",
+    "10 Aralık sayısı, spor paneli: Eyüpspor–Galatasaray maçının stadı TFF kararıyla Kasımpaşa Recep Tayyip Erdoğan Stadyumu'na alınmıştı (NTV, 9 Aralık); notta yoktu.",
+    "4 Aralık sayısı, sinema kartı: Bekle Bizi Brüksel için verilen 25 Aralık tarihi Beyazperde film sayfasında artık 5 Şubat 2027 görünüyor (tek ikincil kaynak; dağıtımcı duyurusu görülmedi)."
+  ]
+}
